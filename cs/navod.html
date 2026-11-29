@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="cs" data-accent="blue">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#005e9f">
+  <meta name="description" content="Rozšířený návod k používání aplikace Spevník – více zpěvníků, kategorie s exportem a importem, anotace, vlastní písně, import, zálohy a aktualizace.">
+  <title>Jak používat Spevník – návod</title>
+  <link rel="canonical" href="https://songbook.linkero.sk/cs/navod.html">
+  <link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/navod.html">
+  <link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/navod.html">
+  <link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/navod.html">
+  <link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/navod.html">
+  <link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/navod.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Spevník">
+  <meta property="og:title" content="Jak používat Spevník – návod">
+  <meta property="og:description" content="Rozšířený průvodce aplikací Spevník pro prohlížeč, PWA i Android – seznam písní, kategorie, import, zálohy a aktualizace.">
+  <meta property="og:url" content="https://songbook.linkero.sk/cs/navod.html">
+  <meta property="og:image" content="https://songbook.linkero.sk/icon-512.png">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="pl_PL">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+
+<body>
+
+  <header class="site-header site-header--sub">
+    <a class="site-header-brand" href="/cs/index.html">
+      <img src="/icon-192.png" alt="" width="28" height="28">
+      Spevník
+    </a>
+    <a class="site-header-back" href="/cs/index.html">← Zpět na úvod</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otevřít menu" data-label-open="Otevřít menu" data-label-close="Zavřít menu">
+      <span class="nav-toggle-box" aria-hidden="true">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </span>
+    </button>
+  </header>
+
+  <nav class="site-nav-panel" id="site-nav" aria-label="Hlavní navigace">
+    <ul class="site-nav">
+      <li class="site-nav-item-back"><a href="/cs/index.html">← Zpět na úvod</a></li>
+      <li><a href="/cs/index.html#features">Funkce</a></li>
+      <li><a href="/cs/index.html#download">Instalace</a></li>
+      <li><a href="/cs/index.html#support">Podpora</a></li>
+      <li><a href="/cs/navod.html">Návod</a></li>
+      <li><a href="/cs/rodic-zbor.html">Zpěvníky</a></li>
+      <li><a href="/cs/index.html#apps">Aplikace</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Jazyk stránky">
+      <a href="/navod.html" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+      <a href="/cs/navod.html" hreflang="cs" lang="cs" title="Čeština" aria-current="true">CZ</a>
+      <a href="/pl/navod.html" hreflang="pl" lang="pl" title="Polski">PL</a>
+      <a href="/en/navod.html" hreflang="en" lang="en" title="English">EN</a>
+    </div>
+  </nav>
+
+  <button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+  <main class="guide-page">
+
+    <header class="guide-hero">
+      <div class="section-label">Návod</div>
+      <h1>Jak používat Spevník</h1>
+      <p class="page-intro">Rozšířený průvodce pro prohlížeč, PWA i aplikaci pro Android — více zpěvníků, kategorie s exportem a importem, anotace, zálohy a aktualizace. Zkrácenou verzi vždy najdete přímo v aplikaci: <strong>Nastavení → 📘 Jak používat</strong>.</p>
+    </header>
+
+        <nav class="guide-toc" aria-label="Obsah návodu">
+      <p class="guide-toc-title">Obsah</p>
+      <div class="guide-toc-grid">
+        <a href="#rychly-start" class="guide-toc-btn">Rychlý start</a>
+        <a href="#spodna-lista" class="guide-toc-btn">Spodní lišta</a>
+        <a href="#otvorena-piesen" class="guide-toc-btn">Otevřená píseň</a>
+        <a href="#swipe" class="guide-toc-btn">Swipe a mazání</a>
+        <a href="#strany" class="guide-toc-btn">Vícestránkové písně</a>
+        <a href="#pridanie" class="guide-toc-btn">Přidání písně</a>
+        <a href="#import" class="guide-toc-btn">Import písní</a>
+        <a href="#spevniky" class="guide-toc-btn">Moje zpěvníky</a>
+        <a href="#kategorie" class="guide-toc-btn">Kategorie</a>
+        <a href="#kategorie-prenos" class="guide-toc-btn">Export a import kategorií</a>
+        <a href="#anotacie" class="guide-toc-btn">Anotace</a>
+        <a href="#anotacie-prenos" class="guide-toc-btn">Export a import anotací</a>
+        <a href="#nastavenia" class="guide-toc-btn">Nastavení</a>
+        <a href="#repertoar" class="guide-toc-btn">Aktualizace písní</a>
+        <a href="#premium" class="guide-toc-btn">Premium: písně z webu</a>
+        <a href="#aktualizacia" class="guide-toc-btn">Aktualizace aplikace</a>
+        <a href="#zaloha" class="guide-toc-btn">Záloha a přenos</a>
+        <a href="#faq" class="guide-toc-btn">Časté otázky</a>
+      </div>
+    </nav>
+
+    <div class="guide-content">
+      <section class="guide-section" id="rychly-start">
+        <h2>Rychlý start</h2>
+        <ol class="guide-steps">
+          <li>
+            <strong>Režim zobrazení</strong>
+            <p>Použijte přepínače <span class="guide-chip">123</span> <span class="guide-chip">ABC</span> <span class="guide-chip">Vše</span> <span class="guide-chip">Kategorie</span>. Na mobilu mohou být některé přepínače skryté — rozsahy otevřete spodním tlačítkem 123/ABC.</p>
+          </li>
+          <li>
+            <strong>Filtr nebo vyhledávání</strong>
+            <p>Vyberte rozsah čísel nebo písmen, případně otevřete vyhledávání. Aktivní filtr zrušíte tlačítkem ✕.</p>
+          </li>
+          <li>
+            <strong>Otevření písně</strong>
+            <p>Klepněte na kartu písně. Kategorii přiřadíte ikonou knihy 📘 na kartě. V otevřené písni přibyla tužka <strong>Anotovat</strong>.</p>
+          </li>
+        </ol>
+
+        <div class="info-box">
+          <p><strong>Onboarding při prvním spuštění.</strong> Když je otevřený zpěvník prázdný, v seznamu se místo písní zobrazí instruktážní karta <strong>„Jak přidat první písničku“</strong> s odznakem 📘 a textem „Klepněte pro návod“. Otevře se krátký průvodce aplikací. Po přidání nebo importu první písně karta zmizí a zobrazí se běžný seznam.</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Více zpěvníků.</strong> Vedle názvu <strong>Zpěvník</strong> vidíte zkratku aktivního zpěvníku (např. <strong>MS</strong>). Seznam, vytvoření a přepínání zpěvníků najdete v kapitole <a href="#spevniky">Moje zpěvníky</a>.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/01-rychly-start-light.webp" alt="Seznam písní s čísly, kategoriemi, zkratkou aktivního zpěvníku a spodní lištou" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Seznam písní, kategorie a zkratka aktivního zpěvníku</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="spodna-lista">
+        <h2>Spodní lišta (na mobilu)</h2>
+        <ul class="guide-list">
+          <li><strong>Zpěvník</strong> — plný seznam písní podle čísla.</li>
+          <li><strong>123 / ABC</strong> — krátké klepnutí otevře rozsahy; dlouhé podržení (přibližně půl sekundy) přepne mezi režimem čísla a abecedy.</li>
+          <li><strong>Hledat</strong> — vyhledávání podle čísla nebo názvu; na mobilu se otevře v modálním okně.</li>
+          <li><strong>Oblíbené</strong> — otevře filtr kategorií (ne hvězdičky).</li>
+        </ul>
+        <p class="guide-note">Rozsahy se vytvářejí automaticky podle počtu písní. Počet písní v jednom číselném rozsahu nastavíte v <a href="#nastavenia">Nastavení</a> (5–20).</p>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/02-spodna-lista-light.webp" alt="Spodní lišta s tlačítky Zpěvník, 123, Hledat a Oblíbené a otevřený výběr číselných rozsahů" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Spodní lišta a výběr rozsahů po krátkém klepnutí na 123/ABC</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="otvorena-piesen">
+        <h2>Otevřená píseň</h2>
+        <ul class="guide-list">
+          <li>Dvojité klepnutí nebo dvojklik = rychlé přiblížení.</li>
+          <li>Pinch (dva prsty) = plynulé přiblížení.</li>
+          <li>Při přiblížení posouváte obrázek prstem nebo myší.</li>
+          <li>Křížek ✕ se při přiblížení skryje, aby nepřekážel; po návratu na normální měřítko se zobrazí znovu.</li>
+          <li>Vícestránkové písně: tažení doleva/doprava + indikátor strany (např. 1/2).</li>
+          <li>Tužka <strong>Anotovat</strong> vlevo dole otevře editor anotací; ikona knihy přiřadí píseň ke kategorii.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/03-otvorena-piesen-light.webp" alt="Otevřená píseň přes celou obrazovku s křížkem, tlačítkem Anotovat a tlačítkem kategorie" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Otevřená píseň — zoom, posun, anotace a zavření křížkem</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="swipe">
+        <h2>Tažení prstem na kartě</h2>
+        <div class="guide-swipe-legend">
+          <div class="guide-swipe-item">
+            <span class="guide-swipe-arrow">←</span>
+            <div>
+              <strong>Tažení doleva</strong>
+              <p>Potom klepněte na ikonu koše — smazání písně s potvrzením.</p>
+            </div>
+          </div>
+          <div class="guide-swipe-item">
+            <span class="guide-swipe-arrow">→</span>
+            <div>
+              <strong>Tažení doprava</strong>
+              <p>Potom klepněte na tužku — úprava písně.</p>
+            </div>
+          </div>
+        </div>
+        <div class="info-box">
+          <p><strong>Vestavěná píseň se pouze skryje</strong> — zmizí z aktuálního zpěvníku, ale lze ji vrátit obnovou ze zálohy nebo importem. <strong>Vlastní píseň</strong> (kterou jste přidali vy) se po potvrzení odstraní natrvalo.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" id="strany">
+        <h2>Dvoj- a vícestránkové písně</h2>
+        <p class="guide-lead">Pokud má píseň více stran, v seznamu se zobrazí jako jedna karta s odznakem <span class="guide-chip">2×</span> nebo <span class="guide-chip">3×</span>.</p>
+        <ul class="guide-list">
+          <li>Stránky se spojují podle stejného čísla a názvu — např. <code>45</code> a <code>45a</code>.</li>
+          <li>V otevřené písni mezi stranami přepínáte tažením doleva/doprava; v rohu vidíte indikátor strany (např. 2/2).</li>
+          <li>Novou dvoustrannou píseň přidáte ve formuláři vyplněním pole <strong>Strana 2</strong>. Pro každou stranu můžete vybrat samostatný obrázek nebo PDF.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/04-viacstranove-light.webp" alt="Dvoustranná píseň otevřená s indikátorem strany 1/2" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Dvoustranná píseň — indikátor strany a přepínání tažením</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="pridanie">
+        <h2>Přidání písně (+)</h2>
+        <p class="guide-lead">V hlavičce klepněte na <strong>+</strong> a otevře se formulář „Přidat novou písničku“. Píseň se uloží do aktivního zpěvníku.</p>
+        <ul class="guide-list">
+          <li>Podporované formáty: <strong>PNG, JPG/JPEG, WebP, PDF</strong> (PDF se rozdělí na stránky).</li>
+          <li>Dvoustranná píseň: vyplňte Strana 1 a volitelně Strana 2.</li>
+          <li>Při správném názvu souboru (např. <code>123a_Muj_Nazev.jpg</code>) se předvyplní číslo a název.</li>
+          <li>Kategorii můžete písni přiřadit přímo ve formuláři nebo později na kartě písně.</li>
+          <li>Textové písně bez obrázku vznikají importem z JSON, tabulky, EPUB nebo ChordPro; v prohlížeči se zobrazují jako stránky.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/05-pridanie-piesne-light.webp" alt="Formulář Přidat novou písničku s poli číslo, název a výběrem souboru" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Formulář pro přidání vlastní písně</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="import">
+        <h2>Importování písní</h2>
+        <p class="guide-lead">Nastavení → Správa písní a nastavení → <strong>📚 Importovat písně</strong>. Průvodce vás provede kroky Zdroj → Mapování → Cíl → Náhled → Import → Výsledek.</p>
+        <ul class="guide-list">
+          <li><strong>Soubor JSON</strong> — vlastní JSON s písněmi (číslo, název, text, kategorie, obrázek).</li>
+          <li><strong>Tabulka CSV / TSV</strong> — oddělovač čárka, středník, tabulátor nebo svislá čára.</li>
+          <li><strong>Excel (XLSX)</strong> — vybere se list a řádek záhlaví.</li>
+          <li><strong>E-kniha (EPUB)</strong> — kniha se rozdělí na jednotlivé písně.</li>
+          <li><strong>ChordPro</strong> (<code>.cho .chopro .chord .pro .crd</code>) — text s akordy v hranatých závorkách.</li>
+          <li><strong>Mapování</strong> — po výběru souboru přiřadíte pole nebo sloupce (číslo, název, text, kategorie). U EPUB vyberete dělení na písně; u ChordPro rozhodnete, zda akordy zachovat nebo odstranit, a zvolíte kódování.</li>
+          <li><strong>Cíl</strong> — nový nebo existující zpěvník. Import vždy kontroluje čísla pouze v cílovém zpěvníku — ostatní zpěvníky se nemění a existující písně se nepřepisují.</li>
+          <li><strong>Náhled</strong> — vidíte připravené písně, konflikty a přeskočené položky. Konflikt můžete přeskočit nebo písni přiřadit nové číslo; potom potvrďte Importovat.</li>
+          <li>Obrázky a PDF přidáváte při přidání nebo úpravě písně. Import vytváří také textové písně, které se zobrazují jako stránky.</li>
+        </ul>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/06-import-piesni-light.webp" alt="Průvodce importem písní s výběrem formátu zdroje a tlačítkem Vybrat soubor" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Import písní — výběr zdroje (JSON, CSV/TSV, XLSX, EPUB, ChordPro)</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/18-import-nahlad-light.webp" alt="Náhled importu s počtem nalezených a připravených písní a seznamem konfliktů" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Náhled před importem — připravené písně, konflikty a přeskočené položky</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="spevniky">
+        <h2>Moje zpěvníky</h2>
+        <p class="guide-lead">V aplikaci můžete mít více zpěvníků vedle sebe — např. jeden pro sbor a jeden vlastní. Spravujete je v <strong>Nastavení → Moje zpěvníky</strong> (první karta).</p>
+        <ul class="guide-list">
+          <li><strong>Vytvořit nový zpěvník</strong> — založí prázdný zpěvník s vlastními kategoriemi a písněmi. Zadejte název a zkratku (nejvýše 8 znaků); zkratka se zobrazuje u názvů obrazovek.</li>
+          <li>Aktivní zpěvník přepnete klepnutím na jeho kartu v seznamu. Písně, kategorie a anotace jsou pro každý zpěvník oddělené.</li>
+          <li>Zpěvník přejmenujete nebo odstraníte přes <strong>⋮</strong> (s potvrzením). Výchozí zpěvník a poslední zbývající zpěvník nelze odstranit.</li>
+          <li>Odstranění zpěvníku smaže jeho písně a obrázky. Před odstraněním si vytvořte zálohu.</li>
+          <li>Při importu písní vyberete cíl: nový nebo existující zpěvník. Kontrola čísel probíhá pouze v cílovém zpěvníku a existující písně se nemění.</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>Zkratka zpěvníku</strong> se zobrazuje v hlavičce vedle názvu Zpěvník (např. <strong>MS</strong>). Pomáhá rychle rozlišit, který zpěvník je právě aktivní.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/07-moje-spevniky-light.webp" alt="Karta Moje zpěvníky v nastavení se seznamem dvou zpěvníků a tlačítkem Vytvořit nový zpěvník" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Moje zpěvníky — seznam, aktivní zpěvník a vytvoření nového</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="kategorie">
+        <h2>Kategorie</h2>
+        <p class="guide-lead">Výchozí kategorie je <strong>Moje oblíbené</strong>. Další kategorie si vytváříte sami podle potřeby.</p>
+        <ul class="guide-list">
+          <li>K písni můžete přiřadit více kategorií; na kartě písně se zobrazují jako štítky.</li>
+          <li>Vlastní kategorii přidáte při přidávání nebo úpravě písně, případně v okně pro přiřazení kategorie.</li>
+          <li><strong>✎</strong> kategorii přejmenuje, <strong>×</strong> ji odstraní (i z přiřazení k písním).</li>
+          <li>V kategorii můžete <strong>upravit pořadí</strong> písní pomocí tlačítka „Upravit pořadí“.</li>
+          <li>Více písní najednou označíte podržením <strong>Ctrl</strong> (Windows) nebo <strong>Cmd</strong> (Mac) a kategorii přiřadíte tlačítkem Přiřadit.</li>
+          <li>Kategorie můžete přenášet mezi zařízeními bez přenosu celého zpěvníku — viz <a href="#kategorie-prenos">Export a import kategorií</a>.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/12-kategorie-light.webp" alt="Seznam kategorií s počtem písní a tlačítkem Upravit" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Kategorie — seznam, počty písní a režim úprav</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="kategorie-prenos">
+        <h2>Export a import kategorií</h2>
+        <p class="guide-lead">Přenos kategorií přenese <strong>názvy kategorií a přiřazení písní</strong> do jiného zpěvníku nebo zařízení. Není to úplná záloha.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Export kategorií</strong>
+            <p>Nastavení → <strong>Zálohovat</strong> → zaškrtněte <strong>Pouze kategorie</strong> → vyberte zpěvník a kategorie → <strong>Zálohovat</strong>. Vznikne soubor <code>.spv</code>, který obsahuje pouze názvy kategorií a přiřazení písní.</p>
+          </li>
+          <li>
+            <strong>Import kategorií</strong>
+            <p>Nastavení → <strong>Obnova ze zálohy</strong> → vyberte soubor → <strong>Importovat kategorie</strong> → cílový zpěvník → kategorie → <strong>Importovat kategorie</strong>.</p>
+          </li>
+          <li>
+            <strong>Náhled před importem</strong>
+            <p>Aplikace nejprve zobrazí nalezené a nenalezené písně a existující kategorie. Písně se párují nejprve podle čísla, potom podle názvu. Nenalezené písně se do kategorie nepřidají.</p>
+          </li>
+          <li>
+            <strong>Řešení konfliktů</strong>
+            <p>U existující kategorie zvolte <strong>Sloučit</strong>, <strong>Nahradit</strong> nebo <strong>Vytvořit jako novou</strong>. Volba se vztahuje na konfliktní kategorie.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p><strong>Export kategorií není úplná záloha.</strong> Neobsahuje písně, obrázky, anotace ani nastavení. Před importem si vytvořte aktuální zálohu — import může změnit přiřazení písní.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/13-export-kategorie-light.webp" alt="Dialog Záloha s volbou Pouze kategorie, výběrem zpěvníku a seznamem kategorií" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Export kategorií — výběr zpěvníku a kategorií</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/14-import-kategorie-light.webp" alt="Import kategorií s náhledem nalezených písní a volbou Sloučit, Nahradit nebo Vytvořit jako novou" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Import kategorií — náhled a řešení konfliktů</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="anotacie">
+        <h2>Anotace</h2>
+        <p class="guide-lead">Anotace umožňují označit si v písni důležitá místa — zvýraznit text, podtrhnout, přidat rámeček nebo vlastní poznámku.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Otevření editoru</strong>
+            <p>Otevřete píseň a klepněte na tužku <strong>Anotovat</strong> vlevo dole. Editor nabízí nástroje <strong>Posun</strong>, <strong>Výběr</strong>, <strong>Obdélník</strong>, <strong>Zvýrazňovač</strong>, <strong>Podtrhnout</strong>, <strong>Text</strong> a <strong>Guma</strong>.</p>
+          </li>
+          <li>
+            <strong>Barvy a tloušťky</strong>
+            <p>Barvu, tloušťku čáry nebo velikost textu změníte v panelu nástrojů. Tlačítka <strong>Zpět</strong> a <strong>Znovu</strong> vrátí poslední kroky.</p>
+          </li>
+          <li>
+            <strong>Výběr a úprava</strong>
+            <p>Nástrojem <strong>Výběr</strong> anotaci vyberete, posunete, změníte její velikost, upravíte text nebo ji smažete. <strong>Guma</strong> maže tažením.</p>
+          </li>
+          <li>
+            <strong>Ukládání</strong>
+            <p>Anotace se ukládají automaticky; stav ukládání vidíte v panelu (<strong>Ukládám…</strong>, <strong>Uloženo</strong>). Tlačítko <strong>Hotovo</strong> editor zavře.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p>Anotace patří ke konkrétní straně písně. Tlačítka <strong>Skrýt anotace</strong> a <strong>Zobrazit anotace</strong> přepínají jejich viditelnost v prohlížeči. Úplná záloha obsahuje i anotace.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/15-anotacie-editor-light.webp" alt="Editor anotací s panelem nástrojů, zvýrazněným textem a stavem Uloženo" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Editor anotací — nástroje, zvýraznění a automatické ukládání</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="anotacie-prenos">
+        <h2>Export a import anotací</h2>
+        <p class="guide-lead">Samostatný export anotací přenese pouze anotace — bez písní, obrázků, kategorií a nastavení.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Export anotací</strong>
+            <p>Nastavení → <strong>Zálohovat</strong> → zaškrtněte <strong>Pouze anotace</strong> → vyberte rozsah: <strong>konkrétní píseň</strong>, <strong>celý zpěvník</strong> nebo <strong>všechny zpěvníky</strong> → <strong>Zálohovat</strong>. Soubor <code>.spv</code> obsahuje pouze anotace.</p>
+          </li>
+          <li>
+            <strong>Import anotací</strong>
+            <p>Nastavení → <strong>Obnova ze zálohy</strong> → vyberte soubor anotací → vyberte cílový zpěvník a rozsah (<strong>celý zpěvník</strong> nebo <strong>konkrétní píseň</strong>) → <strong>Importovat anotace</strong>.</p>
+          </li>
+          <li>
+            <strong>Párování stran</strong>
+            <p>Písně se párují podle čísla a názvu. Pokud se předloha strany liší, aplikace anotace přeskočí nebo si vyžádá potvrzení; na konci zobrazí počet importovaných a přeskočených anotací.</p>
+          </li>
+          <li>
+            <strong>Řešení konfliktů</strong>
+            <p>U existujících anotací zvolte <strong>Přidat k mým</strong> nebo <strong>Nahradit moje</strong>. Volba se vztahuje na konfliktní strany.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p><strong>Úplná záloha obsahuje i anotace.</strong> Export anotací je pouze jejich samostatný přenos, ne náhrada zálohy.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/16-export-anotacii-light.webp" alt="Dialog Záloha s volbou Pouze anotace a výběrem rozsahu Konkrétní píseň, Celý zpěvník nebo Všechny zpěvníky" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Export anotací — výběr rozsahu</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/17-import-anotacii-light.webp" alt="Import anotací s výběrem cílového zpěvníku a volbou Přidat k mým nebo Nahradit moje" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Import anotací — cílový zpěvník a řešení konfliktů</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="nastavenia">
+        <h2>Nastavení v aplikaci</h2>
+        <p class="guide-lead">Otevřete ⚙ Nastavení. Karty se rozbalují po jedné; nahoře vidíte verzi aplikace.</p>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Moje zpěvníky</h3>
+            <p>Správa zpěvníků — vytvoření, přejmenování, přepnutí a odstranění. Podrobnosti v kapitole <a href="#spevniky">Moje zpěvníky</a>.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Správa písní a nastavení</h3>
+            <p><strong>🔄 Aktualizace aplikace</strong> — kontrola nové verze PWA a odkaz na Google Play.<br>
+            <strong>📥 Obnova ze zálohy</strong> — import šifrované zálohy <code>.spv</code>, staršího <code>.spevnik</code>, <code>.zip</code> nebo <code>.json</code>.<br>
+            <strong>📚 Importovat písně</strong> — import z JSON, CSV/TSV, XLSX, EPUB a ChordPro.<br>
+            <strong>💾 Zálohovat</strong> — export dat do šifrovaného souboru <code>.spv</code>.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Nastavení</h3>
+            <p>Jazyk (SK, CZ, PL, EN), pět akcentových barev, tmavý režim, velikost písma v seznamu, velikost písma aplikace, zvýraznění a ohraničení čísel písní, max. počet písní v číselném filtru (5–20) a instalace PWA.</p>
+          </article>
+          <article class="guide-card">
+            <h3>O aplikaci</h3>
+            <p>ℹ️ O aplikaci a 📘 Jak používat — krátký průvodce přímo v aplikaci.</p>
+          </article>
+        </div>
+
+        <p class="guide-note"><strong>Dvě nastavení pro čitelnost:</strong> velikost písma aplikace mění všechny texty kromě názvů písní; zvýraznění čísel mění velikost dekorativních čísel v seznamu. Volitelné ohraničení přidá jemný barevný obrys podle akcentu.</p>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/08-nastavenia-light.webp" alt="Nastavení s kartami Moje zpěvníky, Správa písní a nastavení, Nastavení a O aplikaci" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Nová rozbalovací Nastavení — karty a verze aplikace</figcaption>
+          </figure>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/20-velkost-pisma-light.webp" alt="Nastavení velikosti písma v seznamu a velikosti písma aplikace" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Velikost písma v seznamu a velikost písma aplikace</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/21-zvyraznenie-cisel-light.webp" alt="Nastavení zvýraznění čísel písní a volitelného ohraničení čísel" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Zvýraznění čísel písní a ohraničení čísel</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="repertoar">
+        <h2>Aktualizace písní</h2>
+        <p class="guide-lead">Repertoár sboru dostanete do aplikace dvěma cestami — obě končí stejným výsledkem.</p>
+        <div class="info-box">
+          <p><strong>A) Premium — aktualizace přímo z webu.</strong> Pokud máte tuto funkci k dispozici, aplikace zobrazí katalog zpěvníků a vybraný balík stáhne bez prohlížeče. Podrobnosti v sekci <a href="#premium">Premium: písně z webu</a>.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>B) Standardní cesta (zdarma).</strong></p>
+          <ol class="guide-steps guide-steps--compact">
+            <li>Na <strong>songbook.linkero.sk</strong> přejděte do patičky stránky → <a href="/cs/rodic-zbor.html">Zpěvníky</a>.</li>
+            <li>Stáhněte ZIP.</li>
+            <li>V aplikaci: Nastavení → Správa písní a nastavení → <strong>Obnova ze zálohy</strong> → Vybrat zálohu…</li>
+          </ol>
+          <p class="guide-note">Stejný postup funguje v prohlížeči, PWA i Android aplikaci. Sbormistr může ZIP poslat i e-mailem — import je stejný.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" id="premium">
+        <h2>Aktualizace písní z webu <span class="guide-chip guide-premium-badge">Premium</span></h2>
+        <p class="guide-lead">Premium rozšiřuje aplikaci o přímou aktualizaci písní z webového katalogu — bez stahování souborů do zařízení a bez prohlížeče.</p>
+        <ul class="guide-list">
+          <li>Aplikace zobrazí <strong>katalog zpěvníků</strong> ke stažení s počtem souborů a datem aktualizace.</li>
+          <li>Balík se stahuje přímo v aplikaci s <strong>indikátorem průběhu</strong>; při nejistém připojení je zřejmé, kdy je hotovo.</li>
+          <li>Stažený balík automaticky pokračuje existující cestou: <strong>obnova ze zálohy</strong> u záloh a kontejnerů, <strong>import písní</strong> u tabulek, EPUB nebo ChordPro.</li>
+          <li>Pokud je na serveru novější balík než naposledy obnovený, aplikace při startu upozorní: <strong>„Aktualizuj zpěvník!“</strong></li>
+        </ul>
+        <div class="info-box">
+          <p>Funkce je součástí <strong>Premium rozšíření</strong>. Pokud ji máte zpřístupněnou, najdete ji v <strong>Nastavení → Správa písní a nastavení → Aktualizovat písně z webu</strong>. Informace o zpřístupnění a podpoře získáte v sekci <a href="/cs/index.html#support">Podpora</a>.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/09-premium-katalog-light.webp" alt="Katalog zpěvníků ke stažení v aplikaci se seznamem složek, počtem souborů a datem aktualizace" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Premium — katalog zpěvníků přímo v aplikaci</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="aktualizacia">
+        <h2>Aktualizace aplikace</h2>
+        <p class="guide-lead">Aktualizace <em>aplikace</em> není totéž jako aktualizace <em>písní</em>. Provádí ji aplikace sama, případně obchod.</p>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Web a PWA</h3>
+            <p>Při nové verzi se zobrazí banner <strong>„Aktualizovat teď“</strong>. Ruční kontrola: Nastavení → Správa písní a nastavení → <strong>🔄 Aktualizace aplikace</strong> → <em>Kontrola aktualizací</em>. Data a písně zůstávají zachované.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Android aplikace</h3>
+            <p>Novou verzi získáte v <strong>Google Play</strong>. V Nastavení → Aktualizace aplikace je i tlačítko <em>Zkontrolovat aktualizaci</em> a <em>Otevřít Google Play</em>.</p>
+          </article>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/10-aktualizacia-aplikacie-light.webp" alt="Modal Aktualizace s tlačítkem Kontrola aktualizací pro webovou aplikaci (PWA)" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Aktualizace aplikace — kontrola nové verze (PWA)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="zaloha">
+        <h2>Záloha a přenos na nové zařízení</h2>
+        <p class="guide-lead">Úplná záloha uloží písně, kategorie, anotace a nastavení. Obnova vrátí data do stejného nebo nového zařízení.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Zálohovat</strong>
+            <p>Nastavení → Správa písní a nastavení → <strong>Zálohovat</strong>. Nejprve zvolte rozsah: všechny zpěvníky, aktuální zpěvník nebo vybrané písně. Potom obsah: Vše, Nastavení a kategorie, nebo Vlastní písně.</p>
+          </li>
+          <li>
+            <strong>Stáhnout šifrovanou zálohu</strong>
+            <p>Výsledkem je soubor <code>.spv</code> — šifrovaný kontejner, který lze otevřít pouze v aplikaci Spevník. Starší zálohy <code>.spevnik</code>, <code>.zip</code> a <code>.json</code> zůstávají podporované.</p>
+          </li>
+          <li>
+            <strong>Obnova ze zálohy</strong>
+            <p>Nastavení → Správa písní a nastavení → <strong>Obnova ze zálohy</strong> → Vybrat zálohu… U nové zálohy vyberte zdrojový zpěvník a cíl: nový zpěvník, sloučení do existujícího nebo původní zpěvník. Při sloučení se písně mohou přidat, přepsat nebo přeskočit. U starších balíků můžete zachovat kategorie a nastavení, importovat pouze chybějící písně nebo označit importované písně jako vlastní.</p>
+          </li>
+        </ol>
+
+        <div class="info-box">
+          <p><strong>Obnova může nahradit existující data.</strong> Před obnovou si vytvořte aktuální zálohu.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>Pokud záloha obsahuje zpěvníky, které už v aplikaci máte</strong>, aplikace před obnovou zobrazí potvrzení a po pokračování vytvoří nové kopie (např. „Můj zpěvník (kopie)“). Po obnově se aplikace restartuje.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>Záloha vs. samostatný přenos.</strong> Úplná záloha obsahuje vše. <a href="#kategorie-prenos">Export kategorií</a> a <a href="#anotacie-prenos">export anotací</a> přenášejí pouze vybraná data a nejsou náhradou zálohy.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/11-zaloha-light.webp" alt="Modal Záloha s volbou Pouze anotace, Pouze kategorie, rozsahem a obsahem zálohy" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Záloha — rozsah, obsah a samostatné režimy přenosu</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/cs/19-obnova-zalohy-light.webp" alt="Modal Obnova ze zálohy s volbou souboru a možnostmi obnovy" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Obnova ze zálohy — výběr souboru a možnosti obnovy</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="faq">
+        <h2>Časté otázky</h2>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Funguje Spevník offline?</h3>
+            <p>Ano. Písně i nastavení jsou uložené lokálně v zařízení. Po načtení aplikace funguje bez internetu — na mši, na zkoušce i na cestách. Internet potřebujete jen k instalaci, aktualizaci, stažení nového repertoáru nebo Premium katalogu.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jak přenesu pouze kategorie nebo anotace?</h3>
+            <p>Použijte samostatný export v okně <strong>Zálohovat</strong>: zaškrtněte <strong>Pouze kategorie</strong> nebo <strong>Pouze anotace</strong>. Import se provádí přes <strong>Obnova ze zálohy</strong>. Tento přenos neobsahuje písně ani nastavení — není náhradou úplné zálohy.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Proč se smazaná píseň někdy vrátí?</h3>
+            <p>Vestavěné písně se nemažou, pouze skrývají — zmizí z aktuálního zpěvníku. Pokud je chcete zpět, obnovte zálohu nebo importujte zpěvník znovu. Vlastní písně (přidané vámi) se mažou natrvalo.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jak přenesu zpěvník na nové zařízení?</h3>
+            <p>V Nastavení zvolte Zálohovat a uložte soubor <code>.spv</code>. Na novém zařízení otevřete Spevník a použijte Obnova ze zálohy se stejným souborem.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jaké formáty mohu použít?</h3>
+            <p>Při přidávání vlastní písně PNG, JPG/JPEG, WebP a PDF (PDF se rozdělí na stránky). Při importu navíc JSON, CSV/TSV, XLSX, EPUB a ChordPro.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Změna jazyka, barev a velikosti písma</h3>
+            <p>V Nastavení změníte jazyk (SK, CZ, PL, EN), pět akcentových barev, tmavý režim, velikost písma v seznamu a velikost písma aplikace. Zvýraznění a ohraničení čísel písní najdete ve stejné kartě.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Aktualizace aplikace nebo písní?</h3>
+            <p>Jsou to dvě různé věci. Aplikaci aktualizuje PWA/Google Play (sekce <a href="#aktualizacia">Aktualizace aplikace</a>), písně získáte přes <a href="#repertoar">aktualizaci písní</a> — standardně stažením zpěvníku a jeho obnovou, případně přes Premium aktualizaci z webu.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Co je soubor .spv?</h3>
+            <p>Šifrovaný kontejner aplikace Spevník. Může obsahovat úplnou zálohu, pouze kategorie nebo pouze anotace. Mimo aplikaci jej nelze rozbalit ani číst.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Zpět nahoru" title="Zpět nahoru">↑</button>
+
+  <footer class="site-footer">
+    <a class="site-footer-brand" href="/cs/index.html">Spevník</a>
+    <div class="footer-links">
+      <a href="/cs/index.html#features">Funkce</a>
+      <a href="/cs/index.html#download">Instalace</a>
+      <a href="/cs/index.html#support">Podpora</a>
+      <a href="/cs/navod.html">Návod</a>
+      <a href="/cs/rodic-zbor.html">Zpěvníky</a>
+    </div>
+    <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+  </footer>
+
+  <script src="/site.js?v=4"></script>
+
+</body>
+
+</html>
+

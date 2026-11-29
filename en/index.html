@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="blue">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#005e9f">
+<meta name="description" content="Digital songbook for choirs – an offline app (PWA and Android). Search by number, title or category, add your own songs, back up and restore. Free, no registration.">
+<title>Spevník – digital songbook for choirs</title>
+<link rel="canonical" href="https://songbook.linkero.sk/en/">
+<link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/">
+<link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/">
+<link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/">
+<link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/">
+<link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spevník">
+<meta property="og:title" content="Spevník – digital songbook for choirs">
+<meta property="og:description" content="An offline songbook for choirs – search by number, title or category, add your own songs, back up and restore. Free, no registration.">
+<meta property="og:url" content="https://songbook.linkero.sk/en/">
+<meta property="og:image" content="https://songbook.linkero.sk/icon-512.png">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="pl_PL">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <a class="site-header-brand" href="/en/index.html">
+    <img src="/icon-192.png" alt="" width="28" height="28">
+    Spevník
+  </a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+    <span class="nav-toggle-box" aria-hidden="true">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </span>
+  </button>
+</header>
+<nav class="site-nav-panel" id="site-nav" aria-label="Main navigation">
+  <ul class="site-nav">
+    <li><a href="#features">Features</a></li>
+    <li><a href="#download">Install</a></li>
+    <li><a href="#support">Support</a></li>
+    <li><a href="/en/navod.html">Guide</a></li>
+    <li><a href="/en/rodic-zbor.html">Songbooks</a></li>
+    <li><a href="#apps">Apps</a></li>
+  </ul>
+  <div class="lang-switch" role="group" aria-label="Page language">
+    <a href="/" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+    <a href="/cs/" hreflang="cs" lang="cs" title="Čeština">CZ</a>
+    <a href="/pl/" hreflang="pl" lang="pl" title="Polski">PL</a>
+    <a href="/en/" hreflang="en" lang="en" title="English" aria-current="true">EN</a>
+  </div>
+</nav>
+<button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Digital songbook for choirs</div>
+    <h1>Your songs,<br>always <em>at hand</em></h1>
+    <p class="hero-sub">
+      Spevník is an offline app (PWA and Android) — your songs are always at hand. Search by number, title or category, add your own songs (PNG, JPG, WebP, PDF), annotate your sheet music, back up and restore .SPV files. You'll find the current song list in the <a href="/en/rodic-zbor.html">Songbooks</a> section of this site. Free, no registration.
+    </p>
+    <div class="hero-ctas">
+      <a href="https://play.google.com/apps/testing/sk.linkero.spevnik" target="_blank" rel="noopener" class="btn-primary">
+        ↓ Download the app
+      </a>
+      <a href="https://spevnik-ten.vercel.app/" target="_blank" class="btn-secondary">
+        Open in browser →
+      </a>
+    </div>
+    <div class="hero-note">100 % offline once loaded · Free · No registration</div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone-wrap">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="ps-bar">
+            <div class="ps-title">Spevník</div>
+            <div class="ps-settings" aria-hidden="true">⚙</div>
+          </div>
+          <div class="ps-tabs">
+            <div class="ps-tab">ABC</div>
+            <div class="ps-tab active">All</div>
+            <div class="ps-tab">📘</div>
+          </div>
+          <div class="ps-list">
+            <div class="ps-item">
+              <div class="ps-item-num">#12</div>
+              <div class="ps-item-name">Aleluja, chváľte Pána</div>
+            </div>
+            <div class="ps-item">
+              <div class="ps-item-num">#15</div>
+              <div class="ps-item-name">Kristus vstal z mŕtvych</div>
+            </div>
+            <div class="ps-item">
+              <div class="ps-item-num">#18</div>
+              <div class="ps-item-name">Svätý, svätý, svätý</div>
+            </div>
+          </div>
+          <div class="ps-dock" aria-hidden="true">
+            <span class="ps-dock-item active">Spevník</span>
+            <span class="ps-dock-item">123</span>
+            <span class="ps-dock-item">Search</span>
+            <span class="ps-dock-item">Favourites</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-label">What the app can do</div>
+  <h2>Everything a choir needs</h2>
+  <p class="section-intro">From quick search to downloading your choir's current repertoire — all in one offline app.</p>
+
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon">🔍</div>
+      <div class="feat-title">Quick search</div>
+      <p class="feat-desc">Filter by number, title or category. The 123 / ABC / All / Categories toggles; a bottom bar on mobile.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔁</div>
+      <div class="feat-title">Multifunctional 123/ABC</div>
+      <p class="feat-desc">A short tap opens the ranges for the current mode. A long press switches between number and alphabetical view.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📷</div>
+      <div class="feat-title">Your own songs</div>
+      <p class="feat-desc">Add PNG, JPG, WebP or PDF — spreads included. With a well-formed file name (e.g. 123a_Title.jpg) the number and title are pre-filled.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏷️</div>
+      <div class="feat-title">Categories</div>
+      <p class="feat-desc">Custom categories; the default is My favourites. Several categories per song, renaming, deletion and custom song order.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📚</div>
+      <div class="feat-title">Multiple songbooks</div>
+      <p class="feat-desc">A songbook for the choir and one for yourself. Each has separate songs, categories and annotations; the active songbook abbreviation is in the header.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏷️</div>
+      <div class="feat-title">Category transfer</div>
+      <p class="feat-desc">Separate category export and import with song assignments. For a conflict, choose merge, replace or create as new.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🖼️</div>
+      <div class="feat-title">Open song</div>
+      <p class="feat-desc">Double-tap or pinch to zoom, drag to pan. Multi-page songs are switched with a swipe and a page indicator; annotations open from the viewer too.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">✏️</div>
+      <div class="feat-title">Annotations</div>
+      <p class="feat-desc">Highlighting, underlining, boxes and text notes. Separate annotation export and import for one song, a songbook or all songbooks.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">👆</div>
+      <div class="feat-title">Edit and delete</div>
+      <p class="feat-desc">Swipe right on a song card to edit. Swipe left to delete with a confirmation.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📥</div>
+      <div class="feat-title">Song list downloads</div>
+      <p class="feat-desc">In the site footer, the Songbooks section → download the SPV. Import in the app via Restore from backup — the same on the web and on Android.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🗂️</div>
+      <div class="feat-title">Song import</div>
+      <p class="feat-desc">JSON, CSV/TSV, Excel, EPUB and ChordPro. Column mapping, preview and conflict resolution before importing into a new or existing songbook.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">💾</div>
+      <div class="feat-title">Backup and restore</div>
+      <p class="feat-desc">Export the whole songbook as an encrypted .SPV including annotations. When restoring you choose the scope, content and target songbook.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📶</div>
+      <div class="feat-title">Offline</div>
+      <p class="feat-desc">All songs and settings are stored locally on your device. Once loaded, Spevník works without internet — at Mass, at rehearsal, anywhere.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🎨</div>
+      <div class="feat-title">Dark mode and accent</div>
+      <p class="feat-desc">Dark mode with a single toggle. Five accent colours (blue, teal, amber, rose, violet) in the app settings.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔤</div>
+      <div class="feat-title">Typeface adjustments</div>
+      <p class="feat-desc">App font size 100–150 %, a separate song title size, three number emphasis levels and an optional coloured outline.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🌍</div>
+      <div class="feat-title">Language</div>
+      <p class="feat-desc">App interface in Slovak, Czech, Polish or English. Choose it in Settings → Language.</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <strong>Your choir's current repertoire:</strong> download the SPV in the <a href="/en/rodic-zbor.html">Songbooks</a> section and import it in the app via <strong>Settings → Songs and settings → Restore from backup</strong>.
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <div class="section-label">Install</div>
+  <h2>Choose how to<br>get started</h2>
+  <p class="section-intro">Spevník works both as a web app and as a native Android app. Both versions are free.</p>
+
+  <div class="download-cards">
+    <div class="dl-card featured">
+      <div class="dl-badge">Recommended</div>
+      <div class="dl-platform">Android</div>
+      <div class="dl-name">Google Play</div>
+      <p class="dl-desc">Native Android app with the same features as the PWA — offline, categories, backup and restore.</p>
+      <ul class="dl-features">
+        <li>Full offline support</li>
+        <li>Backup, restore and your own songs</li>
+        <li>Up-to-date songbook via Songbooks on the website → Restore from backup</li>
+        <li>Swipe gestures optimised for mobile</li>
+      </ul>
+      <a href="https://play.google.com/apps/testing/sk.linkero.spevnik" target="_blank" rel="noopener" class="dl-btn">Get it on Google Play</a>
+    </div>
+
+    <div class="dl-card">
+      <div class="dl-platform">Web / iOS / Desktop</div>
+      <div class="dl-name">PWA / Browser</div>
+      <p class="dl-desc">Open it in your browser or add it to your home screen. No store installation, the same features as the APK.</p>
+      <ul class="dl-features">
+        <li>Works on iOS, Android and desktop</li>
+        <li>Add to home screen (PWA)</li>
+        <li>Import SPV via Restore from backup</li>
+        <li>Download the songbook in the Songbooks section in the site footer</li>
+        <li>Language SK / CS / PL / EN</li>
+      </ul>
+      <a href="https://spevnik-ten.vercel.app/" target="_blank" class="dl-btn ghost">Open in browser</a>
+    </div>
+  </div>
+
+  <p class="play-note">
+    ⓘ&nbsp; The app is available in testing on Google Play (requires signing in with a tester Google account).
+  </p>
+</section>
+
+<!-- SUPPORT / FAQ + CONTACT -->
+<section id="support">
+  <div class="section-label">Support</div>
+  <h2>Help and contact</h2>
+  <p class="section-intro">Found a bug? Have an idea for an improvement? Take a look at the <a href="/en/navod.html">guide</a> or write to us.</p>
+
+  <div class="support-layout">
+    <div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-q">How do I download the current song list?</div>
+          <div class="faq-a">On songbook.linkero.sk scroll down to the footer and open Songbooks. Download the SPV. In the app: Settings → Songs and settings → Restore from backup → Choose backup…</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Does Spevník work offline?</div>
+          <div class="faq-a">Yes. Once the songs are loaded, all data is stored locally on your device. The app works without internet — at Mass, at rehearsal or on the road.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Which file formats are supported?</div>
+          <div class="faq-a">When adding your own song we support PNG, JPG/JPEG, WebP and PDF. A PDF is split into separate pages automatically. Two-page songs are added via Page 1 and Page 2.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How do categories and “Favourites” in the bottom bar work?</div>
+          <div class="faq-a">The Favourites button opens the category filter (not stars). The default category is My favourites; create more while adding a song or in the assign-category window. You can export and import categories separately.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">How do I transfer categories or annotations?</div>
+          <div class="faq-a">In Settings open Back up and tick Categories only or Annotations only. Import through Restore from backup. The separate transfer contains no songs or settings — it is not a replacement for a full backup.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Can I have multiple songbooks?</div>
+          <div class="faq-a">Yes. In Settings → My songbooks create a new songbook and enter a name and abbreviation. Songs, categories and annotations are separate for each songbook.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I move the songbook to a new device?</div>
+          <div class="faq-a">In Settings choose Back up and download the SPV. On the new device open Spevník and use Restore from backup with the same file.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How does a choir director share songs with the choir?</div>
+          <div class="faq-a">The choir director makes the SPV available in the Songbooks section of this site. They can also send the same SPV by email or messenger — members import it via Restore from backup.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">What does the 123/ABC button in the bottom bar do?</div>
+          <div class="faq-a">A short tap opens the range picker (by number or alphabet). A long press switches between 123 and ABC mode — the button label on the bar changes too.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I add or edit a song?</div>
+          <div class="faq-a">Add a new song with the + button in the header. Edit: swipe right on the song card and tap the pencil. Delete: swipe left and confirm in the dialog.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Can I change the app language or colour?</div>
+          <div class="faq-a">Yes. In Settings you can change the language (SK, CS, PL, EN), dark mode, five accent colours, song list font size, app font size, song number emphasis and outline, and the maximum number of songs in the number filter (5–20).</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">How do I update the app itself (PWA)?</div>
+          <div class="faq-a">When a new version is available, an “Update now” banner appears. You can also go to Settings → Songs and settings → App update → Check for updates. This updates the app, not the song list.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <h3>Write to us</h3>
+      <p>Be specific — it helps us respond faster.</p>
+
+      <div class="form-group">
+        <label>Message type</label>
+        <div class="type-chips">
+          <div class="chip active" onclick="selectChip(this)">🐛 Bug</div>
+          <div class="chip" onclick="selectChip(this)">💡 Idea</div>
+          <div class="chip" onclick="selectChip(this)">❓ Question</div>
+          <div class="chip" onclick="selectChip(this)">🙌 Other</div>
+        </div>
+      </div>
+
+      <form id="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Name (optional)</label>
+            <input type="text" name="sender_name" placeholder="John Smith" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label>Email (for a reply)</label>
+            <input type="email" name="sender_email" placeholder="john@example.com" autocomplete="email">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Platform</label>
+          <select name="platform">
+            <option>Android app (Google Play)</option>
+            <option>Web / PWA</option>
+            <option>iOS (Safari)</option>
+            <option>Desktop (browser)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Message *</label>
+          <textarea name="message" required placeholder="Describe the problem or idea as precisely as you can…"></textarea>
+        </div>
+        <button type="submit" class="form-submit btn-primary btn-block">Send message →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER APPS -->
+<section id="apps">
+  <div class="section-label">Other projects</div>
+  <h2>Apps by the author</h2>
+  <p class="section-intro">More tools for choirs, parishes and communities — in the works.</p>
+
+  <div class="apps-grid">
+    <div class="app-card">
+      <div class="app-icon">🎵</div>
+      <div class="app-name">Spevník</div>
+      <p class="app-desc">A digital songbook for managing and viewing songs. This app.</p>
+      <div class="app-tag">Available</div>
+    </div>
+    <div class="app-card is-muted">
+      <div class="app-icon">📅</div>
+      <div class="app-name">Bureaucracy translator</div>
+      <p class="app-desc">Not sure what that letter from an office or a company means? The bureaucracy translator will help.</p>
+      <div class="app-tag is-muted">In the works</div>
+    </div>
+    <div class="app-card is-muted">
+      <div class="app-icon">📖</div>
+      <div class="app-name">Lektor</div>
+      <p class="app-desc">Kaizen.</p>
+      <div class="app-tag is-muted">In the works</div>
+    </div>
+    <div class="app-card is-muted is-dashed">
+      <div class="app-icon">＋</div>
+      <div class="app-name">Your idea?</div>
+      <p class="app-desc">Have an idea for another tool for a choir or parish? Tell us.</p>
+      <div class="app-tag is-action" onclick="document.getElementById('support').scrollIntoView({behavior:'smooth'})">Suggest →</div>
+    </div>
+  </div>
+</section>
+
+<button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Back to top" title="Back to top">↑</button>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <a class="site-footer-brand" href="/en/index.html">Spevník</a>
+  <div class="footer-links">
+    <a href="#features">Features</a>
+    <a href="#download">Install</a>
+    <a href="#support">Support</a>
+    <a href="/en/navod.html">Guide</a>
+    <a href="#apps">Apps</a>
+    <a href="/en/rodic-zbor.html">Songbooks</a>
+  </div>
+  <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+</footer>
+
+<script>
+  function selectChip(el) {
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+  }
+  const FEEDBACK_MAIL = 'linkero.sk@gmail.com';
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const btn = form.querySelector('.form-submit');
+    const message = (form.elements.message?.value || '').trim();
+    if (!message) return;
+
+    const chip = document.querySelector('.chip.active');
+    const typeLabel = (chip?.textContent || '').trim() || 'Message';
+    const platform = form.elements.platform?.value || '';
+    const senderName = (form.elements.sender_name?.value || '').trim();
+    const senderEmail = (form.elements.sender_email?.value || '').trim();
+
+    const subject = `[SPEVNÍK] ${typeLabel}`;
+    let body = `Type: ${typeLabel}\n`;
+    body += `Platform: ${platform}\n`;
+    if (senderName) body += `Name: ${senderName}\n`;
+    if (senderEmail) body += `Reply-to email: ${senderEmail}\n`;
+    body += `\n---\n\n${message}`;
+
+    let mailto = `mailto:${FEEDBACK_MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (mailto.length > 2000) {
+      body = body.slice(0, 2000 - 120) + '\n\n[… message shortened because of the email link limit]';
+      mailto = `mailto:${FEEDBACK_MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    window.location.href = mailto;
+
+    btn.textContent = '✓ Open your email client and send the message';
+    btn.style.background = 'var(--success)';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = 'Send message →';
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 5000);
+  }
+</script>
+<script src="/site.js?v=4"></script>
+</body>
+</html>
+

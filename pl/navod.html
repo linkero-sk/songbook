@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="pl" data-accent="blue">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#005e9f">
+  <meta name="description" content="Rozszerzony przewodnik po aplikacji Spevník – wiele śpiewników, kategorie z eksportem i importem, adnotacje, własne pieśni, import, kopie zapasowe i aktualizacje.">
+  <title>Jak korzystać ze Spevníka – przewodnik</title>
+  <link rel="canonical" href="https://songbook.linkero.sk/pl/navod.html">
+  <link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/navod.html">
+  <link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/navod.html">
+  <link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/navod.html">
+  <link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/navod.html">
+  <link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/navod.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Spevník">
+  <meta property="og:title" content="Jak korzystać ze Spevníka – przewodnik">
+  <meta property="og:description" content="Rozszerzony przewodnik po aplikacji Spevník dla przeglądarki, PWA i Androida – lista pieśni, kategorie, import, kopie zapasowe i aktualizacje.">
+  <meta property="og:url" content="https://songbook.linkero.sk/pl/navod.html">
+  <meta property="og:image" content="https://songbook.linkero.sk/icon-512.png">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="en_US">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+
+<body>
+
+  <header class="site-header site-header--sub">
+    <a class="site-header-brand" href="/pl/index.html">
+      <img src="/icon-192.png" alt="" width="28" height="28">
+      Spevník
+    </a>
+    <a class="site-header-back" href="/pl/index.html">← Wstecz na stronę główną</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu" data-label-open="Otwórz menu" data-label-close="Zamknij menu">
+      <span class="nav-toggle-box" aria-hidden="true">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </span>
+    </button>
+  </header>
+
+  <nav class="site-nav-panel" id="site-nav" aria-label="Główna nawigacja">
+    <ul class="site-nav">
+      <li class="site-nav-item-back"><a href="/pl/index.html">← Wstecz na stronę główną</a></li>
+      <li><a href="/pl/index.html#features">Funkcje</a></li>
+      <li><a href="/pl/index.html#download">Instalacja</a></li>
+      <li><a href="/pl/index.html#support">Pomoc</a></li>
+      <li><a href="/pl/navod.html">Przewodnik</a></li>
+      <li><a href="/pl/rodic-zbor.html">Śpiewniki</a></li>
+      <li><a href="/pl/index.html#apps">Aplikacje</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Język strony">
+      <a href="/navod.html" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+      <a href="/cs/navod.html" hreflang="cs" lang="cs" title="Čeština">CZ</a>
+      <a href="/pl/navod.html" hreflang="pl" lang="pl" title="Polski" aria-current="true">PL</a>
+      <a href="/en/navod.html" hreflang="en" lang="en" title="English">EN</a>
+    </div>
+  </nav>
+
+  <button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+  <main class="guide-page">
+
+    <header class="guide-hero">
+      <div class="section-label">Przewodnik</div>
+      <h1>Jak korzystać ze Spevníka</h1>
+      <p class="page-intro">Rozszerzony przewodnik dla przeglądarki, PWA i aplikacji na Androida — wiele śpiewników, kategorie z eksportem i importem, adnotacje, kopie zapasowe i aktualizacje. Skróconą wersję zawsze znajdziesz bezpośrednio w aplikacji: <strong>Ustawienia → 📘 Jak korzystać</strong>.</p>
+    </header>
+
+        <nav class="guide-toc" aria-label="Spis treści">
+      <p class="guide-toc-title">Spis treści</p>
+      <div class="guide-toc-grid">
+        <a href="#rychly-start" class="guide-toc-btn">Szybki start</a>
+        <a href="#spodna-lista" class="guide-toc-btn">Dolny pasek</a>
+        <a href="#otvorena-piesen" class="guide-toc-btn">Otwarta pieśń</a>
+        <a href="#swipe" class="guide-toc-btn">Swipe i usuwanie</a>
+        <a href="#strany" class="guide-toc-btn">Pieśni wielostronicowe</a>
+        <a href="#pridanie" class="guide-toc-btn">Dodawanie pieśni</a>
+        <a href="#import" class="guide-toc-btn">Import pieśni</a>
+        <a href="#spevniky" class="guide-toc-btn">Moje śpiewniki</a>
+        <a href="#kategorie" class="guide-toc-btn">Kategorie</a>
+        <a href="#kategorie-prenos" class="guide-toc-btn">Eksport i import kategorii</a>
+        <a href="#anotacie" class="guide-toc-btn">Adnotacje</a>
+        <a href="#anotacie-prenos" class="guide-toc-btn">Eksport i import adnotacji</a>
+        <a href="#nastavenia" class="guide-toc-btn">Ustawienia</a>
+        <a href="#repertoar" class="guide-toc-btn">Aktualizacja pieśni</a>
+        <a href="#premium" class="guide-toc-btn">Premium: pieśni z internetu</a>
+        <a href="#aktualizacia" class="guide-toc-btn">Aktualizacja aplikacji</a>
+        <a href="#zaloha" class="guide-toc-btn">Kopia i przenoszenie</a>
+        <a href="#faq" class="guide-toc-btn">Częste pytania</a>
+      </div>
+    </nav>
+
+    <div class="guide-content">
+      <section class="guide-section" id="rychly-start">
+        <h2>Szybki start</h2>
+        <ol class="guide-steps">
+          <li>
+            <strong>Tryb widoku</strong>
+            <p>Użyj przełączników <span class="guide-chip">123</span> <span class="guide-chip">ABC</span> <span class="guide-chip">Wszystko</span> <span class="guide-chip">Kategorie</span>. Na telefonie niektóre przełączniki mogą być ukryte — zakresy otworzysz dolnym przyciskiem 123/ABC.</p>
+          </li>
+          <li>
+            <strong>Filtr lub wyszukiwanie</strong>
+            <p>Wybierz zakres liczb lub liter, ewentualnie otwórz wyszukiwanie. Aktywny filtr anulujesz przyciskiem ✕.</p>
+          </li>
+          <li>
+            <strong>Otwieranie pieśni</strong>
+            <p>Stuknij kartę pieśni. Kategorię przypiszesz ikoną książki 📘 na karcie. W otwartej pieśni pojawił się ołówek <strong>Adnotuj</strong>.</p>
+          </li>
+        </ol>
+
+        <div class="info-box">
+          <p><strong>Onboarding przy pierwszym uruchomieniu.</strong> Gdy otwarty śpiewnik jest pusty, w miejscu pieśni pojawi się karta instrukcyjna <strong>„Jak dodać pierwszą pieśń”</strong> z odznaką 📘 i tekstem „Stuknij, aby otworzyć instrukcję”. Otworzy się krótki przewodnik po aplikacji. Po dodaniu lub zaimportowaniu pierwszej pieśni karta zniknie i pojawi się zwykła lista.</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Wiele śpiewników.</strong> Obok nazwy <strong>Śpiewnik</strong> widzisz skrót aktywnego śpiewnika (np. <strong>MS</strong>). Listę, tworzenie i przełączanie śpiewników znajdziesz w rozdziale <a href="#spevniky">Moje śpiewniki</a>.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/01-rychly-start-light.webp" alt="Lista pieśni z numerami, kategoriami, skrótem aktywnego śpiewnika i dolnym paskiem" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Lista pieśni, kategorie i skrót aktywnego śpiewnika</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="spodna-lista">
+        <h2>Dolny pasek (na telefonie)</h2>
+        <ul class="guide-list">
+          <li><strong>Śpiewnik</strong> — pełna lista pieśni według numeru.</li>
+          <li><strong>123 / ABC</strong> — krótkie stuknięcie otwiera zakresy; długie przytrzymanie (około pół sekundy) przełącza między trybem numerów i alfabetycznym.</li>
+          <li><strong>Szukaj</strong> — wyszukiwanie według numeru lub nazwy; na telefonie otwiera się w osobnym oknie.</li>
+          <li><strong>Ulubione</strong> — otwiera filtr kategorii (nie gwiazdki).</li>
+        </ul>
+        <p class="guide-note">Zakresy tworzą się automatycznie zależnie od liczby pieśni. Liczbę pieśni w jednym zakresie liczbowym ustawisz w <a href="#nastavenia">Ustawieniach</a> (5–20).</p>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/02-spodna-lista-light.webp" alt="Dolny pasek z przyciskami Śpiewnik, 123, Szukaj i Ulubione oraz otwarty wybór zakresów liczbowych" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Dolny pasek i wybór zakresów po krótkim stuknięciu 123/ABC</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="otvorena-piesen">
+        <h2>Otwarta pieśń</h2>
+        <ul class="guide-list">
+          <li>Dwukrotne stuknięcie lub dwuklik = szybkie powiększenie.</li>
+          <li>Pinch (dwa palce) = płynne powiększenie.</li>
+          <li>Przy powiększeniu przesuwasz obraz palcem lub myszą.</li>
+          <li>Krzyżyk ✕ chowa się przy powiększeniu, aby nie przeszkadzał; po powrocie do normalnej skali pojawia się ponownie.</li>
+          <li>Pieśni wielostronicowe: przeciągnięcie w lewo/prawo + wskaźnik strony (np. 1/2).</li>
+          <li>Ołówek <strong>Adnotuj</strong> w lewym dolnym rogu otwiera edytor adnotacji; ikona książki przypisuje pieśń do kategorii.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/03-otvorena-piesen-light.webp" alt="Otwarta pieśń na pełnym ekranie z krzyżykiem, przyciskiem Adnotuj i przyciskiem kategorii" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Otwarta pieśń — powiększenie, przesuwanie, adnotacje i zamknięcie krzyżykiem</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="swipe">
+        <h2>Przeciąganie palcem po karcie</h2>
+        <div class="guide-swipe-legend">
+          <div class="guide-swipe-item">
+            <span class="guide-swipe-arrow">←</span>
+            <div>
+              <strong>Przeciągnięcie w lewo</strong>
+              <p>Następnie stuknij ikonę kosza — usunięcie pieśni z potwierdzeniem.</p>
+            </div>
+          </div>
+          <div class="guide-swipe-item">
+            <span class="guide-swipe-arrow">→</span>
+            <div>
+              <strong>Przeciągnięcie w prawo</strong>
+              <p>Następnie stuknij ołówek — edycja pieśni.</p>
+            </div>
+          </div>
+        </div>
+        <div class="info-box">
+          <p><strong>Wbudowana pieśń jest tylko ukrywana</strong> — znika z bieżącego śpiewnika, ale można ją przywrócić z kopii zapasowej lub importem. <strong>Własna pieśń</strong> (dodana przez Ciebie) zostanie po potwierdzeniu usunięta trwale.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" id="strany">
+        <h2>Pieśni dwu- i wielostronicowe</h2>
+        <p class="guide-lead">Jeśli pieśń ma więcej stron, na liście pojawi się jako jedna karta z odznaką <span class="guide-chip">2×</span> lub <span class="guide-chip">3×</span>.</p>
+        <ul class="guide-list">
+          <li>Strony są łączone według tego samego numeru i nazwy — np. <code>45</code> i <code>45a</code>.</li>
+          <li>W otwartej pieśni między stronami przełączasz przeciągnięciem w lewo/prawo; w rogu widzisz wskaźnik strony (np. 2/2).</li>
+          <li>Nową dwustronicową pieśń dodasz w formularzu, wypełniając pole <strong>Strona 2</strong>. Dla każdej strony możesz wybrać osobny obraz lub PDF.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/04-viacstranove-light.webp" alt="Dwustronicowa pieśń otwarta ze wskaźnikiem strony 1/2" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Dwustronicowa pieśń — wskaźnik strony i przełączanie przeciągnięciem</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="pridanie">
+        <h2>Dodawanie pieśni (+)</h2>
+        <p class="guide-lead">W nagłówku stuknij <strong>+</strong>; otworzy się formularz „Dodaj nową pieśń”. Pieśń zostanie zapisana w aktywnym śpiewniku.</p>
+        <ul class="guide-list">
+          <li>Obsługiwane formaty: <strong>PNG, JPG/JPEG, WebP, PDF</strong> (PDF zostanie podzielony na strony).</li>
+          <li>Pieśń dwustronicowa: wypełnij Strona 1 i opcjonalnie Strona 2.</li>
+          <li>Przy poprawnej nazwie pliku (np. <code>123a_Moja_Nazwa.jpg</code>) numer i nazwa zostaną wstępnie wypełnione.</li>
+          <li>Kategorię możesz przypisać od razu w formularzu lub później na karcie pieśni.</li>
+          <li>Pieśni tekstowe bez obrazu powstają z importu JSON, tabeli, EPUB lub ChordPro; w przeglądarce wyświetlają się jako strony.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/05-pridanie-piesne-light.webp" alt="Formularz Dodaj nową pieśń z polami numer, nazwa i wyborem pliku" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Formularz dodawania własnej pieśni</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="import">
+        <h2>Import pieśni</h2>
+        <p class="guide-lead">Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>📚 Importuj pieśni</strong>. Kreator prowadzi przez kroki Źródło → Mapowanie → Cel → Podgląd → Import → Wynik.</p>
+        <ul class="guide-list">
+          <li><strong>Plik JSON</strong> — własny JSON z pieśniami (numer, nazwa, tekst, kategorie, obraz).</li>
+          <li><strong>Tabela CSV / TSV</strong> — separator przecinek, średnik, tabulator lub pionowa kreska.</li>
+          <li><strong>Excel (XLSX)</strong> — wybierasz arkusz i wiersz nagłówka.</li>
+          <li><strong>E-book (EPUB)</strong> — książka zostanie podzielona na poszczególne pieśni.</li>
+          <li><strong>ChordPro</strong> (<code>.cho .chopro .chord .pro .crd</code>) — tekst z akordami w nawiasach kwadratowych.</li>
+          <li><strong>Mapowanie</strong> — po wybraniu pliku przypiszesz pola lub kolumny (numer, nazwa, tekst, kategorie). W EPUB wybierzesz podział na pieśni; w ChordPro zdecydujesz, czy zachować akordy, czy je usunąć, i wybierzesz kodowanie.</li>
+          <li><strong>Cel</strong> — nowy lub istniejący śpiewnik. Import zawsze sprawdza numery tylko w śpiewniku docelowym — pozostałe śpiewniki się nie zmieniają, a istniejące pieśni nie są nadpisywane.</li>
+          <li><strong>Podgląd</strong> — widzisz przygotowane pieśni, konflikty i pominięte pozycje. Konflikt możesz pominąć lub nadać pieśni nowy numer; następnie potwierdź Importuj.</li>
+          <li>Obrazy i PDF dodajesz przy dodawaniu lub edycji pieśni. Import tworzy też pieśni tekstowe, wyświetlane jako strony.</li>
+        </ul>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/06-import-piesni-light.webp" alt="Kreator importu pieśni z wyborem formatu źródła i przyciskiem Wybierz plik" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Import pieśni — wybór źródła (JSON, CSV/TSV, XLSX, EPUB, ChordPro)</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/18-import-nahlad-light.webp" alt="Podgląd importu z liczbą znalezionych i przygotowanych pieśni oraz listą konfliktów" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Podgląd przed importem — przygotowane pieśni, konflikty i pominięte pozycje</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="spevniky">
+        <h2>Moje śpiewniki</h2>
+        <p class="guide-lead">W aplikacji możesz mieć wiele śpiewników obok siebie — np. jeden dla chóru i jeden własny. Zarządzasz nimi w <strong>Ustawienia → Moje śpiewniki</strong> (pierwsza karta).</p>
+        <ul class="guide-list">
+          <li><strong>Utwórz nowy śpiewnik</strong> — zakłada pusty śpiewnik z własnymi kategoriami i pieśniami. Podaj nazwę i skrót (maksymalnie 8 znaków); skrót pojawia się przy nazwach ekranów.</li>
+          <li>Aktywny śpiewnik przełączysz stuknięciem jego karty na liście. Pieśni, kategorie i adnotacje są oddzielne dla każdego śpiewnika.</li>
+          <li>Śpiewnik zmienisz lub usuniesz przez <strong>⋮</strong> (z potwierdzeniem). Domyślnego i ostatniego pozostałego śpiewnika nie można usunąć.</li>
+          <li>Usunięcie śpiewnika usuwa jego pieśni i obrazy. Przed usunięciem utwórz kopię zapasową.</li>
+          <li>Przy imporcie pieśni wybierzesz cel: nowy lub istniejący śpiewnik. Numery są sprawdzane tylko w śpiewniku docelowym, a istniejące pieśni się nie zmieniają.</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>Skrót śpiewnika</strong> pojawia się w nagłówku obok nazwy Śpiewnik (np. <strong>MS</strong>). Pomaga szybko rozpoznać, który śpiewnik jest aktywny.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/07-moje-spevniky-light.webp" alt="Karta Moje śpiewniki w ustawieniach z listą dwóch śpiewników i przyciskiem Utwórz nowy śpiewnik" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Moje śpiewniki — lista, aktywny śpiewnik i tworzenie nowego</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="kategorie">
+        <h2>Kategorie</h2>
+        <p class="guide-lead">Domyślna kategoria to <strong>Moje ulubione</strong>. Kolejne kategorie tworzysz samodzielnie w miarę potrzeb.</p>
+        <ul class="guide-list">
+          <li>Do pieśni możesz przypisać wiele kategorii; na karcie pieśni pojawiają się jako etykiety.</li>
+          <li>Własną kategorię dodasz przy dodawaniu lub edycji pieśni, ewentualnie w oknie przypisywania kategorii.</li>
+          <li><strong>✎</strong> zmienia nazwę kategorii, <strong>×</strong> ją usuwa (także z przypisań do pieśni).</li>
+          <li>W kategorii możesz <strong>zmienić kolejność</strong> pieśni przyciskiem „Edytuj kolejność”.</li>
+          <li>Więcej pieśni naraz oznaczysz, przytrzymując <strong>Ctrl</strong> (Windows) lub <strong>Cmd</strong> (Mac), a kategorię przypiszesz przyciskiem Przypisz.</li>
+          <li>Kategorie możesz przenosić między urządzeniami bez przenoszenia całego śpiewnika — zobacz <a href="#kategorie-prenos">Eksport i import kategorii</a>.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/12-kategorie-light.webp" alt="Lista kategorii z liczbą pieśni i przyciskiem Edytuj" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Kategorie — lista, liczby pieśni i tryb edycji</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="kategorie-prenos">
+        <h2>Eksport i import kategorii</h2>
+        <p class="guide-lead">Transfer kategorii przenosi <strong>nazwy kategorii i przypisania pieśni</strong> do innego śpiewnika lub urządzenia. To nie jest pełna kopia zapasowa.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Eksport kategorii</strong>
+            <p>Ustawienia → <strong>Kopia zapasowa</strong> → zaznacz <strong>Tylko kategorie</strong> → wybierz śpiewnik i kategorie → <strong>Kopia zapasowa</strong>. Powstanie plik <code>.spv</code>, który zawiera tylko nazwy kategorii i przypisania pieśni.</p>
+          </li>
+          <li>
+            <strong>Import kategorii</strong>
+            <p>Ustawienia → <strong>Przywracanie z kopii</strong> → wybierz plik → <strong>Importuj kategorie</strong> → śpiewnik docelowy → kategorie → <strong>Importuj kategorie</strong>.</p>
+          </li>
+          <li>
+            <strong>Podgląd przed importem</strong>
+            <p>Aplikacja najpierw pokaże znalezione i nieznalezione pieśni oraz istniejące kategorie. Pieśni są dopasowywane najpierw po numerze, potem po nazwie. Nieznalezione pieśni nie zostaną dodane do kategorii.</p>
+          </li>
+          <li>
+            <strong>Rozwiązywanie konfliktów</strong>
+            <p>Przy istniejącej kategorii wybierz <strong>Scal</strong>, <strong>Zastąp</strong> lub <strong>Utwórz jako nową</strong>. Wybór dotyczy kategorii z konfliktem.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p><strong>Eksport kategorii nie jest pełną kopią zapasową.</strong> Nie zawiera pieśni, obrazów, adnotacji ani ustawień. Przed importem utwórz aktualną kopię zapasową — import może zmienić przypisania pieśni.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/13-export-kategorie-light.webp" alt="Okno Kopia zapasowa z opcją Tylko kategorie, wyborem śpiewnika i listą kategorii" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Eksport kategorii — wybór śpiewnika i kategorii</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/14-import-kategorie-light.webp" alt="Import kategorii z podglądem znalezionych pieśni i wyborem Scal, Zastąp lub Utwórz jako nową" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Import kategorii — podgląd i rozwiązywanie konfliktów</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="anotacie">
+        <h2>Adnotacje</h2>
+        <p class="guide-lead">Adnotacje pozwalają oznaczyć w pieśni ważne miejsca — zaznaczyć tekst, podkreślić, dodać ramkę lub własną notatkę.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Otwarcie edytora</strong>
+            <p>Otwórz pieśń i stuknij ołówek <strong>Adnotuj</strong> w lewym dolnym rogu. Edytor oferuje narzędzia <strong>Przesuń</strong>, <strong>Zaznacz</strong>, <strong>Prostokąt</strong>, <strong>Zakreślacz</strong>, <strong>Podkreśl</strong>, <strong>Tekst</strong> i <strong>Gumkę</strong>.</p>
+          </li>
+          <li>
+            <strong>Kolory i grubości</strong>
+            <p>Kolor, grubość linii lub rozmiar tekstu zmienisz w panelu narzędzi. Przyciski <strong>Cofnij</strong> i <strong>Ponów</strong> przywracają ostatnie kroki.</p>
+          </li>
+          <li>
+            <strong>Zaznaczanie i edycja</strong>
+            <p>Narzędziem <strong>Zaznacz</strong> wybierzesz adnotację, przesuniesz ją, zmienisz rozmiar, edytujesz tekst lub ją usuniesz. <strong>Gumka</strong> usuwa przeciągnięciem.</p>
+          </li>
+          <li>
+            <strong>Zapisywanie</strong>
+            <p>Adnotacje zapisują się automatycznie; stan zapisu widzisz w panelu (<strong>Zapisuję…</strong>, <strong>Zapisano</strong>). Przycisk <strong>Gotowe</strong> zamyka edytor.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p>Adnotacje należą do konkretnej strony pieśni. Przyciski <strong>Ukryj adnotacje</strong> i <strong>Pokaż adnotacje</strong> przełączają ich widoczność w przeglądarce. Pełna kopia zapasowa zawiera także adnotacje.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/15-anotacie-editor-light.webp" alt="Edytor adnotacji z panelem narzędzi, zaznaczonym tekstem i statusem Zapisano" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Edytor adnotacji — narzędzia, zaznaczenie i automatyczny zapis</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="anotacie-prenos">
+        <h2>Eksport i import adnotacji</h2>
+        <p class="guide-lead">Osobny eksport adnotacji przenosi tylko adnotacje — bez pieśni, obrazów, kategorii i ustawień.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Eksport adnotacji</strong>
+            <p>Ustawienia → <strong>Kopia zapasowa</strong> → zaznacz <strong>Tylko adnotacje</strong> → wybierz zakres: <strong>wybrana pieśń</strong>, <strong>cały śpiewnik</strong> lub <strong>wszystkie śpiewniki</strong> → <strong>Kopia zapasowa</strong>. Plik <code>.spv</code> zawiera tylko adnotacje.</p>
+          </li>
+          <li>
+            <strong>Import adnotacji</strong>
+            <p>Ustawienia → <strong>Przywracanie z kopii</strong> → wybierz plik adnotacji → wybierz śpiewnik docelowy i zakres (<strong>cały śpiewnik</strong> lub <strong>wybrana pieśń</strong>) → <strong>Importuj adnotacje</strong>.</p>
+          </li>
+          <li>
+            <strong>Dopasowanie stron</strong>
+            <p>Pieśni są dopasowywane po numerze i nazwie. Jeśli wzorzec strony się różni, aplikacja pominie adnotacje lub poprosi o potwierdzenie; na końcu pokaże liczbę zaimportowanych i pominiętych adnotacji.</p>
+          </li>
+          <li>
+            <strong>Rozwiązywanie konfliktów</strong>
+            <p>Przy istniejących adnotacjach wybierz <strong>Dodaj do moich</strong> lub <strong>Zastąp moje</strong>. Wybór dotyczy stron z konfliktem.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p><strong>Pełna kopia zapasowa zawiera także adnotacje.</strong> Eksport adnotacji to tylko ich osobny transfer, nie zamiennik kopii zapasowej.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/16-export-anotacii-light.webp" alt="Okno Kopia zapasowa z opcją Tylko adnotacje i wyborem zakresu Wybrana pieśń, Cały śpiewnik lub Wszystkie śpiewniki" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Eksport adnotacji — wybór zakresu</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/17-import-anotacii-light.webp" alt="Import adnotacji z wyborem śpiewnika docelowego i opcją Dodaj do moich lub Zastąp moje" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Import adnotacji — śpiewnik docelowy i rozwiązywanie konfliktów</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="nastavenia">
+        <h2>Ustawienia w aplikacji</h2>
+        <p class="guide-lead">Otwórz ⚙ Ustawienia. Karty rozwijają się po jednej; u góry widzisz wersję aplikacji.</p>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Moje śpiewniki</h3>
+            <p>Zarządzanie śpiewnikami — tworzenie, zmiana nazwy, przełączanie i usuwanie. Szczegóły w rozdziale <a href="#spevniky">Moje śpiewniki</a>.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Zarządzanie pieśniami i ustawieniami</h3>
+            <p><strong>🔄 Aktualizacja aplikacji</strong> — kontrola nowej wersji PWA i link do Google Play.<br>
+            <strong>📥 Przywracanie z kopii</strong> — import zaszyfrowanej kopii <code>.spv</code>, starszej <code>.spevnik</code>, <code>.zip</code> lub <code>.json</code>.<br>
+            <strong>📚 Importuj pieśni</strong> — import z JSON, CSV/TSV, XLSX, EPUB i ChordPro.<br>
+            <strong>💾 Kopia zapasowa</strong> — eksport danych do zaszyfrowanego pliku <code>.spv</code>.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Ustawienia</h3>
+            <p>Język (SK, CZ, PL, EN), pięć kolorów akcentu, tryb ciemny, rozmiar czcionki na liście, rozmiar czcionki aplikacji, wyróżnienie i obramowanie numerów pieśni, maks. liczba pieśni w filtrze numerycznym (5–20) i instalacja PWA.</p>
+          </article>
+          <article class="guide-card">
+            <h3>O aplikacji</h3>
+            <p>ℹ️ O aplikacji i 📘 Jak używać — krótki przewodnik bezpośrednio w aplikacji.</p>
+          </article>
+        </div>
+
+        <p class="guide-note"><strong>Dwa ustawienia czytelności:</strong> rozmiar czcionki aplikacji zmienia wszystkie teksty oprócz nazw pieśni; wyróżnienie numerów zmienia wielkość dekoracyjnych numerów na liście. Opcjonalne obramowanie dodaje delikatny kolorowy obrys zgodny z akcentem.</p>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/08-nastavenia-light.webp" alt="Ustawienia z kartami Moje śpiewniki, Zarządzanie pieśniami i ustawieniami, Ustawienia i O aplikacji" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Nowe rozwijane Ustawienia — karty i wersja aplikacji</figcaption>
+          </figure>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/20-velkost-pisma-light.webp" alt="Ustawienie rozmiaru czcionki na liście i rozmiaru czcionki aplikacji" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Rozmiar czcionki na liście i rozmiar czcionki aplikacji</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/21-zvyraznenie-cisel-light.webp" alt="Ustawienie wyróżnienia numerów pieśni i opcjonalnego obramowania numerów" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Wyróżnienie numerów pieśni i obramowanie numerów</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="repertoar">
+        <h2>Aktualizacja pieśni</h2>
+        <p class="guide-lead">Repertuar chóru trafi do aplikacji dwiema drogami — obie kończą się tym samym wynikiem.</p>
+        <div class="info-box">
+          <p><strong>A) Premium — aktualizacja bezpośrednio z internetu.</strong> Jeśli masz tę funkcję dostępną, aplikacja pokaże katalog śpiewników i pobierze wybrany pakiet bez przeglądarki. Szczegóły w sekcji <a href="#premium">Premium: pieśni z internetu</a>.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>B) Standardowa droga (bezpłatnie).</strong></p>
+          <ol class="guide-steps guide-steps--compact">
+            <li>Na <strong>songbook.linkero.sk</strong> przejdź do stopki strony → <a href="/pl/rodic-zbor.html">Śpiewniki</a>.</li>
+            <li>Pobierz ZIP.</li>
+            <li>W aplikacji: Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Przywracanie z kopii</strong> → Wybierz kopię…</li>
+          </ol>
+          <p class="guide-note">Ta sama procedura działa w przeglądarce, PWA i aplikacji Android. Prowadzący chór może wysłać ZIP także e-mailem — import jest taki sam.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" id="premium">
+        <h2>Aktualizacja pieśni z internetu <span class="guide-chip guide-premium-badge">Premium</span></h2>
+        <p class="guide-lead">Premium rozszerza aplikację o bezpośrednią aktualizację pieśni z katalogu internetowego — bez pobierania plików do urządzenia i bez przeglądarki.</p>
+        <ul class="guide-list">
+          <li>Aplikacja pokaże <strong>katalog śpiewników</strong> do pobrania z liczbą plików i datą aktualizacji.</li>
+          <li>Pakiet pobiera się bezpośrednio w aplikacji ze <strong>wskaźnikiem postępu</strong>; przy niepewnym połączeniu widać, kiedy jest gotowy.</li>
+          <li>Pobrany pakiet automatycznie kontynuuje istniejącą drogę: <strong>przywracanie z kopii</strong> dla kopii i kontenerów, <strong>import pieśni</strong> dla tabel, EPUB lub ChordPro.</li>
+          <li>Jeśli na serwerze jest nowszy pakiet niż ostatnio przywrócony, aplikacja przy starcie przypomni: <strong>„Zaktualizuj śpiewnik!”</strong></li>
+        </ul>
+        <div class="info-box">
+          <p>Funkcja jest częścią <strong>rozszerzenia Premium</strong>. Jeśli masz ją udostępnioną, znajdziesz ją w <strong>Ustawienia → Zarządzanie pieśniami i ustawieniami → Aktualizuj pieśni z internetu</strong>. Informacje o dostępie i wsparciu uzyskasz w sekcji <a href="/pl/index.html#support">Wsparcie</a>.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/09-premium-katalog-light.webp" alt="Katalog śpiewników do pobrania w aplikacji z listą folderów, liczbą plików i datą aktualizacji" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Premium — katalog śpiewników bezpośrednio w aplikacji</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="aktualizacia">
+        <h2>Aktualizacja aplikacji</h2>
+        <p class="guide-lead">Aktualizacja <em>aplikacji</em> to nie to samo co aktualizacja <em>pieśni</em>. Wykonuje ją aplikacja sama lub sklep.</p>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Web i PWA</h3>
+            <p>Przy nowej wersji pojawi się baner <strong>„Aktualizuj teraz”</strong>. Ręczna kontrola: Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>🔄 Aktualizacja aplikacji</strong> → <em>Sprawdź aktualizacje</em>. Dane i pieśni pozostają zachowane.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Aplikacja Android</h3>
+            <p>Nową wersję otrzymasz w <strong>Google Play</strong>. W Ustawieniach → Aktualizacja aplikacji jest też przycisk <em>Sprawdź aktualizację</em> i <em>Otwórz Google Play</em>.</p>
+          </article>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/10-aktualizacia-aplikacie-light.webp" alt="Okno Aktualizacja z przyciskiem Sprawdź aktualizacje dla aplikacji webowej (PWA)" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Aktualizacja aplikacji — sprawdzanie nowej wersji (PWA)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="zaloha">
+        <h2>Kopia zapasowa i przenoszenie na nowe urządzenie</h2>
+        <p class="guide-lead">Pełna kopia zapasowa zapisuje pieśni, kategorie, adnotacje i ustawienia. Przywrócenie zwróci dane na tym samym lub nowym urządzeniu.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Kopia zapasowa</strong>
+            <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Kopia zapasowa</strong>. Najpierw wybierz zakres: wszystkie śpiewniki, bieżący śpiewnik lub wybrane pieśni. Następnie zawartość: Wszystko, Ustawienia i kategorie albo Własne pieśni.</p>
+          </li>
+          <li>
+            <strong>Pobranie zaszyfrowanej kopii</strong>
+            <p>Wynikiem jest plik <code>.spv</code> — zaszyfrowany kontener, który można otworzyć tylko w aplikacji Spevník. Starsze kopie <code>.spevnik</code>, <code>.zip</code> i <code>.json</code> pozostają obsługiwane.</p>
+          </li>
+          <li>
+            <strong>Przywracanie z kopii</strong>
+            <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Przywracanie z kopii</strong> → Wybierz kopię… Przy nowej kopii wybierz śpiewnik źródłowy i cel: nowy śpiewnik, scalenie z istniejącym lub oryginalny śpiewnik. Przy scalaniu pieśni mogą zostać dodane, nadpisane lub pominięte. Przy starszych pakietach możesz zachować kategorie i ustawienia, zaimportować tylko brakujące pieśni lub oznaczyć zaimportowane pieśni jako własne.</p>
+          </li>
+        </ol>
+
+        <div class="info-box">
+          <p><strong>Przywracanie może zastąpić istniejące dane.</strong> Przed przywróceniem utwórz aktualną kopię zapasową.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>Jeśli kopia zawiera śpiewniki, które już masz w aplikacji</strong>, aplikacja przed przywróceniem pokaże potwierdzenie, a po kontynuowaniu utworzy nowe kopie (np. „Mój śpiewnik (kopia)”). Po przywróceniu aplikacja uruchomi się ponownie.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>Kopia zapasowa a osobny transfer.</strong> Pełna kopia zawiera wszystko. <a href="#kategorie-prenos">Eksport kategorii</a> i <a href="#anotacie-prenos">eksport adnotacji</a> przenoszą tylko wybrane dane i nie zastępują kopii zapasowej.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/11-zaloha-light.webp" alt="Okno Kopia zapasowa z opcją Tylko adnotacje, Tylko kategorie, zakresem i zawartością kopii" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Kopia zapasowa — zakres, zawartość i osobne tryby transferu</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/19-obnova-zalohy-light.webp" alt="Okno Przywracanie z kopii z wyborem pliku i opcjami przywracania" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Przywracanie z kopii — wybór pliku i opcje przywracania</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="faq">
+        <h2>Częste pytania</h2>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Czy Spevník działa offline?</h3>
+            <p>Tak. Pieśni i ustawienia są przechowywane lokalnie na urządzeniu. Po wczytaniu aplikacja działa bez internetu — na Mszy, próbie i w podróży. Internet potrzebny jest tylko do instalacji, aktualizacji, pobrania nowego repertuaru lub katalogu Premium.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jak przenieść tylko kategorie lub adnotacje?</h3>
+            <p>Użyj osobnego eksportu w oknie <strong>Kopia zapasowa</strong>: zaznacz <strong>Tylko kategorie</strong> lub <strong>Tylko adnotacje</strong>. Import wykonuje się przez <strong>Przywracanie z kopii</strong>. Ten transfer nie zawiera pieśni ani ustawień — nie zastępuje pełnej kopii zapasowej.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Dlaczego usunięta pieśń czasem wraca?</h3>
+            <p>Wbudowane pieśni nie są usuwane, tylko ukrywane — znikają z bieżącego śpiewnika. Jeśli chcesz je przywrócić, przywróć kopię zapasową lub zaimportuj śpiewnik ponownie. Własne pieśni (dodane przez Ciebie) są usuwane trwale.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jak przenieść śpiewnik na nowe urządzenie?</h3>
+            <p>W Ustawieniach wybierz Kopię zapasową i zapisz plik <code>.spv</code>. Na nowym urządzeniu otwórz Spevník i użyj Przywracania z kopii z tym samym plikiem.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jakie formaty mogę użyć?</h3>
+            <p>Przy dodawaniu własnej pieśni PNG, JPG/JPEG, WebP i PDF (PDF jest dzielony na strony). Przy imporcie dodatkowo JSON, CSV/TSV, XLSX, EPUB i ChordPro.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Zmiana języka, kolorów i rozmiaru czcionki</h3>
+            <p>W Ustawieniach zmienisz język (SK, CZ, PL, EN), pięć kolorów akcentu, tryb ciemny, rozmiar czcionki na liście i rozmiar czcionki aplikacji. Wyróżnienie i obramowanie numerów pieśni znajdziesz na tej samej karcie.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Aktualizacja aplikacji czy pieśni?</h3>
+            <p>To dwie różne rzeczy. Aplikację aktualizuje PWA/Google Play (sekcja <a href="#aktualizacia">Aktualizacja aplikacji</a>), pieśni otrzymasz przez <a href="#repertoar">aktualizację pieśni</a> — standardowo przez pobranie śpiewnika i jego przywrócenie, ewentualnie przez aktualizację Premium z internetu.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Czym jest plik .spv?</h3>
+            <p>Zaszyfrowany kontener aplikacji Spevník. Może zawierać pełną kopię zapasową, tylko kategorie lub tylko adnotacje. Poza aplikacją nie można go rozpakować ani odczytać.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Do góry" title="Do góry">↑</button>
+
+  <footer class="site-footer">
+    <a class="site-footer-brand" href="/pl/index.html">Spevník</a>
+    <div class="footer-links">
+      <a href="/pl/index.html#features">Funkcje</a>
+      <a href="/pl/index.html#download">Instalacja</a>
+      <a href="/pl/index.html#support">Pomoc</a>
+      <a href="/pl/navod.html">Przewodnik</a>
+      <a href="/pl/rodic-zbor.html">Śpiewniki</a>
+    </div>
+    <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+  </footer>
+
+  <script src="/site.js?v=4"></script>
+
+</body>
+
+</html>
+

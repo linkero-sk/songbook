@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="pl" data-accent="blue">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#005e9f">
+<meta name="description" content="Cyfrowy śpiewnik dla chórów – aplikacja offline (PWA i Android). Wyszukiwanie po numerze, tytule lub kategorii, własne pieśni, kopia zapasowa i przywracanie. Bezpłatnie, bez rejestracji.">
+<title>Spevník – cyfrowy śpiewnik dla chórów</title>
+<link rel="canonical" href="https://songbook.linkero.sk/pl/">
+<link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/">
+<link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/">
+<link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/">
+<link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/">
+<link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spevník">
+<meta property="og:title" content="Spevník – cyfrowy śpiewnik dla chórów">
+<meta property="og:description" content="Śpiewnik offline dla chórów – wyszukiwanie po numerze, tytule lub kategorii, własne pieśni, kopia zapasowa i przywracanie. Bezpłatnie, bez rejestracji.">
+<meta property="og:url" content="https://songbook.linkero.sk/pl/">
+<meta property="og:image" content="https://songbook.linkero.sk/icon-512.png">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <a class="site-header-brand" href="/pl/index.html">
+    <img src="/icon-192.png" alt="" width="28" height="28">
+    Spevník
+  </a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu" data-label-open="Otwórz menu" data-label-close="Zamknij menu">
+    <span class="nav-toggle-box" aria-hidden="true">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </span>
+  </button>
+</header>
+<nav class="site-nav-panel" id="site-nav" aria-label="Główna nawigacja">
+  <ul class="site-nav">
+    <li><a href="#features">Funkcje</a></li>
+    <li><a href="#download">Instalacja</a></li>
+    <li><a href="#support">Pomoc</a></li>
+    <li><a href="/pl/navod.html">Przewodnik</a></li>
+    <li><a href="/pl/rodic-zbor.html">Śpiewniki</a></li>
+    <li><a href="#apps">Aplikacje</a></li>
+  </ul>
+  <div class="lang-switch" role="group" aria-label="Język strony">
+    <a href="/" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+    <a href="/cs/" hreflang="cs" lang="cs" title="Čeština">CZ</a>
+    <a href="/pl/" hreflang="pl" lang="pl" title="Polski" aria-current="true">PL</a>
+    <a href="/en/" hreflang="en" lang="en" title="English">EN</a>
+  </div>
+</nav>
+<button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Cyfrowy śpiewnik dla chórów</div>
+    <h1>Twoje pieśni,<br>zawsze <em>pod ręką</em></h1>
+    <p class="hero-sub">
+      Spevník to aplikacja offline (PWA i Android) — pieśni masz zawsze pod ręką. Szukaj po numerze, tytule lub kategorii, dodawaj własne pieśni (PNG, JPG, WebP, PDF), dodawaj adnotacje, rób kopie zapasowe i przywracaj pliki .SPV. Aktualną listę pieśni znajdziesz w sekcji <a href="/pl/rodic-zbor.html">Śpiewniki</a> na tej stronie. Bezpłatnie, bez rejestracji.
+    </p>
+    <div class="hero-ctas">
+      <a href="https://play.google.com/apps/testing/sk.linkero.spevnik" target="_blank" rel="noopener" class="btn-primary">
+        ↓ Pobierz aplikację
+      </a>
+      <a href="https://spevnik-ten.vercel.app/" target="_blank" class="btn-secondary">
+        Otwórz w przeglądarce →
+      </a>
+    </div>
+    <div class="hero-note">100 % offline po wczytaniu · Bezpłatnie · Bez rejestracji</div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone-wrap">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="ps-bar">
+            <div class="ps-title">Spevník</div>
+            <div class="ps-settings" aria-hidden="true">⚙</div>
+          </div>
+          <div class="ps-tabs">
+            <div class="ps-tab">ABC</div>
+            <div class="ps-tab active">Wszystko</div>
+            <div class="ps-tab">📘</div>
+          </div>
+          <div class="ps-list">
+            <div class="ps-item">
+              <div class="ps-item-num">#12</div>
+              <div class="ps-item-name">Aleluja, chváľte Pána</div>
+            </div>
+            <div class="ps-item">
+              <div class="ps-item-num">#15</div>
+              <div class="ps-item-name">Kristus vstal z mŕtvych</div>
+            </div>
+            <div class="ps-item">
+              <div class="ps-item-num">#18</div>
+              <div class="ps-item-name">Svätý, svätý, svätý</div>
+            </div>
+          </div>
+          <div class="ps-dock" aria-hidden="true">
+            <span class="ps-dock-item active">Spevník</span>
+            <span class="ps-dock-item">123</span>
+            <span class="ps-dock-item">Szukaj</span>
+            <span class="ps-dock-item">Ulubione</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-label">Co potrafi aplikacja</div>
+  <h2>Wszystko, czego potrzebuje chór</h2>
+  <p class="section-intro">Od szybkiego wyszukiwania po pobranie aktualnego repertuaru chóru — wszystko w jednej aplikacji offline.</p>
+
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon">🔍</div>
+      <div class="feat-title">Szybkie wyszukiwanie</div>
+      <p class="feat-desc">Filtrowanie po numerze, tytule lub kategorii. Przełączniki 123 / ABC / Wszystko / Kategorie; na telefonie także dolny pasek.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔁</div>
+      <div class="feat-title">Wielofunkcyjny 123/ABC</div>
+      <p class="feat-desc">Krótkie stuknięcie otwiera zakresy bieżącego trybu. Długie przytrzymanie przełącza widok po numerze i po alfabecie.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📷</div>
+      <div class="feat-title">Własne pieśni</div>
+      <p class="feat-desc">Dodaj PNG, JPG, WebP lub PDF — także rozkładówki. Przy poprawnej nazwie pliku (np. 123a_Nazwa.jpg) numer i tytuł uzupełnią się same.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏷️</div>
+      <div class="feat-title">Kategorie</div>
+      <p class="feat-desc">Własne kategorie; domyślna to Moje ulubione. Wiele kategorii dla jednej pieśni, zmiana nazwy, usuwanie i własna kolejność pieśni.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📚</div>
+      <div class="feat-title">Wiele śpiewników</div>
+      <p class="feat-desc">Własny śpiewnik dla chóru i dla siebie. Każdy ma osobne pieśni, kategorie i adnotacje; skrót aktywnego śpiewnika jest w nagłówku.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏷️</div>
+      <div class="feat-title">Transfer kategorii</div>
+      <p class="feat-desc">Osobny eksport i import kategorii z przypisaniem pieśni. Przy konflikcie wybierzesz scalenie, zastąpienie lub nową kategorię.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🖼️</div>
+      <div class="feat-title">Otwarta pieśń</div>
+      <p class="feat-desc">Podwójne stuknięcie lub pinch zoom, przesuwanie przy powiększeniu. Pieśni wielostronicowe przełączasz gestem swipe ze wskaźnikiem strony; z przeglądarki otworzysz też adnotacje.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">✏️</div>
+      <div class="feat-title">Adnotacje</div>
+      <p class="feat-desc">Zakreślanie, podkreślanie, ramki i notatki tekstowe. Osobny eksport i import adnotacji dla pieśni, śpiewnika lub wszystkich śpiewników.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">👆</div>
+      <div class="feat-title">Edycja i usuwanie</div>
+      <p class="feat-desc">Swipe w prawo na karcie pieśni otwiera edycję. Swipe w lewo pokazuje usuwanie z potwierdzeniem.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📥</div>
+      <div class="feat-title">Pobieranie list</div>
+      <p class="feat-desc">W stopce strony sekcja Śpiewniki → pobierz SPV. Import w aplikacji przez Przywracanie z kopii — tak samo w przeglądarce i w Androidzie.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🗂️</div>
+      <div class="feat-title">Import pieśni</div>
+      <p class="feat-desc">JSON, CSV/TSV, Excel, EPUB i ChordPro. Mapowanie kolumn, podgląd i rozwiązywanie konfliktów przed importem do nowego lub istniejącego śpiewnika.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">💾</div>
+      <div class="feat-title">Kopia i przywracanie</div>
+      <p class="feat-desc">Eksport całego śpiewnika jako zaszyfrowane .SPV wraz z adnotacjami. Przy przywracaniu wybierzesz zakres, zawartość i śpiewnik docelowy.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📶</div>
+      <div class="feat-title">Offline</div>
+      <p class="feat-desc">Wszystkie pieśni i ustawienia są zapisane lokalnie na urządzeniu. Po wczytaniu Spevník działa bez internetu — na mszy, na próbie, gdziekolwiek.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🎨</div>
+      <div class="feat-title">Ciemny motyw i akcent</div>
+      <p class="feat-desc">Ciemny motyw jednym przełączeniem. Pięć kolorów akcentu (niebieski, teal, amber, różowy, fioletowy) w ustawieniach aplikacji.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔤</div>
+      <div class="feat-title">Dopasowanie czcionki</div>
+      <p class="feat-desc">Rozmiar czcionki aplikacji 100–150 %, osobny rozmiar nazw pieśni, trzy poziomy wyróżnienia numerów i opcjonalny kolorowy obrys.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🌍</div>
+      <div class="feat-title">Język</div>
+      <p class="feat-desc">Interfejs aplikacji po słowacku, czesku, polsku lub angielsku. Wybór w Ustawienia → Język.</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <strong>Aktualny repertuar chóru:</strong> pobierz SPV w sekcji <a href="/pl/rodic-zbor.html">Śpiewniki</a> i zaimportuj go w aplikacji przez <strong>Ustawienia → Zarządzanie pieśniami i ustawieniami → Przywracanie z kopii</strong>.
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <div class="section-label">Instalacja</div>
+  <h2>Wybierz sposób<br>dostępu</h2>
+  <p class="section-intro">Spevník działa jako aplikacja webowa i jako natywna aplikacja na Androida. Obie wersje są bezpłatne.</p>
+
+  <div class="download-cards">
+    <div class="dl-card featured">
+      <div class="dl-badge">Polecane</div>
+      <div class="dl-platform">Android</div>
+      <div class="dl-name">Google Play</div>
+      <p class="dl-desc">Natywna aplikacja na Androida z tymi samymi funkcjami co PWA — offline, kategorie, kopia zapasowa i przywracanie.</p>
+      <ul class="dl-features">
+        <li>Pełne wsparcie offline</li>
+        <li>Kopia, przywracanie i własne pieśni</li>
+        <li>Aktualny śpiewnik przez Śpiewniki na stronie → Przywracanie z kopii</li>
+        <li>Gesty swipe zoptymalizowane pod telefon</li>
+      </ul>
+      <a href="https://play.google.com/apps/testing/sk.linkero.spevnik" target="_blank" rel="noopener" class="dl-btn">Pobierz z Google Play</a>
+    </div>
+
+    <div class="dl-card">
+      <div class="dl-platform">Web / iOS / Komputer</div>
+      <div class="dl-name">PWA / Przeglądarka</div>
+      <p class="dl-desc">Otwórz w przeglądarce lub dodaj na ekran główny. Bez instalacji ze sklepu, te same funkcje co APK.</p>
+      <ul class="dl-features">
+        <li>Działa na iOS, Androidzie i komputerze</li>
+        <li>Dodanie na ekran główny (PWA)</li>
+        <li>Import SPV przez Przywracanie z kopii</li>
+        <li>Pobranie śpiewnika w sekcji Śpiewniki w stopce strony</li>
+        <li>Język SK / CS / PL / EN</li>
+      </ul>
+      <a href="https://spevnik-ten.vercel.app/" target="_blank" class="dl-btn ghost">Otwórz w przeglądarce</a>
+    </div>
+  </div>
+
+  <p class="play-note">
+    ⓘ&nbsp; Aplikacja jest dostępna w testach w Google Play (wymaga zalogowania kontem Google testera).
+  </p>
+</section>
+
+<!-- SUPPORT / FAQ + CONTACT -->
+<section id="support">
+  <div class="section-label">Wsparcie</div>
+  <h2>Pomoc i kontakt</h2>
+  <p class="section-intro">Znalazłeś błąd? Masz pomysł na usprawnienie? Zobacz <a href="/pl/navod.html">przewodnik</a> albo napisz do nas.</p>
+
+  <div class="support-layout">
+    <div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-q">Jak pobrać aktualną listę pieśni?</div>
+          <div class="faq-a">Na songbook.linkero.sk zjedź na dół do stopki i otwórz Śpiewniki. Pobierz SPV. W aplikacji: Ustawienia → Zarządzanie pieśniami i ustawieniami → Przywracanie z kopii → Wybierz kopię zapasową…</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Czy Spevník działa offline?</div>
+          <div class="faq-a">Tak. Po wczytaniu pieśni wszystkie dane są zapisane lokalnie na Twoim urządzeniu. Aplikacja działa bez internetu — na mszy, na próbie i w podróży.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jakie formaty plików są obsługiwane?</div>
+          <div class="faq-a">Przy dodawaniu własnej pieśni obsługujemy PNG, JPG/JPEG, WebP i PDF. PDF jest automatycznie dzielony na osobne strony. Rozkładówki dodasz przez Strona 1 i Strona 2.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Jak działają kategorie i „Ulubione” na dolnym pasku?</div>
+          <div class="faq-a">Przycisk Ulubione otwiera filtr kategorii (nie gwiazdki). Domyślna kategoria to Moje ulubione; kolejne utworzysz przy dodawaniu pieśni lub w oknie przypisywania. Kategorie możesz osobno eksportować i importować.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Jak przenieść kategorie lub adnotacje?</div>
+          <div class="faq-a">W Ustawieniach otwórz Kopię zapasową i zaznacz Tylko kategorie lub Tylko adnotacje. Import wykonasz przez Przywracanie z kopii. Osobny transfer nie zawiera pieśni ani ustawień — nie zastępuje pełnej kopii zapasowej.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Czy mogę mieć wiele śpiewników?</div>
+          <div class="faq-a">Tak. W Ustawieniach → Moje śpiewniki utworzysz nowy śpiewnik, podasz nazwę i skrót. Pieśni, kategorie i adnotacje są oddzielne dla każdego śpiewnika.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak przenieść śpiewnik na nowe urządzenie?</div>
+          <div class="faq-a">W Ustawieniach wybierz Kopię zapasową i pobierz plik SPV. Na nowym urządzeniu otwórz Spevník i użyj Przywracania z kopii z tym samym plikiem.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak dyrygent udostępnia pieśni chórowi?</div>
+          <div class="faq-a">Dyrygent udostępnia SPV w sekcji Śpiewniki na tej stronie. Może też wysłać ten sam SPV e-mailem lub przez komunikator — członkowie importują go przez Przywracanie z kopii.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Co oznacza przycisk 123/ABC na dolnym pasku?</div>
+          <div class="faq-a">Krótkie stuknięcie otwiera wybór zakresów (po numerze lub alfabecie). Długie przytrzymanie przełącza tryb 123 i ABC — zmienia się też etykieta przycisku na pasku.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak dodać lub edytować pieśń?</div>
+          <div class="faq-a">Nową pieśń dodasz przyciskiem + w nagłówku. Edycja: swipe w prawo na karcie pieśni i ikona ołówka. Usuwanie: swipe w lewo i potwierdzenie w oknie.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Czy mogę zmienić język lub kolor aplikacji?</div>
+          <div class="faq-a">Tak. W Ustawieniach zmienisz język (SK, CS, PL, EN), ciemny motyw, pięć kolorów akcentu, rozmiar czcionki na liście, rozmiar czcionki aplikacji, wyróżnienie i obramowanie numerów oraz maksymalną liczbę pieśni w filtrze numerycznym (5–20).</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak zaktualizować samą aplikację (PWA)?</div>
+          <div class="faq-a">Gdy dostępna jest nowa wersja, pojawi się baner „Aktualizuj teraz”. Możesz też wejść w Ustawienia → Zarządzanie pieśniami i ustawieniami → Aktualizacja aplikacji → Sprawdź aktualizacje. To aktualizacja aplikacji, a nie listy pieśni.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <h3>Napisz do nas</h3>
+      <p>Bądź konkretny — pomoże nam to szybciej zareagować.</p>
+
+      <div class="form-group">
+        <label>Typ wiadomości</label>
+        <div class="type-chips">
+          <div class="chip active" onclick="selectChip(this)">🐛 Błąd</div>
+          <div class="chip" onclick="selectChip(this)">💡 Pomysł</div>
+          <div class="chip" onclick="selectChip(this)">❓ Pytanie</div>
+          <div class="chip" onclick="selectChip(this)">🙌 Inne</div>
+        </div>
+      </div>
+
+      <form id="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Imię (opcjonalnie)</label>
+            <input type="text" name="sender_name" placeholder="Jan Kowalski" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label>E-mail (do odpowiedzi)</label>
+            <input type="email" name="sender_email" placeholder="jan@example.pl" autocomplete="email">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Platforma</label>
+          <select name="platform">
+            <option>Aplikacja na Androida (Google Play)</option>
+            <option>Web / PWA</option>
+            <option>iOS (Safari)</option>
+            <option>Komputer (przeglądarka)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Wiadomość *</label>
+          <textarea name="message" required placeholder="Opisz problem lub pomysł możliwie dokładnie…"></textarea>
+        </div>
+        <button type="submit" class="form-submit btn-primary btn-block">Wyślij wiadomość →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER APPS -->
+<section id="apps">
+  <div class="section-label">Inne projekty</div>
+  <h2>Aplikacje autora</h2>
+  <p class="section-intro">Kolejne narzędzia dla chórów, parafii i wspólnot — w przygotowaniu.</p>
+
+  <div class="apps-grid">
+    <div class="app-card">
+      <div class="app-icon">🎵</div>
+      <div class="app-name">Spevník</div>
+      <p class="app-desc">Cyfrowy śpiewnik do zarządzania i wyświetlania pieśni. Ta aplikacja.</p>
+      <div class="app-tag">Dostępna</div>
+    </div>
+    <div class="app-card is-muted">
+      <div class="app-icon">📅</div>
+      <div class="app-name">Tłumacz biurokracji</div>
+      <p class="app-desc">Nie wiesz, co dostałeś z urzędu lub od firmy? Tłumacz biurokracji pomoże.</p>
+      <div class="app-tag is-muted">W przygotowaniu</div>
+    </div>
+    <div class="app-card is-muted">
+      <div class="app-icon">📖</div>
+      <div class="app-name">Lektor</div>
+      <p class="app-desc">Kaizen.</p>
+      <div class="app-tag is-muted">W przygotowaniu</div>
+    </div>
+    <div class="app-card is-muted is-dashed">
+      <div class="app-icon">＋</div>
+      <div class="app-name">Twój pomysł?</div>
+      <p class="app-desc">Masz pomysł na kolejne narzędzie dla chóru lub parafii? Napisz do nas.</p>
+      <div class="app-tag is-action" onclick="document.getElementById('support').scrollIntoView({behavior:'smooth'})">Zaproponuj →</div>
+    </div>
+  </div>
+</section>
+
+<button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Do góry" title="Do góry">↑</button>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <a class="site-footer-brand" href="/pl/index.html">Spevník</a>
+  <div class="footer-links">
+    <a href="#features">Funkcje</a>
+    <a href="#download">Instalacja</a>
+    <a href="#support">Pomoc</a>
+    <a href="/pl/navod.html">Przewodnik</a>
+    <a href="#apps">Aplikacje</a>
+    <a href="/pl/rodic-zbor.html">Śpiewniki</a>
+  </div>
+  <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+</footer>
+
+<script>
+  function selectChip(el) {
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+  }
+  const FEEDBACK_MAIL = 'linkero.sk@gmail.com';
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const btn = form.querySelector('.form-submit');
+    const message = (form.elements.message?.value || '').trim();
+    if (!message) return;
+
+    const chip = document.querySelector('.chip.active');
+    const typeLabel = (chip?.textContent || '').trim() || 'Wiadomość';
+    const platform = form.elements.platform?.value || '';
+    const senderName = (form.elements.sender_name?.value || '').trim();
+    const senderEmail = (form.elements.sender_email?.value || '').trim();
+
+    const subject = `[SPEVNÍK] ${typeLabel}`;
+    let body = `Typ: ${typeLabel}\n`;
+    body += `Platforma: ${platform}\n`;
+    if (senderName) body += `Imię: ${senderName}\n`;
+    if (senderEmail) body += `E-mail do odpowiedzi: ${senderEmail}\n`;
+    body += `\n---\n\n${message}`;
+
+    let mailto = `mailto:${FEEDBACK_MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (mailto.length > 2000) {
+      body = body.slice(0, 2000 - 120) + '\n\n[… wiadomość skrócona z powodu limitu linku e-mail]';
+      mailto = `mailto:${FEEDBACK_MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    window.location.href = mailto;
+
+    btn.textContent = '✓ Otwórz klienta poczty i wyślij wiadomość';
+    btn.style.background = 'var(--success)';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = 'Wyślij wiadomość →';
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 5000);
+  }
+</script>
+<script src="/site.js?v=4"></script>
+</body>
+</html>
+

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en" data-accent="blue">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#005e9f">
+  <meta name="description" content="Expanded guide to using the Spevník app – multiple songbooks, category export and import, annotations, custom songs, import, backups and updates.">
+  <title>How to use Spevník – guide</title>
+  <link rel="canonical" href="https://songbook.linkero.sk/en/navod.html">
+  <link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/navod.html">
+  <link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/navod.html">
+  <link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/navod.html">
+  <link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/navod.html">
+  <link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/navod.html">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Spevník">
+  <meta property="og:title" content="How to use Spevník – guide">
+  <meta property="og:description" content="An expanded guide to the Spevník app for browser, PWA and Android – song list, categories, import, backups and updates.">
+  <meta property="og:url" content="https://songbook.linkero.sk/en/navod.html">
+  <meta property="og:image" content="https://songbook.linkero.sk/icon-512.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="sk_SK">
+  <meta property="og:locale:alternate" content="cs_CZ">
+  <meta property="og:locale:alternate" content="pl_PL">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+
+<body>
+
+  <header class="site-header site-header--sub">
+    <a class="site-header-brand" href="/en/index.html">
+      <img src="/icon-192.png" alt="" width="28" height="28">
+      Spevník
+    </a>
+    <a class="site-header-back" href="/en/index.html">← Back to home</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu" data-label-open="Open menu" data-label-close="Close menu">
+      <span class="nav-toggle-box" aria-hidden="true">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </span>
+    </button>
+  </header>
+
+  <nav class="site-nav-panel" id="site-nav" aria-label="Main navigation">
+    <ul class="site-nav">
+      <li class="site-nav-item-back"><a href="/en/index.html">← Back to home</a></li>
+      <li><a href="/en/index.html#features">Features</a></li>
+      <li><a href="/en/index.html#download">Install</a></li>
+      <li><a href="/en/index.html#support">Support</a></li>
+      <li><a href="/en/navod.html">Guide</a></li>
+      <li><a href="/en/rodic-zbor.html">Songbooks</a></li>
+      <li><a href="/en/index.html#apps">Apps</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Page language">
+      <a href="/navod.html" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+      <a href="/cs/navod.html" hreflang="cs" lang="cs" title="Čeština">CZ</a>
+      <a href="/pl/navod.html" hreflang="pl" lang="pl" title="Polski">PL</a>
+      <a href="/en/navod.html" hreflang="en" lang="en" title="English" aria-current="true">EN</a>
+    </div>
+  </nav>
+
+  <button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+  <main class="guide-page">
+
+    <header class="guide-hero">
+      <div class="section-label">Guide</div>
+      <h1>How to use Spevník</h1>
+      <p class="page-intro">An expanded guide for the browser, PWA and Android app — multiple songbooks, category export and import, annotations, backups and updates. You will always find a shorter version right in the app: <strong>Settings → 📘 How to use</strong>.</p>
+    </header>
+
+        <nav class="guide-toc" aria-label="Guide contents">
+      <p class="guide-toc-title">Contents</p>
+      <div class="guide-toc-grid">
+        <a href="#rychly-start" class="guide-toc-btn">Quick start</a>
+        <a href="#spodna-lista" class="guide-toc-btn">Bottom bar</a>
+        <a href="#otvorena-piesen" class="guide-toc-btn">Open song</a>
+        <a href="#swipe" class="guide-toc-btn">Swipe and delete</a>
+        <a href="#strany" class="guide-toc-btn">Multi-page songs</a>
+        <a href="#pridanie" class="guide-toc-btn">Adding a song</a>
+        <a href="#import" class="guide-toc-btn">Importing songs</a>
+        <a href="#spevniky" class="guide-toc-btn">My songbooks</a>
+        <a href="#kategorie" class="guide-toc-btn">Categories</a>
+        <a href="#kategorie-prenos" class="guide-toc-btn">Category export and import</a>
+        <a href="#anotacie" class="guide-toc-btn">Annotations</a>
+        <a href="#anotacie-prenos" class="guide-toc-btn">Annotation export and import</a>
+        <a href="#nastavenia" class="guide-toc-btn">Settings</a>
+        <a href="#repertoar" class="guide-toc-btn">Updating songs</a>
+        <a href="#premium" class="guide-toc-btn">Premium: songs from the web</a>
+        <a href="#aktualizacia" class="guide-toc-btn">App update</a>
+        <a href="#zaloha" class="guide-toc-btn">Backup and transfer</a>
+        <a href="#faq" class="guide-toc-btn">FAQ</a>
+      </div>
+    </nav>
+
+    <div class="guide-content">
+      <section class="guide-section" id="rychly-start">
+        <h2>Quick start</h2>
+        <ol class="guide-steps">
+          <li>
+            <strong>View mode</strong>
+            <p>Use the <span class="guide-chip">123</span> <span class="guide-chip">ABC</span> <span class="guide-chip">All</span> <span class="guide-chip">Categories</span> switches. Some switches may be hidden on phones — open the ranges with the 123/ABC button at the bottom.</p>
+          </li>
+          <li>
+            <strong>Filter or search</strong>
+            <p>Choose a number or letter range, or open search. Clear an active filter with ✕.</p>
+          </li>
+          <li>
+            <strong>Opening a song</strong>
+            <p>Tap a song card. Assign a category with the book icon 📘 on the card. The song viewer now has an <strong>Annotate</strong> pencil.</p>
+          </li>
+        </ol>
+
+        <div class="info-box">
+          <p><strong>First-run onboarding.</strong> While the open songbook is empty, the list shows a guide card <strong>“How to add your first song”</strong> with a 📘 badge and the text “Tap for instructions”. It opens a short app tour. Once you add or import the first song, the card disappears and the normal list appears.</p>
+        </div>
+
+        <div class="info-box">
+          <p><strong>Multiple songbooks.</strong> Next to the <strong>Songbook</strong> title you see the active songbook's abbreviation (e.g. <strong>MS</strong>). See <a href="#spevniky">My songbooks</a> for the list, creation and switching.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/01-rychly-start-light.webp" alt="Song list with numbers, categories, active songbook abbreviation and bottom bar" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Song list, categories and active songbook abbreviation</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="spodna-lista">
+        <h2>Bottom bar (on phones)</h2>
+        <ul class="guide-list">
+          <li><strong>Songbook</strong> — the full song list ordered by number.</li>
+          <li><strong>123 / ABC</strong> — a short tap opens the ranges; a long press (about half a second) switches between number and alphabetical order.</li>
+          <li><strong>Search</strong> — search by number or title; on phones it opens in a modal window.</li>
+          <li><strong>Favourites</strong> — opens the category filter (not stars).</li>
+        </ul>
+        <p class="guide-note">Ranges are created automatically based on the number of songs. Set how many songs form one number range in <a href="#nastavenia">Settings</a> (5–20).</p>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/02-spodna-lista-light.webp" alt="Bottom bar with Songbook, 123, Search and Favourites buttons and the open number range picker" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Bottom bar and range picker after a short tap on 123/ABC</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="otvorena-piesen">
+        <h2>Open song</h2>
+        <ul class="guide-list">
+          <li>Double-tap or double-click = quick zoom.</li>
+          <li>Pinch (two fingers) = smooth zoom.</li>
+          <li>When zoomed, move the image with your finger or mouse.</li>
+          <li>The ✕ button hides while zoomed so it does not get in the way; it reappears at normal scale.</li>
+          <li>Multi-page songs: swipe left/right + page indicator (e.g. 1/2).</li>
+          <li>The <strong>Annotate</strong> pencil at the bottom left opens the annotation editor; the book icon assigns the song to a category.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/03-otvorena-piesen-light.webp" alt="Full-screen song viewer with close button, Annotate button and category button" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Open song — zoom, pan, annotations and close button</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="swipe">
+        <h2>Swiping a card</h2>
+        <div class="guide-swipe-legend">
+          <div class="guide-swipe-item">
+            <span class="guide-swipe-arrow">←</span>
+            <div>
+              <strong>Swipe left</strong>
+              <p>Then tap the bin icon — delete the song with confirmation.</p>
+            </div>
+          </div>
+          <div class="guide-swipe-item">
+            <span class="guide-swipe-arrow">→</span>
+            <div>
+              <strong>Swipe right</strong>
+              <p>Then tap the pencil — edit the song.</p>
+            </div>
+          </div>
+        </div>
+        <div class="info-box">
+          <p><strong>A built-in song is only hidden</strong> — it disappears from the current songbook but can be restored from a backup or by import. <strong>A custom song</strong> (one you added) is permanently removed after confirmation.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" id="strany">
+        <h2>Two- and multi-page songs</h2>
+        <p class="guide-lead">If a song has more than one page, the list shows it as one card with a <span class="guide-chip">2×</span> or <span class="guide-chip">3×</span> badge.</p>
+        <ul class="guide-list">
+          <li>Pages are grouped by the same number and title — e.g. <code>45</code> and <code>45a</code>.</li>
+          <li>In the viewer, switch pages by swiping left/right; the page indicator in the corner shows e.g. 2/2.</li>
+          <li>Add a new two-page song in the form by filling in <strong>Page 2</strong>. You can choose a separate image or PDF for each page.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/04-viacstranove-light.webp" alt="Two-page song open with the page indicator 1/2" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Two-page song — page indicator and swipe navigation</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="pridanie">
+        <h2>Adding a song (+)</h2>
+        <p class="guide-lead">Tap <strong>+</strong> in the header to open the “Add new song” form. The song is saved to the active songbook.</p>
+        <ul class="guide-list">
+          <li>Supported formats: <strong>PNG, JPG/JPEG, WebP, PDF</strong> (PDF is split into pages).</li>
+          <li>Two-page song: fill in Page 1 and optionally Page 2.</li>
+          <li>With a correct file name (e.g. <code>123a_My_Title.jpg</code>) the number and title are pre-filled.</li>
+          <li>You can assign a category directly in the form or later on the song card.</li>
+          <li>Text-only songs come from JSON, spreadsheet, EPUB or ChordPro import; they are shown as pages in the viewer.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/05-pridanie-piesne-light.webp" alt="Add new song form with number, title and file selection fields" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Form for adding a custom song</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="import">
+        <h2>Importing songs</h2>
+        <p class="guide-lead">Settings → Songs and settings → <strong>📚 Import songs</strong>. The wizard walks through Source → Mapping → Target → Preview → Import → Result.</p>
+        <ul class="guide-list">
+          <li><strong>JSON file</strong> — a custom JSON with songs (number, title, text, categories, image).</li>
+          <li><strong>CSV / TSV table</strong> — delimiter comma, semicolon, tab or vertical bar.</li>
+          <li><strong>Excel (XLSX)</strong> — choose the sheet and header row.</li>
+          <li><strong>EPUB book</strong> — the book is split into individual songs.</li>
+          <li><strong>ChordPro</strong> (<code>.cho .chopro .chord .pro .crd</code>) — text with chords in square brackets.</li>
+          <li><strong>Mapping</strong> — after choosing a file, assign fields or columns (number, title, text, categories). For EPUB choose how to split songs; for ChordPro decide whether to keep or remove chords and choose the encoding.</li>
+          <li><strong>Target</strong> — a new or existing songbook. Import always checks numbers only in the target songbook — other songbooks are unchanged and existing songs are not overwritten.</li>
+          <li><strong>Preview</strong> — see ready songs, conflicts and skipped items. You can skip a conflict or assign a new number, then confirm Import.</li>
+          <li>Images and PDFs are added when creating or editing a song. Import also creates text songs that are shown as pages.</li>
+        </ul>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/06-import-piesni-light.webp" alt="Song import wizard with source format selection and Choose file button" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Song import — source selection (JSON, CSV/TSV, XLSX, EPUB, ChordPro)</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/18-import-nahlad-light.webp" alt="Import preview with the number of found and ready songs and a list of conflicts" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Pre-import preview — ready songs, conflicts and skipped items</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="spevniky">
+        <h2>My songbooks</h2>
+        <p class="guide-lead">You can keep several songbooks side by side — e.g. one for the choir and one personal. Manage them in <strong>Settings → My songbooks</strong> (the first card).</p>
+        <ul class="guide-list">
+          <li><strong>Create new songbook</strong> — creates an empty songbook with its own categories and songs. Enter a name and a short name (up to 8 characters); the short name is shown next to screen titles.</li>
+          <li>Tap a songbook card to make it active. Songs, categories and annotations are separate for each songbook.</li>
+          <li>Rename or delete a songbook via <strong>⋮</strong> (with confirmation). The default songbook and the last remaining songbook cannot be deleted.</li>
+          <li>Deleting a songbook removes its songs and images. Create a backup before deleting.</li>
+          <li>When importing songs, choose a target: a new or an existing songbook. Numbers are checked only in the target songbook and existing songs are not changed.</li>
+        </ul>
+
+        <div class="info-box">
+          <p><strong>The songbook abbreviation</strong> appears in the header next to the Songbook title (e.g. <strong>MS</strong>). It helps you quickly see which songbook is active.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/07-moje-spevniky-light.webp" alt="My songbooks card in settings with two songbooks and the Create new songbook button" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">My songbooks — list, active songbook and creating a new one</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="kategorie">
+        <h2>Categories</h2>
+        <p class="guide-lead">The default category is <strong>My favourites</strong>. Create further categories as you need them.</p>
+        <ul class="guide-list">
+          <li>You can assign multiple categories to a song; they appear as tags on the song card.</li>
+          <li>Add a custom category while adding or editing a song, or in the assign-category window.</li>
+          <li><strong>✎</strong> renames a category, <strong>×</strong> deletes it (including its song assignments).</li>
+          <li>Within a category you can <strong>reorder</strong> songs using the “Edit order” button.</li>
+          <li>Select several songs at once by holding <strong>Ctrl</strong> (Windows) or <strong>Cmd</strong> (Mac), then assign the category with the Assign button.</li>
+          <li>You can transfer categories between devices without transferring the whole songbook — see <a href="#kategorie-prenos">Category export and import</a>.</li>
+        </ul>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/12-kategorie-light.webp" alt="Category list with song counts and the Edit button" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Categories — list, song counts and edit mode</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="kategorie-prenos">
+        <h2>Category export and import</h2>
+        <p class="guide-lead">Category transfer carries <strong>category names and song assignments</strong> to another songbook or device. It is not a full backup.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Export categories</strong>
+            <p>Settings → <strong>Back up</strong> → tick <strong>Categories only</strong> → choose the songbook and categories → <strong>Back up</strong>. The resulting <code>.spv</code> file contains only category names and song assignments.</p>
+          </li>
+          <li>
+            <strong>Import categories</strong>
+            <p>Settings → <strong>Restore from backup</strong> → choose the file → <strong>Import categories</strong> → target songbook → categories → <strong>Import categories</strong>.</p>
+          </li>
+          <li>
+            <strong>Preview before import</strong>
+            <p>The app first shows found and missing songs and existing categories. Songs are matched by number first, then by title. Missing songs are not added to the category.</p>
+          </li>
+          <li>
+            <strong>Resolving conflicts</strong>
+            <p>For an existing category choose <strong>Merge</strong>, <strong>Replace</strong> or <strong>Create as new</strong>. The choice applies to conflicting categories.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p><strong>Category export is not a full backup.</strong> It contains no songs, images, annotations or settings. Create a current backup before importing — import can change song assignments.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/13-export-kategorie-light.webp" alt="Back up dialog with the Categories only option, songbook selection and category list" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Category export — songbook and category selection</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/14-import-kategorie-light.webp" alt="Category import with a preview of found songs and Merge, Replace or Create as new options" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Category import — preview and conflict resolution</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="anotacie">
+        <h2>Annotations</h2>
+        <p class="guide-lead">Annotations let you mark important places in a song — highlight text, underline it, add a box or your own note.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Opening the editor</strong>
+            <p>Open a song and tap the <strong>Annotate</strong> pencil at the bottom left. The editor offers <strong>Pan</strong>, <strong>Select</strong>, <strong>Rectangle</strong>, <strong>Highlighter</strong>, <strong>Underline</strong>, <strong>Text</strong> and <strong>Eraser</strong>.</p>
+          </li>
+          <li>
+            <strong>Colours and thickness</strong>
+            <p>Change the colour, line thickness or text size in the toolbar. <strong>Undo</strong> and <strong>Redo</strong> revert recent steps.</p>
+          </li>
+          <li>
+            <strong>Selecting and editing</strong>
+            <p>With <strong>Select</strong> you can pick an annotation, move it, resize it, edit its text or delete it. The <strong>Eraser</strong> removes annotations by dragging.</p>
+          </li>
+          <li>
+            <strong>Saving</strong>
+            <p>Annotations save automatically; the saving status is shown in the toolbar (<strong>Saving…</strong>, <strong>Saved</strong>). <strong>Done</strong> closes the editor.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p>Annotations belong to a specific song page. <strong>Hide annotations</strong> and <strong>Show annotations</strong> toggle their visibility in the viewer. A full backup also includes annotations.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/15-anotacie-editor-light.webp" alt="Annotation editor with the toolbar, highlighted text and the Saved status" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Annotation editor — tools, highlighting and automatic saving</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="anotacie-prenos">
+        <h2>Annotation export and import</h2>
+        <p class="guide-lead">A separate annotation export carries only annotations — no songs, images, categories or settings.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Export annotations</strong>
+            <p>Settings → <strong>Back up</strong> → tick <strong>Annotations only</strong> → choose the scope: <strong>specific song</strong>, <strong>whole songbook</strong> or <strong>all songbooks</strong> → <strong>Back up</strong>. The <code>.spv</code> file contains annotations only.</p>
+          </li>
+          <li>
+            <strong>Import annotations</strong>
+            <p>Settings → <strong>Restore from backup</strong> → choose an annotations file → choose the target songbook and scope (<strong>whole songbook</strong> or <strong>specific song</strong>) → <strong>Import annotations</strong>.</p>
+          </li>
+          <li>
+            <strong>Page matching</strong>
+            <p>Songs are matched by number and title. If the page template differs, the app skips the annotations or asks for confirmation; at the end it shows how many annotations were imported and skipped.</p>
+          </li>
+          <li>
+            <strong>Resolving conflicts</strong>
+            <p>For existing annotations choose <strong>Add to mine</strong> or <strong>Replace mine</strong>. The choice applies to conflicting pages.</p>
+          </li>
+        </ol>
+        <div class="info-box">
+          <p><strong>A full backup also includes annotations.</strong> Annotation export is only their separate transfer, not a replacement for a backup.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/16-export-anotacii-light.webp" alt="Back up dialog with the Annotations only option and Specific song, Whole songbook and All songbooks scopes" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Annotation export — scope selection</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/17-import-anotacii-light.webp" alt="Annotation import with target songbook selection and Add to mine or Replace mine options" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Annotation import — target songbook and conflict resolution</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="nastavenia">
+        <h2>Settings in the app</h2>
+        <p class="guide-lead">Open ⚙ Settings. The cards expand one at a time; the app version is shown at the top.</p>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>My songbooks</h3>
+            <p>Songbook management — create, rename, switch and delete. Details in <a href="#spevniky">My songbooks</a>.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Songs and settings</h3>
+            <p><strong>🔄 App update</strong> — check for a new PWA version and a Google Play link.<br>
+            <strong>📥 Restore from backup</strong> — import an encrypted <code>.spv</code> backup, or an older <code>.spevnik</code>, <code>.zip</code> or <code>.json</code>.<br>
+            <strong>📚 Import songs</strong> — import from JSON, CSV/TSV, XLSX, EPUB and ChordPro.<br>
+            <strong>💾 Back up</strong> — export data to an encrypted <code>.spv</code> file.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Settings</h3>
+            <p>Language (SK, CZ, PL, EN), five accent colours, dark mode, song list font size, app font size, song number emphasis and outline, max. songs per number filter (5–20) and PWA installation.</p>
+          </article>
+          <article class="guide-card">
+            <h3>About</h3>
+            <p>ℹ️ About the app and 📘 How to use — a short guide inside the app.</p>
+          </article>
+        </div>
+
+        <p class="guide-note"><strong>Two readability settings:</strong> app font size changes all text except song titles; number emphasis changes the size of the decorative numbers in the list. The optional outline adds a subtle accent-coloured border.</p>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/08-nastavenia-light.webp" alt="Settings with My songbooks, Songs and settings, Settings and About cards" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">The new expandable Settings — cards and app version</figcaption>
+          </figure>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/20-velkost-pisma-light.webp" alt="Song list font size and app font size settings" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Song list font size and app font size</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/21-zvyraznenie-cisel-light.webp" alt="Song number emphasis and optional number outline settings" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Song number emphasis and number outline</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="repertoar">
+        <h2>Updating songs</h2>
+        <p class="guide-lead">The choir repertoire reaches the app in two ways — both end with the same result.</p>
+        <div class="info-box">
+          <p><strong>A) Premium — update directly from the web.</strong> If you have this feature, the app shows a songbook catalogue and downloads the chosen package without a browser. Details in <a href="#premium">Premium: songs from the web</a>.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>B) Standard route (free).</strong></p>
+          <ol class="guide-steps guide-steps--compact">
+            <li>On <strong>songbook.linkero.sk</strong> go to the footer → <a href="/en/rodic-zbor.html">Songbooks</a>.</li>
+            <li>Download the ZIP.</li>
+            <li>In the app: Settings → Songs and settings → <strong>Restore from backup</strong> → Choose backup…</li>
+          </ol>
+          <p class="guide-note">The same procedure works in a browser, PWA and the Android app. The choir leader can also send the ZIP by email — the import is the same.</p>
+        </div>
+      </section>
+
+      <section class="guide-section" id="premium">
+        <h2>Updating songs from the web <span class="guide-chip guide-premium-badge">Premium</span></h2>
+        <p class="guide-lead">Premium adds direct song updates from the web catalogue — no files downloaded to the device and no browser.</p>
+        <ul class="guide-list">
+          <li>The app shows a <strong>catalogue of songbooks</strong> with file counts and update dates.</li>
+          <li>The package downloads inside the app with a <strong>progress indicator</strong>; on an unreliable connection it is clear when it has finished.</li>
+          <li>The downloaded package continues through the existing route: <strong>restore from backup</strong> for backups and containers, <strong>song import</strong> for spreadsheets, EPUB or ChordPro.</li>
+          <li>If the server has a newer package than the last restored one, the app shows a start-up notice: <strong>“Update the songbook!”</strong></li>
+        </ul>
+        <div class="info-box">
+          <p>The feature is part of the <strong>Premium extension</strong>. If it is available to you, find it in <strong>Settings → Songs and settings → Update songs from the web</strong>. For access and support, see <a href="/en/index.html#support">Support</a>.</p>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/09-premium-katalog-light.webp" alt="Songbook download catalogue in the app with folders, file counts and update dates" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Premium — songbook catalogue inside the app</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="aktualizacia">
+        <h2>App update</h2>
+        <p class="guide-lead">Updating the <em>app</em> is not the same as updating <em>songs</em>. The app or the store handles it.</p>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Web and PWA</h3>
+            <p>When a new version is available, a <strong>“Update now”</strong> banner appears. Manual check: Settings → Songs and settings → <strong>🔄 App update</strong> → <em>Check for updates</em>. Data and songs are preserved.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Android app</h3>
+            <p>Get the new version from <strong>Google Play</strong>. In Settings → App update there is also a <em>Check for update</em> button and an <em>Open Google Play</em> button.</p>
+          </article>
+        </div>
+
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/10-aktualizacia-aplikacie-light.webp" alt="Update modal with the Check for updates button for the web app (PWA)" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">App update — checking for a new version (PWA)</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="zaloha">
+        <h2>Backup and transfer to a new device</h2>
+        <p class="guide-lead">A full backup saves songs, categories, annotations and settings. Restore brings the data back to the same or a new device.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Back up</strong>
+            <p>Settings → Songs and settings → <strong>Back up</strong>. First choose the scope: all songbooks, the current songbook or selected songs. Then the content: Everything, Settings and categories, or Custom songs.</p>
+          </li>
+          <li>
+            <strong>Download the encrypted backup</strong>
+            <p>The result is a <code>.spv</code> file — an encrypted container that can only be opened in the Songbook app. Older <code>.spevnik</code>, <code>.zip</code> and <code>.json</code> backups remain supported.</p>
+          </li>
+          <li>
+            <strong>Restore from backup</strong>
+            <p>Settings → Songs and settings → <strong>Restore from backup</strong> → Choose backup… For a new backup choose the source songbook and target: a new songbook, merge into an existing one or the original songbook. When merging, songs may be added, overwritten or skipped. For older packages you can keep categories and settings, import only missing songs or mark imported songs as custom.</p>
+          </li>
+        </ol>
+
+        <div class="info-box">
+          <p><strong>Restore can replace existing data.</strong> Create a current backup before restoring.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>If the backup contains songbooks you already have in the app</strong>, the app shows a confirmation before restoring and creates new copies after you continue (e.g. “My songbook (copy)”). The app restarts after the restore.</p>
+        </div>
+        <div class="info-box">
+          <p><strong>Backup vs. separate transfer.</strong> A full backup contains everything. <a href="#kategorie-prenos">Category export</a> and <a href="#anotacie-prenos">annotation export</a> carry only selected data and are not a replacement for a backup.</p>
+        </div>
+
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/11-zaloha-light.webp" alt="Back up dialog with Annotations only, Categories only, scope and content options" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Backup — scope, content and the separate transfer modes</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/19-obnova-zalohy-light.webp" alt="Restore from backup dialog with file selection and restore options" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Restore from backup — file selection and restore options</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="faq">
+        <h2>FAQ</h2>
+        <div class="guide-cards">
+          <article class="guide-card">
+            <h3>Does Songbook work offline?</h3>
+            <p>Yes. Songs and settings are stored locally on the device. Once loaded, the app works without the internet — at Mass, at rehearsal and on the road. You only need the internet to install, update, download new repertoire or use the Premium catalogue.</p>
+          </article>
+          <article class="guide-card">
+            <h3>How do I transfer only categories or annotations?</h3>
+            <p>Use the separate export in the <strong>Back up</strong> dialog: tick <strong>Categories only</strong> or <strong>Annotations only</strong>. Import is done through <strong>Restore from backup</strong>. This transfer contains no songs or settings — it is not a replacement for a full backup.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Why does a deleted song sometimes come back?</h3>
+            <p>Built-in songs are not deleted, only hidden — they disappear from the current songbook. To get them back, restore a backup or import the songbook again. Custom songs (added by you) are permanently deleted.</p>
+          </article>
+          <article class="guide-card">
+            <h3>How do I move a songbook to a new device?</h3>
+            <p>In Settings choose Back up and save the <code>.spv</code> file. On the new device open Songbook and use Restore from backup with the same file.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Which formats can I use?</h3>
+            <p>When adding a custom song: PNG, JPG/JPEG, WebP and PDF (PDF is split into pages). For import also JSON, CSV/TSV, XLSX, EPUB and ChordPro.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Changing language, colours and font size</h3>
+            <p>In Settings you can change the language (SK, CZ, PL, EN), five accent colours, dark mode, song list font size and app font size. Song number emphasis and outline are on the same card.</p>
+          </article>
+          <article class="guide-card">
+            <h3>App update or song update?</h3>
+            <p>These are two different things. The app is updated by the PWA/Google Play (see <a href="#aktualizacia">App update</a>), songs are updated through <a href="#repertoar">Updating songs</a> — normally by downloading a songbook and restoring it, or through the Premium web update.</p>
+          </article>
+          <article class="guide-card">
+            <h3>What is a .spv file?</h3>
+            <p>An encrypted container of the Songbook app. It can hold a full backup, categories only or annotations only. It cannot be unpacked or read outside the app.</p>
+          </article>
+        </div>
+      </section>
+    </div>
+
+  </main>
+
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Back to top" title="Back to top">↑</button>
+
+  <footer class="site-footer">
+    <a class="site-footer-brand" href="/en/index.html">Spevník</a>
+    <div class="footer-links">
+      <a href="/en/index.html#features">Features</a>
+      <a href="/en/index.html#download">Install</a>
+      <a href="/en/index.html#support">Support</a>
+      <a href="/en/navod.html">Guide</a>
+      <a href="/en/rodic-zbor.html">Songbooks</a>
+    </div>
+    <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+  </footer>
+
+  <script src="/site.js?v=4"></script>
+
+</body>
+
+</html>
+

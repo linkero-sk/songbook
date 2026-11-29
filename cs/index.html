@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="cs" data-accent="blue">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#005e9f">
+<meta name="description" content="Digitální zpěvník pro sbory – offline aplikace (PWA i Android). Hledání podle čísla, názvu nebo kategorie, vlastní písně, záloha a obnova. Zdarma a bez registrace.">
+<title>Spevník – digitální zpěvník pro sbory</title>
+<link rel="canonical" href="https://songbook.linkero.sk/cs/">
+<link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/">
+<link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/">
+<link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/">
+<link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/">
+<link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Spevník">
+<meta property="og:title" content="Spevník – digitální zpěvník pro sbory">
+<meta property="og:description" content="Offline zpěvník pro sbory – hledání podle čísla, názvu nebo kategorie, vlastní písně, záloha a obnova. Zdarma a bez registrace.">
+<meta property="og:url" content="https://songbook.linkero.sk/cs/">
+<meta property="og:image" content="https://songbook.linkero.sk/icon-512.png">
+<meta property="og:locale" content="cs_CZ">
+<meta property="og:locale:alternate" content="sk_SK">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="en_US">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="site-header">
+  <a class="site-header-brand" href="/cs/index.html">
+    <img src="/icon-192.png" alt="" width="28" height="28">
+    Spevník
+  </a>
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otevřít menu" data-label-open="Otevřít menu" data-label-close="Zavřít menu">
+    <span class="nav-toggle-box" aria-hidden="true">
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+      <span class="nav-toggle-bar"></span>
+    </span>
+  </button>
+</header>
+<nav class="site-nav-panel" id="site-nav" aria-label="Hlavní navigace">
+  <ul class="site-nav">
+    <li><a href="#features">Funkce</a></li>
+    <li><a href="#download">Instalace</a></li>
+    <li><a href="#support">Podpora</a></li>
+    <li><a href="/cs/navod.html">Návod</a></li>
+    <li><a href="/cs/rodic-zbor.html">Zpěvníky</a></li>
+    <li><a href="#apps">Aplikace</a></li>
+  </ul>
+  <div class="lang-switch" role="group" aria-label="Jazyk stránky">
+    <a href="/" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+    <a href="/cs/" hreflang="cs" lang="cs" title="Čeština" aria-current="true">CZ</a>
+    <a href="/pl/" hreflang="pl" lang="pl" title="Polski">PL</a>
+    <a href="/en/" hreflang="en" lang="en" title="English">EN</a>
+  </div>
+</nav>
+<button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <div class="hero-eyebrow">Digitální zpěvník pro sbory</div>
+    <h1>Vaše písně,<br>vždy <em>po ruce</em></h1>
+    <p class="hero-sub">
+      Spevník je offline aplikace (PWA i Android) — písně máte vždy po ruce. Hledejte podle čísla, názvu nebo kategorie, přidávejte vlastní písně (PNG, JPG, WebP, PDF), anotujte noty, zálohujte a obnovujte .SPV. Aktuální seznam písní najdete v sekci <a href="/cs/rodic-zbor.html">Zpěvníky</a> na tomto webu. Zdarma, bez registrace.
+    </p>
+    <div class="hero-ctas">
+      <a href="https://play.google.com/apps/testing/sk.linkero.spevnik" target="_blank" rel="noopener" class="btn-primary">
+        ↓ Stáhnout aplikaci
+      </a>
+      <a href="https://spevnik-ten.vercel.app/" target="_blank" class="btn-secondary">
+        Otevřít ve webovém prohlížeči →
+      </a>
+    </div>
+    <div class="hero-note">100 % offline po načtení · Zdarma · Bez registrace</div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="phone-wrap">
+      <div class="phone-frame">
+        <div class="phone-screen">
+          <div class="ps-bar">
+            <div class="ps-title">Spevník</div>
+            <div class="ps-settings" aria-hidden="true">⚙</div>
+          </div>
+          <div class="ps-tabs">
+            <div class="ps-tab">ABC</div>
+            <div class="ps-tab active">Vše</div>
+            <div class="ps-tab">📘</div>
+          </div>
+          <div class="ps-list">
+            <div class="ps-item">
+              <div class="ps-item-num">#12</div>
+              <div class="ps-item-name">Aleluja, chváľte Pána</div>
+            </div>
+            <div class="ps-item">
+              <div class="ps-item-num">#15</div>
+              <div class="ps-item-name">Kristus vstal z mŕtvych</div>
+            </div>
+            <div class="ps-item">
+              <div class="ps-item-num">#18</div>
+              <div class="ps-item-name">Svätý, svätý, svätý</div>
+            </div>
+          </div>
+          <div class="ps-dock" aria-hidden="true">
+            <span class="ps-dock-item active">Spevník</span>
+            <span class="ps-dock-item">123</span>
+            <span class="ps-dock-item">Hledat</span>
+            <span class="ps-dock-item">Oblíbené</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features">
+  <div class="section-label">Co aplikace umí</div>
+  <h2>Vše, co sbor potřebuje</h2>
+  <p class="section-intro">Od rychlého hledání až po stažení aktuálního repertoáru sboru — vše v jedné offline aplikaci.</p>
+
+  <div class="features-grid">
+    <div class="feat-card">
+      <div class="feat-icon">🔍</div>
+      <div class="feat-title">Rychlé hledání</div>
+      <p class="feat-desc">Filtrování podle čísla, názvu nebo kategorie. Přepínače 123 / ABC / Vše / Kategorie; na mobilu i spodní lišta.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔁</div>
+      <div class="feat-title">Multifunkční 123/ABC</div>
+      <p class="feat-desc">Krátké klepnutí otevře rozsahy aktuálního režimu. Dlouhé podržení přepne mezi zobrazením podle čísla a podle abecedy.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📷</div>
+      <div class="feat-title">Vlastní písně</div>
+      <p class="feat-desc">Přidejte PNG, JPG, WebP nebo PDF — včetně dvoustran. Při správném názvu souboru (např. 123a_Nazev.jpg) se předvyplní číslo a název.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏷️</div>
+      <div class="feat-title">Kategorie</div>
+      <p class="feat-desc">Vlastní kategorie; výchozí jsou Moje oblíbené. Více kategorií na jednu píseň, přejmenování, mazání a vlastní pořadí písní.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📚</div>
+      <div class="feat-title">Více zpěvníků</div>
+      <p class="feat-desc">Vlastní zpěvník pro sbor i pro sebe. Každý má samostatné písně, kategorie a anotace; zkratka aktivního zpěvníku je v hlavičce.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🏷️</div>
+      <div class="feat-title">Přenos kategorií</div>
+      <p class="feat-desc">Samostatný export a import kategorií s přiřazením písní. Při konfliktu zvolíte sloučení, nahrazení nebo novou kategorii.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🖼️</div>
+      <div class="feat-title">Otevřená píseň</div>
+      <p class="feat-desc">Dvojklepnutí nebo pinch zoom, posun při přiblížení. Vícestránkové písně přepínáte swipem s indikátorem strany; z prohlížeče otevřete i anotace.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">✏️</div>
+      <div class="feat-title">Anotace</div>
+      <p class="feat-desc">Zvýrazňování, podtrhávání, rámečky a textové poznámky. Samostatný export a import anotací pro píseň, zpěvník nebo všechny zpěvníky.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">👆</div>
+      <div class="feat-title">Úprava a mazání</div>
+      <p class="feat-desc">Swipe doprava na kartě písně otevře úpravu. Swipe doleva zobrazí smazání s potvrzením.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📥</div>
+      <div class="feat-title">Stažení seznamů</div>
+      <p class="feat-desc">V patičce webu sekce Zpěvníky → stáhněte SPV. Import v aplikaci přes Obnova ze zálohy — stejně na webu i v Androidu.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🗂️</div>
+      <div class="feat-title">Import písní</div>
+      <p class="feat-desc">JSON, CSV/TSV, Excel, EPUB a ChordPro. Mapování sloupců, náhled a řešení konfliktů před importem do nového nebo existujícího zpěvníku.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">💾</div>
+      <div class="feat-title">Záloha a obnova</div>
+      <p class="feat-desc">Export celého zpěvníku jako šifrované .SPV včetně anotací. Při obnově zvolíte rozsah, obsah a cílový zpěvník.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">📶</div>
+      <div class="feat-title">Offline</div>
+      <p class="feat-desc">Všechny písně a nastavení jsou uložené lokálně v zařízení. Po načtení funguje Spevník bez internetu — na mši, na zkoušce, kdekoliv.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🎨</div>
+      <div class="feat-title">Tmavý režim a akcent</div>
+      <p class="feat-desc">Tmavý režim jedním přepnutím. Pět barev akcentu (modrá, teal, amber, růžová, fialová) v nastavení aplikace.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🔤</div>
+      <div class="feat-title">Přizpůsobení písma</div>
+      <p class="feat-desc">Velikost písma aplikace 100–150 %, samostatná velikost názvů písní, tři intenzity zvýraznění čísel a volitelný barevný obrys.</p>
+    </div>
+    <div class="feat-card">
+      <div class="feat-icon">🌍</div>
+      <div class="feat-title">Jazyk</div>
+      <p class="feat-desc">Rozhraní aplikace ve slovenštině, češtině, polštině nebo angličtině. Výběr v Nastavení → Jazyk.</p>
+    </div>
+  </div>
+
+  <div class="info-box">
+    <strong>Aktuální repertoár sboru:</strong> stáhněte SPV v sekci <a href="/cs/rodic-zbor.html">Zpěvníky</a> a naimportujte ho v aplikaci přes <strong>Nastavení → Správa písní a nastavení → Obnova ze zálohy</strong>.
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <div class="section-label">Instalace</div>
+  <h2>Vyberte si způsob<br>přístupu</h2>
+  <p class="section-intro">Spevník funguje jako webová aplikace i jako nativní aplikace pro Android. Obě verze jsou zdarma.</p>
+
+  <div class="download-cards">
+    <div class="dl-card featured">
+      <div class="dl-badge">Doporučené</div>
+      <div class="dl-platform">Android</div>
+      <div class="dl-name">Google Play</div>
+      <p class="dl-desc">Nativní aplikace pro Android se stejnými funkcemi jako PWA — offline, kategorie, záloha a obnova.</p>
+      <ul class="dl-features">
+        <li>Plná offline podpora</li>
+        <li>Záloha, obnova a vlastní písně</li>
+        <li>Aktuální zpěvník přes Zpěvníky na webu → Obnova ze zálohy</li>
+        <li>Swipe gesta optimalizovaná pro mobil</li>
+      </ul>
+      <a href="https://play.google.com/apps/testing/sk.linkero.spevnik" target="_blank" rel="noopener" class="dl-btn">Stáhnout z Google Play</a>
+    </div>
+
+    <div class="dl-card">
+      <div class="dl-platform">Web / iOS / Desktop</div>
+      <div class="dl-name">PWA / Prohlížeč</div>
+      <p class="dl-desc">Otevřete v prohlížeči nebo přidejte na plochu. Bez instalace z obchodu, stejné funkce jako APK.</p>
+      <ul class="dl-features">
+        <li>Funguje na iOS, Androidu i desktopu</li>
+        <li>Přidání na plochu (PWA)</li>
+        <li>Import SPV přes Obnova ze zálohy</li>
+        <li>Stažení zpěvníku v sekci Zpěvníky v patičce webu</li>
+        <li>Jazyk SK / CS / PL / EN</li>
+      </ul>
+      <a href="https://spevnik-ten.vercel.app/" target="_blank" class="dl-btn ghost">Otevřít ve webovém prohlížeči</a>
+    </div>
+  </div>
+
+  <p class="play-note">
+    ⓘ&nbsp; Aplikace je dostupná v testování na Google Play (vyžaduje přihlášení účtem Google testera).
+  </p>
+</section>
+
+<!-- SUPPORT / FAQ + CONTACT -->
+<section id="support">
+  <div class="section-label">Podpora</div>
+  <h2>Pomoc a kontakt</h2>
+  <p class="section-intro">Našli jste chybu? Máte nápad na vylepšení? Podívejte se na <a href="/cs/navod.html">návod</a> nebo nám napište.</p>
+
+  <div class="support-layout">
+    <div>
+      <div class="faq-list">
+
+        <div class="faq-item">
+          <div class="faq-q">Jak stáhnu aktuální seznam písní?</div>
+          <div class="faq-a">Na songbook.linkero.sk sjeďte dolů do patičky a otevřete Zpěvníky. Stáhněte SPV. V aplikaci: Nastavení → Správa písní a nastavení → Obnova ze zálohy → Vybrat zálohu…</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Funguje Spevník offline?</div>
+          <div class="faq-a">Ano. Po načtení písní jsou všechna data uložená lokálně ve vašem zařízení. Aplikace funguje bez internetu — na mši, na zkoušce i na cestách.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jaké formáty souborů jsou podporované?</div>
+          <div class="faq-a">Při přidávání vlastní písně podporujeme PNG, JPG/JPEG, WebP a PDF. PDF se automaticky rozdělí na jednotlivé stránky. Dvoustranné písně přidáte přes Strana 1 a Strana 2.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Jak fungují kategorie a „Oblíbené“ ve spodní liště?</div>
+          <div class="faq-a">Tlačítko Oblíbené otevírá filtr kategorií (ne hvězdičky). Výchozí kategorie jsou Moje oblíbené; další vytvoříte při přidávání písně nebo v modálu přiřazení. Kategorie můžete samostatně exportovat a importovat.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Jak přenesu kategorie nebo anotace?</div>
+          <div class="faq-a">V Nastavení otevřete Zálohovat a zaškrtněte Pouze kategorie nebo Pouze anotace. Import provedete přes Obnova ze zálohy. Samostatný přenos neobsahuje písně ani nastavení — není náhradou úplné zálohy.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q">Můžu mít více zpěvníků?</div>
+          <div class="faq-a">Ano. V Nastavení → Moje zpěvníky vytvoříte nový zpěvník, zadáte název a zkratku. Písně, kategorie a anotace jsou pro každý zpěvník oddělené.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak přenesu zpěvník do nového zařízení?</div>
+          <div class="faq-a">V Nastavení zvolte Zálohovat a stáhněte SPV. V novém zařízení otevřete Spevník a použijte Obnova ze zálohy se stejným souborem.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak sbormistr sdílí písně se sborem?</div>
+          <div class="faq-a">Sbormistr zpřístupní SPV v sekci Zpěvníky na tomto webu. Může také poslat stejný SPV e-mailem nebo přes messenger — členové ho importují přes Obnova ze zálohy.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Co znamená tlačítko 123/ABC ve spodní liště?</div>
+          <div class="faq-a">Krátké klepnutí otevře výběr rozsahů (podle čísla nebo abecedy). Dlouhé podržení přepne mezi režimem 123 a ABC — změní se i popisek tlačítka v liště.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak přidám nebo upravím píseň?</div>
+          <div class="faq-a">Novou píseň přidáte tlačítkem + v záhlaví. Úprava: swipe doprava na kartě písně a ikona tužky. Mazání: swipe doleva a potvrzení v dialogu.</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Můžu změnit jazyk nebo barvu aplikace?</div>
+          <div class="faq-a">Ano. V Nastavení změníte jazyk (SK, CS, PL, EN), tmavý režim, pět barev akcentu, velikost písma v seznamu, velikost písma aplikace, zvýraznění a ohraničení čísel a maximální počet písní v číselném filtru (5–20).</div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-q">Jak aktualizuji samotnou aplikaci (PWA)?</div>
+          <div class="faq-a">Při dostupné nové verzi se zobrazí banner „Aktualizovat nyní“. Můžete také jít do Nastavení → Správa písní a nastavení → Aktualizace aplikace → Zkontrolovat aktualizace. Jde o aktualizaci aplikace, ne seznamu písní.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <h3>Napište nám</h3>
+      <p>Buďte konkrétní — pomůže nám to rychleji reagovat.</p>
+
+      <div class="form-group">
+        <label>Typ zprávy</label>
+        <div class="type-chips">
+          <div class="chip active" onclick="selectChip(this)">🐛 Chyba</div>
+          <div class="chip" onclick="selectChip(this)">💡 Nápad</div>
+          <div class="chip" onclick="selectChip(this)">❓ Otázka</div>
+          <div class="chip" onclick="selectChip(this)">🙌 Jiné</div>
+        </div>
+      </div>
+
+      <form id="contact-form" onsubmit="handleSubmit(event)">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Jméno (nepovinné)</label>
+            <input type="text" name="sender_name" placeholder="Jan Novák" autocomplete="name">
+          </div>
+          <div class="form-group">
+            <label>E-mail (pro odpověď)</label>
+            <input type="email" name="sender_email" placeholder="jan@example.cz" autocomplete="email">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Platforma</label>
+          <select name="platform">
+            <option>Aplikace pro Android (Google Play)</option>
+            <option>Web / PWA</option>
+            <option>iOS (Safari)</option>
+            <option>Desktop (prohlížeč)</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Zpráva *</label>
+          <textarea name="message" required placeholder="Popište problém nebo nápad co nejpřesněji…"></textarea>
+        </div>
+        <button type="submit" class="form-submit btn-primary btn-block">Odeslat zprávu →</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- OTHER APPS -->
+<section id="apps">
+  <div class="section-label">Další projekty</div>
+  <h2>Aplikace od autora</h2>
+  <p class="section-intro">Další nástroje pro sbory, farnosti a komunity — v přípravě.</p>
+
+  <div class="apps-grid">
+    <div class="app-card">
+      <div class="app-icon">🎵</div>
+      <div class="app-name">Spevník</div>
+      <p class="app-desc">Digitální zpěvník pro správu a zobrazení písní. Tato aplikace.</p>
+      <div class="app-tag">Dostupné</div>
+    </div>
+    <div class="app-card is-muted">
+      <div class="app-icon">📅</div>
+      <div class="app-name">Překladač byrokracie</div>
+      <p class="app-desc">Nevíte, co vám přišlo z nějakého úřadu nebo firmy? Překladač byrokracie vám pomůže.</p>
+      <div class="app-tag is-muted">V přípravě</div>
+    </div>
+    <div class="app-card is-muted">
+      <div class="app-icon">📖</div>
+      <div class="app-name">Lektor</div>
+      <p class="app-desc">Kaizen.</p>
+      <div class="app-tag is-muted">V přípravě</div>
+    </div>
+    <div class="app-card is-muted is-dashed">
+      <div class="app-icon">＋</div>
+      <div class="app-name">Váš nápad?</div>
+      <p class="app-desc">Máte tip na další nástroj pro sbor nebo farnost? Napište nám.</p>
+      <div class="app-tag is-action" onclick="document.getElementById('support').scrollIntoView({behavior:'smooth'})">Navrhnout →</div>
+    </div>
+  </div>
+</section>
+
+<button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Zpět nahoru" title="Zpět nahoru">↑</button>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <a class="site-footer-brand" href="/cs/index.html">Spevník</a>
+  <div class="footer-links">
+    <a href="#features">Funkce</a>
+    <a href="#download">Instalace</a>
+    <a href="#support">Podpora</a>
+    <a href="/cs/navod.html">Návod</a>
+    <a href="#apps">Aplikace</a>
+    <a href="/cs/rodic-zbor.html">Zpěvníky</a>
+  </div>
+  <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+</footer>
+
+<script>
+  function selectChip(el) {
+    document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+    el.classList.add('active');
+  }
+  const FEEDBACK_MAIL = 'linkero.sk@gmail.com';
+
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    const btn = form.querySelector('.form-submit');
+    const message = (form.elements.message?.value || '').trim();
+    if (!message) return;
+
+    const chip = document.querySelector('.chip.active');
+    const typeLabel = (chip?.textContent || '').trim() || 'Zpráva';
+    const platform = form.elements.platform?.value || '';
+    const senderName = (form.elements.sender_name?.value || '').trim();
+    const senderEmail = (form.elements.sender_email?.value || '').trim();
+
+    const subject = `[SPEVNÍK] ${typeLabel}`;
+    let body = `Typ: ${typeLabel}\n`;
+    body += `Platforma: ${platform}\n`;
+    if (senderName) body += `Jméno: ${senderName}\n`;
+    if (senderEmail) body += `E-mail pro odpověď: ${senderEmail}\n`;
+    body += `\n---\n\n${message}`;
+
+    let mailto = `mailto:${FEEDBACK_MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    if (mailto.length > 2000) {
+      body = body.slice(0, 2000 - 120) + '\n\n[… zpráva zkrácena kvůli limitu e-mailového odkazu]';
+      mailto = `mailto:${FEEDBACK_MAIL}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    }
+
+    window.location.href = mailto;
+
+    btn.textContent = '✓ Otevřete e-mailového klienta a odešlete zprávu';
+    btn.style.background = 'var(--success)';
+    btn.disabled = true;
+    setTimeout(() => {
+      btn.textContent = 'Odeslat zprávu →';
+      btn.style.background = '';
+      btn.disabled = false;
+    }, 5000);
+  }
+</script>
+<script src="/site.js?v=4"></script>
+</body>
+</html>
+

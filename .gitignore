@@ -1,0 +1,34 @@
+# Local backups and generated/source data
+Zalohy/
+.songbook-meta/
+downloads/
+
+# Secrets and credentials
+.env
+.env.*
+*.env
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+credentials.*
+secrets.*
+.htpasswd
+.htaccess.local
+
+# Temporary and editor files
+*.bak
+*.bak2
+*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Local tooling
+node_modules/
+.idea/
+.vscode/

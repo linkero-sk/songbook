@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="pl" data-accent="blue">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#005e9f">
+  <title>Śpiewniki do pobrania – Spevník</title>
+  <link rel="canonical" href="https://songbook.linkero.sk/pl/rodic-zbor.html">
+  <link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/rodic-zbor.html">
+  <link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/cs/rodic-zbor.html">
+  <link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/pl/rodic-zbor.html">
+  <link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/en/rodic-zbor.html">
+  <link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/rodic-zbor.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/icon-192.png" type="image/png">
+<link rel="stylesheet" href="/site.css?v=12">
+</head>
+
+<body>
+
+  <header class="site-header site-header--sub">
+    <a class="site-header-brand" href="/pl/index.html">
+      <img src="/icon-192.png" alt="" width="28" height="28">
+      Spevník
+    </a>
+    <a class="site-header-back" href="/pl/index.html">← Wstecz na stronę główną</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otwórz menu" data-label-open="Otwórz menu" data-label-close="Zamknij menu">
+      <span class="nav-toggle-box" aria-hidden="true">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </span>
+    </button>
+  </header>
+
+  <nav class="site-nav-panel" id="site-nav" aria-label="Główna nawigacja">
+    <ul class="site-nav">
+      <li class="site-nav-item-back"><a href="/pl/index.html">← Wstecz na stronę główną</a></li>
+      <li><a href="/pl/index.html#features">Funkcje</a></li>
+      <li><a href="/pl/index.html#download">Instalacja</a></li>
+      <li><a href="/pl/index.html#support">Pomoc</a></li>
+      <li><a href="/pl/navod.html">Przewodnik</a></li>
+      <li><a href="/pl/rodic-zbor.html">Śpiewniki</a></li>
+      <li><a href="/pl/index.html#apps">Aplikacje</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Język strony">
+      <a href="/rodic-zbor.html" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+      <a href="/cs/rodic-zbor.html" hreflang="cs" lang="cs" title="Čeština">CZ</a>
+      <a href="/pl/rodic-zbor.html" hreflang="pl" lang="pl" title="Polski" aria-current="true">PL</a>
+      <a href="/en/rodic-zbor.html" hreflang="en" lang="en" title="English">EN</a>
+    </div>
+  </nav>
+
+  <button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+  <main class="page-main">
+
+    <div id="downloads-panel">
+
+      <div class="panel-header">
+        <div>
+          <div class="section-label">Dostępne archiwa</div>
+          <h1>Listy do pobrania</h1>
+        </div>
+      </div>
+
+      <p class="page-intro">Pobierz plik SPV i zaimportuj go w aplikacji. Procedura jest taka sama w przeglądarce, PWA i aplikacji na Androida.</p>
+
+      <div class="download-nav hidden" id="download-nav">
+        <button type="button" class="download-back-btn" id="download-back-btn">← Wstecz do listy folderów</button>
+        <p class="download-folder-label" id="download-folder-label"></p>
+        <div class="download-sort" id="download-sort" aria-label="Sortowanie listy">
+          <span class="download-sort-label">Sortuj:</span>
+          <div class="download-sort-chips">
+            <button type="button" class="chip active" data-sort="date-desc">Data ↓</button>
+            <button type="button" class="chip" data-sort="date-asc">Data ↑</button>
+            <button type="button" class="chip" data-sort="name-asc">Alfabet A–Z</button>
+            <button type="button" class="chip" data-sort="number">Numer</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="download-list" id="download-list"></div>
+
+      <div class="page-hint">
+        <strong>Import w aplikacji:</strong> Ustawienia → Zarządzanie pieśniami i ustawieniami → 📥 Przywracanie z kopii → Wybierz kopię zapasową…
+        <ul class="import-options">
+          <li>Nowa kopia .spv: wybierz śpiewnik źródłowy i cel — nowy śpiewnik, scalenie z istniejącym lub oryginalny śpiewnik.</li>
+          <li>Przy scalaniu pieśni mogą zostać dodane, nadpisane lub pominięte.</li>
+          <li>Starsze pakiety: zachować kategorie i ustawienia, importować tylko brakujące pieśni lub oznaczyć zaimportowane jako moje.</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </main>
+
+
+  <script>
+    const LIST_URL = '/api/list-downloads.php';
+    const SORT_KEY = 'spevnik-download-sort';
+
+    let currentFolder = null;
+    let currentFolderItems = [];
+    let currentFolderName = '';
+
+    function showDownloadNav(folderPath, folderName) {
+      const nav = document.getElementById('download-nav');
+      const label = document.getElementById('download-folder-label');
+      nav.classList.remove('hidden');
+      label.innerHTML = `Folder: <strong>${escapeHtml(folderName || folderPath)}</strong>`;
+    }
+
+    function hideDownloadNav() {
+      document.getElementById('download-nav').classList.add('hidden');
+      document.getElementById('download-folder-label').textContent = '';
+    }
+
+    function titleFromFile(file) {
+      return file.split('/').pop().replace(/\.zip$/i, '');
+    }
+
+    function formatSize(bytes) {
+      if (!bytes || bytes <= 0) return '';
+      if (bytes < 1024 * 1024) return `${Math.round(bytes / 1024)} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(1).replace('.', ',')} MB`;
+    }
+
+    function encodePath(path) {
+      return path.split('/').map((part, index) => (index === 0 ? part : encodeURIComponent(part))).join('/');
+    }
+
+    function getSortMode() {
+      return sessionStorage.getItem(SORT_KEY) || 'date-desc';
+    }
+
+    function setSortMode(mode) {
+      sessionStorage.setItem(SORT_KEY, mode);
+    }
+
+    function updateSortChips() {
+      const mode = getSortMode();
+      document.querySelectorAll('#download-sort .chip[data-sort]').forEach(chip => {
+        chip.classList.toggle('active', chip.dataset.sort === mode);
+      });
+    }
+
+    function parseSongNumber(title) {
+      const m = String(title).match(/^(\d+)\s*([a-zA-Z])?(?:[\s._-]|$)/);
+      if (!m) return null;
+      return { num: parseInt(m[1], 10), suffix: (m[2] || '').toLowerCase() };
+    }
+
+    function sortDownloadItems(items, mode) {
+      const sorted = items.slice();
+      sorted.sort((a, b) => {
+        const titleA = a.title || titleFromFile(a.file || '');
+        const titleB = b.title || titleFromFile(b.file || '');
+        if (mode === 'name-asc') {
+          return titleA.localeCompare(titleB, 'sk', { sensitivity: 'base' });
+        }
+        if (mode === 'date-asc' || mode === 'date-desc') {
+          const timeA = a.mtime || 0;
+          const timeB = b.mtime || 0;
+          if (timeA !== timeB) return mode === 'date-asc' ? timeA - timeB : timeB - timeA;
+          return titleA.localeCompare(titleB, 'sk', { sensitivity: 'base' });
+        }
+        if (mode === 'number') {
+          const numA = parseSongNumber(titleA);
+          const numB = parseSongNumber(titleB);
+          if (numA && numB) {
+            if (numA.num !== numB.num) return numA.num - numB.num;
+            if (numA.suffix !== numB.suffix) return numA.suffix.localeCompare(numB.suffix);
+            return titleA.localeCompare(titleB, 'sk', { sensitivity: 'base' });
+          }
+          if (numA) return -1;
+          if (numB) return 1;
+          return titleA.localeCompare(titleB, 'sk', { sensitivity: 'base' });
+        }
+        return 0;
+      });
+      return sorted;
+    }
+
+    function renderFolderItems(items) {
+      const list = document.getElementById('download-list');
+      list.innerHTML = '';
+
+      items.forEach(item => {
+        const file = item.file || '';
+        const title = item.title || titleFromFile(file);
+        const fileUrl = '/' + encodePath(file);
+        const metaParts = [];
+
+        if (item.updated) metaParts.push(`Zaktualizowano: ${item.updated}`);
+        if (item.size) metaParts.push(formatSize(item.size));
+
+        const el = document.createElement('article');
+        el.className = 'download-item';
+        el.innerHTML = `
+          <div class="download-info">
+            <div class="download-title">${escapeHtml(title)}</div>
+            ${metaParts.length ? `<div class="download-meta">${escapeHtml(metaParts.join(' · '))}</div>` : ''}
+          </div>
+          <a class="download-btn" href="${escapeHtml(fileUrl)}" download>↓ Pobierz</a>
+        `;
+
+        list.appendChild(el);
+      });
+    }
+
+    function renderSortedFolderItems() {
+      renderFolderItems(sortDownloadItems(currentFolderItems, getSortMode()));
+    }
+
+    async function fetchJson(url) {
+      const res = await fetch(`${url}${url.includes('?') ? '&' : '?'}t=${Date.now()}`, { cache: 'no-store' });
+      if (!res.ok) throw new Error('request-failed');
+      return res.json();
+    }
+
+    function renderEmpty(message) {
+      document.getElementById('download-list').innerHTML = `
+        <div class="empty-state">${message}</div>`;
+    }
+
+    function renderLoading() {
+      document.getElementById('download-list').innerHTML = '<div class="loading-state">Wczytuję listę…</div>';
+    }
+
+    async function loadFolderList() {
+      currentFolder = null;
+      hideDownloadNav();
+      renderLoading();
+
+      let data;
+      try {
+        data = await fetchJson(LIST_URL);
+        if (!data || !Array.isArray(data.folders)) throw new Error('invalid');
+      } catch {
+        renderEmpty('Nie udało się wczytać listy folderów.<br>Spróbuj odświeżyć stronę później lub skontaktuj się z dyrygentem.');
+        return;
+      }
+
+      const folders = data.folders;
+      const list = document.getElementById('download-list');
+
+      if (!folders.length) {
+        renderEmpty('Nie ma jeszcze żadnych folderów ze śpiewnikami.<br>Na FTP utwórz podfolder w <strong>downloads/</strong> i wgraj do niego pliki SPV.');
+        return;
+      }
+
+      list.innerHTML = '';
+      folders.forEach(folder => {
+        const metaParts = [];
+        if (folder.count) metaParts.push(`${folder.count} ${folder.count === 1 ? 'plik' : folder.count < 5 ? 'pliki' : 'plików'}`);
+        if (folder.updated) metaParts.push(`Najnowszy: ${folder.updated}`);
+
+        const el = document.createElement('button');
+        el.type = 'button';
+        el.className = 'download-item download-folder-item';
+        el.innerHTML = `
+          <div class="download-info">
+            <div class="download-title">${escapeHtml(folder.name)}</div>
+            ${metaParts.length ? `<div class="download-meta">${escapeHtml(metaParts.join(' · '))}</div>` : ''}
+          </div>
+          <span class="download-folder-arrow" aria-hidden="true">→</span>
+        `;
+
+        el.addEventListener('click', () => loadFolderFiles(folder.path, folder.name));
+        list.appendChild(el);
+      });
+    }
+
+    async function loadFolderFiles(folderPath, folderName) {
+      currentFolder = folderPath;
+      currentFolderName = folderName;
+      showDownloadNav(folderPath, folderName);
+      updateSortChips();
+      renderLoading();
+
+      let items;
+      try {
+        items = await fetchJson(`${LIST_URL}?folder=${encodeURIComponent(folderPath)}`);
+        if (!Array.isArray(items)) throw new Error('invalid');
+      } catch {
+        renderEmpty('Nie udało się wczytać zawartości folderu.<br>Spróbuj ponownie lub skontaktuj się z dyrygentem.');
+        return;
+      }
+
+      if (!items.length) {
+        renderEmpty('W tym folderze nie ma jeszcze żadnych plików SPV.');
+        return;
+      }
+
+      currentFolderItems = items;
+      renderSortedFolderItems();
+    }
+
+    document.getElementById('download-back-btn').addEventListener('click', loadFolderList);
+
+    document.getElementById('download-sort').addEventListener('click', (e) => {
+      const chip = e.target.closest('.chip[data-sort]');
+      if (!chip || !currentFolderItems.length) return;
+      setSortMode(chip.dataset.sort);
+      updateSortChips();
+      renderSortedFolderItems();
+    });
+
+    async function loadDownloads() {
+      loadFolderList();
+    }
+
+    function escapeHtml(text) {
+      const div = document.createElement('div');
+      div.textContent = text;
+      return div.innerHTML;
+    }
+
+    loadFolderList();
+  </script>
+
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Powrót na górę" title="Powrót na górę">↑</button>
+  <script src="/site.js?v=4"></script>
+
+</body>
+
+</html>
