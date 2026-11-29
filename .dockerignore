@@ -1,0 +1,23 @@
+# Version control and build metadata
+.git
+.gitignore
+.dockerignore
+Dockerfile
+
+# Local-only data — never baked into the image
+downloads/
+Zalohy/
+.songbook-meta/
+cgi-bin/
+docs/
+
+# Editor and temporary files
+**/*.bak
+**/*.bak2
+**/*.tmp
+*.log
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
