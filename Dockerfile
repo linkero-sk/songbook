@@ -15,6 +15,7 @@ COPY --chown=application:application cs/ /app/cs/
 COPY --chown=application:application en/ /app/en/
 COPY --chown=application:application pl/ /app/pl/
 COPY --chown=application:application img/ /app/img/
+COPY --chown=application:application privacy/ /app/privacy/
 
 # Nginx: directory index order, downloads CORS/range headers, dotfile protection.
 COPY docker/nginx/20-songbook.conf /opt/docker/etc/nginx/vhost.common.d/20-songbook.conf

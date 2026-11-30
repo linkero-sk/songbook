@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="cs" data-accent="blue">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#005e9f">
+  <meta name="description" content="Zásady ochrany soukromí aplikace Spevník (sk.linkero.spevnik) – jaká data se ukládají v zařízení, přístup k souborům, externí služby a odstranění dat.">
+  <title>Zásady ochrany soukromí – Spevník</title>
+  <link rel="canonical" href="https://songbook.linkero.sk/privacy/cs/">
+  <link rel="alternate" hreflang="sk" href="https://songbook.linkero.sk/privacy">
+  <link rel="alternate" hreflang="cs" href="https://songbook.linkero.sk/privacy/cs/">
+  <link rel="alternate" hreflang="pl" href="https://songbook.linkero.sk/privacy/pl/">
+  <link rel="alternate" hreflang="en" href="https://songbook.linkero.sk/privacy/en/">
+  <link rel="alternate" hreflang="x-default" href="https://songbook.linkero.sk/privacy">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="/icon-192.png" type="image/png">
+  <link rel="stylesheet" href="/site.css?v=12">
+  <link rel="stylesheet" href="/privacy/privacy.css">
+</head>
+
+<body>
+
+  <header class="site-header site-header--sub">
+    <a class="site-header-brand" href="/cs/index.html">
+      <img src="/icon-192.png" alt="" width="28" height="28">
+      Spevník
+    </a>
+    <a class="site-header-back" href="/cs/index.html">← Zpět na úvod</a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Otevřít menu" data-label-open="Otevřít menu" data-label-close="Zavřít menu">
+      <span class="nav-toggle-box" aria-hidden="true">
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </span>
+    </button>
+  </header>
+
+  <nav class="site-nav-panel" id="site-nav" aria-label="Hlavní navigace">
+    <ul class="site-nav">
+      <li class="site-nav-item-back"><a href="/cs/index.html">← Zpět na úvod</a></li>
+      <li><a href="/cs/index.html#features">Funkce</a></li>
+      <li><a href="/cs/index.html#download">Instalace</a></li>
+      <li><a href="/cs/index.html#support">Podpora</a></li>
+      <li><a href="/cs/navod.html">Návod</a></li>
+      <li><a href="/cs/rodic-zbor.html">Zpěvníky</a></li>
+      <li><a href="/cs/index.html#apps">Aplikace</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Jazyk stránky">
+      <a href="/privacy" hreflang="sk" lang="sk" title="Slovenčina">SK</a>
+      <a href="/privacy/cs/" hreflang="cs" lang="cs" title="Čeština" aria-current="true">CZ</a>
+      <a href="/privacy/pl/" hreflang="pl" lang="pl" title="Polski">PL</a>
+      <a href="/privacy/en/" hreflang="en" lang="en" title="English">EN</a>
+    </div>
+  </nav>
+
+  <button type="button" class="site-nav-backdrop" aria-hidden="true" tabindex="-1"></button>
+
+  <main class="guide-page">
+    <header class="guide-hero">
+      <div class="section-label">Právní informace</div>
+      <h1>Zásady ochrany soukromí</h1>
+      <p class="page-intro">Tyto zásady vysvětlují, jaká data aplikace Spevník pro Android (balíček <strong>sk.linkero.spevnik</strong>), její webová verze a web songbook.linkero.sk zpracovávají, kde se ukládají a jak je můžete odstranit.</p>
+      <p class="legal-meta">Naposledy aktualizováno: <time datetime="2026-11-30">30. listopadu 2026</time></p>
+      <nav class="lang-switch legal-lang" aria-label="Jazyk stránky">
+        <a href="/privacy" hreflang="sk" lang="sk">SK</a>
+        <a href="/privacy/cs/" hreflang="cs" lang="cs" aria-current="true">CZ</a>
+        <a href="/privacy/pl/" hreflang="pl" lang="pl">PL</a>
+        <a href="/privacy/en/" hreflang="en" lang="en">EN</a>
+      </nav>
+    </header>
+
+    <div class="guide-content">
+
+      <section class="guide-section legal-section" id="spravce">
+        <h2>1. Kdo je správce</h2>
+        <p>Vývojářem a správcem aplikace Spevník je <strong>Ľuboslav Cisárik</strong>, Slovenská republika. Kontakt ve věcech ochrany soukromí: <a href="mailto:linkero.sk@gmail.com">linkero.sk@gmail.com</a>.</p>
+        <p>Zásady se vztahují na aplikaci Spevník pro Android distribuovanou přes Google Play (balíček <strong>sk.linkero.spevnik</strong>), na webovou/PWA verzi aplikace a na tento web songbook.linkero.sk. Platí od data uvedeného výše.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="shrnuti">
+        <h2>2. Shrnutí</h2>
+        <p>Spevník je navržený jako offline aplikace. Nepotřebuje účet, registraci ani přihlášení a váš obsah neposílá na server vývojáře.</p>
+        <p>Aplikace nevyžaduje jméno, e-mail, telefon ani jiné osobní údaje. Vývojář neshromažďuje váš obsah.</p>
+        <ul class="guide-list">
+          <li><strong>Bez reklam, analytiky a sledování.</strong> Aplikace nepoužívá Google Analytics, reklamní SDK, uživatelské profily ani nástroje pro sledování chování.</li>
+          <li><strong>Obsah zůstává v zařízení.</strong> Písně, obrázky, anotace, zvukové nahrávky, zálohy a nastavení jsou uložené lokálně.</li>
+          <li><strong>Sdílení je na vás.</strong> Soubor opustí zařízení jen tehdy, když ho sami exportujete, odešlete nebo zazálohujete.</li>
+          <li><strong>Žádný prodej údajů.</strong> Osobní údaje neprodáváme ani nepoužíváme pro marketing.</li>
+        </ul>
+      </section>
+
+      <section class="guide-section legal-section" id="lokalni-data">
+        <h2>3. Údaje uložené v zařízení</h2>
+        <p>Aplikace ukládá pouze údaje, které do ní vložíte nebo které vytvoříte používáním:</p>
+        <ul class="guide-list">
+          <li><strong>Písně a zpěvníky</strong> – texty, čísla, názvy, pořadí a přiřazení ke zpěvníkům.</li>
+          <li><strong>Obrázky a dokumenty</strong> – importované nebo naskenované stránky (PNG, JPG, WebP, PDF) a jejich náhledy.</li>
+          <li><strong>Anotace</strong> – kresby a poznámky vytvořené v aplikaci.</li>
+          <li><strong>Kategorie a nastavení</strong> – kategorie, skryté písně, jazyk, téma, velikost písma a poslední stav aplikace.</li>
+          <li><strong>Zvukové nahrávky</strong> – zvukové soubory, které importujete (MP3, M4A).</li>
+          <li><strong>Zálohy</strong> – soubory .spv, které vytvoříte nebo obnovíte.</li>
+        </ul>
+        <p>Technicky se údaje ukládají do IndexedDB (<strong>spevnik_db</strong> a <strong>spevnik_audio_db</strong>) a do localStorage v rámci aplikace nebo prohlížeče. Jde o úložiště aplikace; jiné běžné aplikace k němu nemají přístup.</p>
+        <p>Konverze PDF a obrázků probíhá v zařízení. Žádný dokument se při konverzi neodesílá na server.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="soubory">
+        <h2>4. Přístup k souborům a sdílení</h2>
+        <p>Aplikace neprochází vaše soubory. Při importu otevřete systémový výběr souborů a aplikace přečte pouze soubory, které vyberete – například obrázky, PDF, ZIP, JSON, CSV, XLSX, EPUB, MP3, M4A nebo zálohu .spv.</p>
+        <p>Při exportu aplikace vytvoří soubor v úložišti aplikace nebo ve složce Dokumenty a předá ho systémové nabídce sdílení. Cíl určujete vy. Pokud soubor pošlete jiné osobě nebo do cloudového úložiště, další zpracování už závisí na dané službě nebo příjemci.</p>
+        <p>Oprávnění v Androidu:</p>
+        <ul class="guide-list">
+          <li><strong>INTERNET</strong> – potřebné pro kontrolu aktualizací a volitelné stahování zpěvníků z katalogu.</li>
+          <li><strong>READ_EXTERNAL_STORAGE</strong> – pouze na Androidech do verze 12L včetně, pro práci se soubory.</li>
+          <li><strong>WRITE_EXTERNAL_STORAGE</strong> – pouze na Androidech do verze 10 včetně, pro ukládání exportů.</li>
+        </ul>
+        <p>Aplikace nevyžaduje přístup ke kameře, mikrofonu, kontaktům, poloze ani oprávnění MANAGE_EXTERNAL_STORAGE.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="externi-sluzby">
+        <h2>5. Síťová komunikace a externí služby</h2>
+        <p>Aplikace neposílá váš obsah na server vývojáře ani do cloudového úložiště. Při některých akcích však zařízení komunikuje s těmito službami:</p>
+        <ul class="guide-list">
+          <li><strong>Google Play</strong> – kontrola dostupných aktualizací a otevření stránky aplikace v obchodě. Komunikaci zpracovává Google podle svých zásad ochrany soukromí.</li>
+          <li><strong>songbook.linkero.sk</strong> – pouze pokud v aplikaci stáhnete zpěvník z katalogu (rozšířená/testovací sekce). Jde o požadavek GET na katalog a soubor. Server může ve standardním logu zaznamenat IP adresu, čas a typ prohlížeče.</li>
+          <li><strong>Google Fonts</strong> – písma Manrope a Inter se při online připojení načítají z fonts.googleapis.com a fonts.gstatic.com. Google přitom může přijmout IP adresu a technické údaje zařízení.</li>
+          <li><strong>jsDelivr</strong> – záložní kopie knihovny JSZip se načte z CDN pouze tehdy, pokud selže lokální kopie v aplikaci.</li>
+          <li><strong>Systémová záloha Androidu</strong> – pokud ji máte zapnutou, Android může zálohovat data aplikace do vašeho účtu Google. Zálohu spravuje Google; vypnete ji v nastavení Androidu.</li>
+        </ul>
+        <p>Při těchto požadavcích aplikace neposílá písně, obrázky, anotace, nahrávky, zálohy ani nastavení. Přenáší se pouze požadavek a technické údaje potřebné k doručení odpovědi.</p>
+        <p>Web songbook.linkero.sk může vést standardní serverové záznamy (IP adresa, čas, požadovaná adresa, user-agent) pro doručení stránky, bezpečnost a diagnostiku. Nevyužíváme je k profilování ani marketingu. Poskytovatel hostingu webové verze může vést obdobné technické záznamy pro doručení a zabezpečení.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="cookies">
+        <h2>6. Cookies, analytika a reklama</h2>
+        <p>Aplikace ani web nepoužívají cookies pro sledování, reklamní identifikátory, Google Analytics, Firebase Analytics, Sentry ani jiné analytické nebo crash-reporting nástroje. Aplikace neobsahuje reklamy.</p>
+        <p>Při načítání stránky web používá pouze technické prostředky potřebné k jejímu doručení. Jediné externí načítání jsou písma Google Fonts; pokud je prohlížeč zablokuje, stránka použije systémové písmo.</p>
+        <p>Nastavení a obsah v localStorage a IndexedDB slouží výhradně k fungování aplikace, nikoli ke sledování.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="audio">
+        <h2>7. Zvukové nahrávky: aktuální a připravovaný stav</h2>
+        <p>Aktuální verze aplikace umožňuje import zvukových souborů (MP3, M4A), jejich přehrávání, správu a přenos v rámci zálohy. Nahrávky jsou uložené výhradně v zařízení v IndexedDB <strong>spevnik_audio_db</strong>.</p>
+        <p><strong>Nahrávání zvuku mikrofonem je připravovaná funkce.</strong> V aktuální verzi není dostupná a aplikace nevyžaduje oprávnění RECORD_AUDIO. Pokud ji zpřístupníme, tyto zásady aktualizujeme ještě před vydáním a budeme jasně informovat, kde se nahrávky ukládají a zda se odesílají. Výchozí je lokální ukládání.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="ochrana">
+        <h2>8. Ochrana a uchovávání</h2>
+        <p>Údaje jsou v sandboxu aplikace chráněné systémem Android nebo prohlížečem. Zálohy .spv jsou šifrované algoritmem AES-256-GCM. Dešifrovací klíč je součástí aplikace, proto záloha chrání obsah před běžným zobrazením, nikoli před reverzním inženýrstvím. Zálohu ukládejte na místo, kterému důvěřujete.</p>
+        <p>Údaje jsou ve vašem zařízení, dokud je nesmažete. Vývojář nemá jejich kopii ani k nim nemá přístup. Serverové záznamy webu slouží k bezpečnosti a diagnostice a uchováváme je pouze po nezbytnou dobu.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="odstraneni">
+        <h2>9. Odstranění údajů a vaše práva</h2>
+        <p>Protože jsou údaje lokální, máte je plně pod kontrolou:</p>
+        <ul class="guide-list">
+          <li>V aplikaci můžete mazat písně, nahrávky, anotace a kategorie.</li>
+          <li>Smazáním dat aplikace v Androidu nebo odinstalováním aplikace odstraníte lokální údaje.</li>
+          <li>V prohlížeči vymažte data stránky nebo použijte nastavení prohlížeče.</li>
+          <li>Zálohy, které jste uložili nebo sdíleli, vymažte na místě, kam jste je uložili.</li>
+        </ul>
+        <p>Pokud se na vás vztahuje GDPR, máte právo na informace, přístup, opravu, výmaz, omezení zpracování a námitku. Protože vývojář neuchovává vaše osobní údaje, většinu práv uplatníte přímo v zařízení. S dotazy se obraťte na <a href="mailto:linkero.sk@gmail.com">linkero.sk@gmail.com</a>. Máte také právo podat stížnost u dozorového úřadu; v České republice je to Úřad pro ochranu osobních údajů.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="zmeny">
+        <h2>10. Změny těchto zásad</h2>
+        <p>Zásady můžeme aktualizovat, pokud se změní aplikace nebo právní požadavky. Novou verzi zveřejníme na této adrese a změníme datum aktualizace. Při podstatné změně zpracování vás informujeme v aplikaci nebo v popisu aktualizace.</p>
+      </section>
+
+      <section class="guide-section legal-section" id="kontakt">
+        <h2>11. Kontakt</h2>
+        <p><strong>Ľuboslav Cisárik</strong><br>Slovenská republika<br>E-mail: <a href="mailto:linkero.sk@gmail.com">linkero.sk@gmail.com</a></p>
+        <p>Na dotazy týkající se soukromí odpovídáme zpravidla do 30 dnů.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <button type="button" class="scroll-top" id="scrollTopBtn" aria-label="Zpět nahoru" title="Zpět nahoru">↑</button>
+
+  <footer class="site-footer">
+    <a class="site-footer-brand" href="/cs/index.html">Spevník</a>
+    <div class="footer-links">
+      <a href="/cs/index.html#features">Funkce</a>
+      <a href="/cs/index.html#download">Instalace</a>
+      <a href="/cs/index.html#support">Podpora</a>
+      <a href="/cs/navod.html">Návod</a>
+      <a href="/cs/rodic-zbor.html">Zpěvníky</a>
+      <a href="/privacy/cs/" aria-current="page">Ochrana soukromí</a>
+    </div>
+    <div class="footer-copy">Ľuboslav Cisárik ® 2026 · songbook.linkero.sk</div>
+  </footer>
+
+  <script src="/site.js?v=4"></script>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+/* Privacy Policy – doplnkové štýly nad site.css */
+
+.legal-meta {
+  margin-top: var(--spacing-3);
+  font-size: var(--text-label);
+  color: var(--on-surface-muted);
+}
+
+.legal-lang {
+  margin-left: 0;
+  padding-left: 0;
+  border-left: 0;
+  margin-top: var(--spacing-4);
+}
+
+.legal-lang a {
+  min-width: 34px;
+}
+
+.legal-section p {
+  margin-bottom: var(--spacing-4);
+  color: var(--on-surface-muted);
+  font-size: var(--text-body);
+  line-height: 1.75;
+}
+
+.legal-section p:last-child {
+  margin-bottom: 0;
+}
+
+.legal-section strong {
+  color: var(--on-surface);
+}
+
+.legal-section .guide-list {
+  margin-top: var(--spacing-3);
+  margin-bottom: var(--spacing-4);
+}
+
+.legal-section .guide-list li {
+  line-height: 1.7;
+}
+
+.legal-section a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.legal-section a:hover {
+  text-decoration: underline;
+}
