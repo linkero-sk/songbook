@@ -82,7 +82,8 @@
         <a href="#rychly-start" class="guide-toc-btn">Szybki start</a>
         <a href="#spodna-lista" class="guide-toc-btn">Dolny pasek</a>
         <a href="#otvorena-piesen" class="guide-toc-btn">Otwarta pieśń</a>
-        <a href="#swipe" class="guide-toc-btn">Swipe i usuwanie</a>
+        <a href="#swipe" class="guide-toc-btn">Swipe i edycja</a>
+        <a href="#nahravky" class="guide-toc-btn">Nagrania dźwiękowe</a>
         <a href="#strany" class="guide-toc-btn">Pieśni wielostronicowe</a>
         <a href="#pridanie" class="guide-toc-btn">Dodawanie pieśni</a>
         <a href="#import" class="guide-toc-btn">Import pieśni</a>
@@ -129,7 +130,7 @@
         <div class="guide-shots">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/pl/01-rychly-start-light.webp" alt="Lista pieśni z numerami, kategoriami, skrótem aktywnego śpiewnika i dolnym paskiem" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/pl/01-rychly-start-light.webp" alt="Lista pieśni z numerem, kategorią i wskaźnikiem nagrań przy pieśni 70" width="390" height="844" loading="lazy" decoding="async">
             </div>
             <figcaption class="guide-shot-caption">Lista pieśni, kategorie i skrót aktywnego śpiewnika</figcaption>
           </figure>
@@ -178,25 +179,81 @@
       </section>
 
       <section class="guide-section" id="swipe">
-        <h2>Przeciąganie palcem po karcie</h2>
+        <h2>Przeciągnięcie palcem po karcie</h2>
         <div class="guide-swipe-legend">
           <div class="guide-swipe-item">
             <span class="guide-swipe-arrow">←</span>
-            <div>
-              <strong>Przeciągnięcie w lewo</strong>
-              <p>Następnie stuknij ikonę kosza — usunięcie pieśni z potwierdzeniem.</p>
-            </div>
+            <div><strong>Przeciągnięcie w lewo</strong><p>Pokaże ikonę nut — otworzy <strong>Nagrania</strong> do pieśni.</p></div>
           </div>
           <div class="guide-swipe-item">
             <span class="guide-swipe-arrow">→</span>
-            <div>
-              <strong>Przeciągnięcie w prawo</strong>
-              <p>Następnie stuknij ołówek — edycja pieśni.</p>
-            </div>
+            <div><strong>Przeciągnięcie w prawo</strong><p>Pokaże ołówek — otworzy <strong>Edytuj</strong> pieśń.</p></div>
           </div>
         </div>
-        <div class="info-box">
-          <p><strong>Wbudowana pieśń jest tylko ukrywana</strong> — znika z bieżącego śpiewnika, ale można ją przywrócić z kopii zapasowej lub importem. <strong>Własna pieśń</strong> (dodana przez Ciebie) zostanie po potwierdzeniu usunięta trwale.</p>
+        <div class="info-box"><p><strong>Usuwanie pieśni jest w edycji.</strong> Przeciągnij w prawo → <strong>Edytuj</strong> → w dolnej części formularza <strong>Usuń pieśń</strong>. Wbudowana pieśń zostanie tylko ukryta; własna pieśń zostanie usunięta trwale, a wraz z nią jej nagrania.</p></div>
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/22-audio-swipe-light.webp" alt="Karta pieśni 70 przeciągnięta w lewo z ikoną nut dla nagrań" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">W lewo — nagrania</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="nahravky">
+        <h2>Nagrania dźwiękowe</h2>
+        <p class="guide-lead">Do każdej pieśni możesz mieć do <strong>6 nagrań</strong> w stałej kolejności: <strong>Sopran, Alt, Tenor, Bas, Wszyscy, Podkład</strong>. Nagrania są przechowywane lokalnie na urządzeniu.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Otwieranie nagrań</strong>
+            <p>Przeciągnij kartę pieśni w lewo i stuknij ikonę nut (<strong>Nagrania</strong>).</p>
+          </li>
+          <li>
+            <strong>Dodawanie nagrania</strong>
+            <p>W oknie <strong>Nagrania dźwiękowe</strong> stuknij <strong>Zarządzaj nagraniami</strong> → <strong>Dodaj</strong> i wybierz plik MP3 lub M4A. Istniejący głos zastąpisz przyciskiem <strong>Zastąp</strong>, usuniesz przyciskiem <strong>Usuń</strong>.</p>
+          </li>
+          <li>
+            <strong>Odtwarzanie</strong>
+            <p>Przyciskiem <strong>Odtwórz</strong> uruchomisz jeden głos; pozostałe głosy pozostaną dostępne. Odtwarzanie wstrzymasz przyciskiem <strong>Wstrzymaj</strong>.</p>
+          </li>
+          <li>
+            <strong>Wskaźnik na karcie</strong>
+            <p>Pieśń z nagraniami ma kolorowy pasek na prawej krawędzi karty. Po przeciągnięciu w lewo pojawi się ikona nut.</p>
+          </li>
+          <li>
+            <strong>Kopia nagrań</strong>
+            <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Kopia zapasowa</strong> → <strong>Tylko nagrania</strong> → wybierz zakres (konkretna pieśń, cały śpiewnik, wszystkie śpiewniki) → <strong>Utwórz kopię</strong>. Powstanie pakiet ZIP z nagraniami.</p>
+          </li>
+          <li>
+            <strong>Import nagrań</strong>
+            <p>Ustawienia → <strong>Przywracanie z kopii</strong> → <strong>Wybierz kopię zapasową...</strong> → wybierz ZIP → docelowy śpiewnik → <strong>Zachowaj istniejące</strong> lub <strong>Zastąp istniejące</strong> → <strong>Importuj nagrania</strong>. Dopasowanie według numeru i tytułu pieśni; niejednoznaczne pozycje są pomijane.</p>
+          </li>
+        </ol>
+        <div class="info-box"><p><strong>Nagrania nie są częścią pełnej kopii .spv.</strong> Twórz ich osobną kopię przez <strong>Tylko nagrania</strong>.</p></div>
+        <div class="info-box"><p><strong>Nieprzypisane nagrania:</strong> jeśli nagranie pozostanie bez pieśni lub śpiewnika, znajdziesz je w Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Nieprzypisane nagrania</strong>. Możesz je tam wyeksportować lub usunąć.</p></div>
+        <div class="info-box"><p><strong>Usuwanie:</strong> pieśń usuniesz przez <strong>Edytuj</strong> → <strong>Usuń pieśń</strong>. W przypadku własnej pieśni usunięte zostaną także jej nagrania; wbudowana pieśń zostanie tylko ukryta. Usunięcie śpiewnika usuwa także jego nagrania.</p></div>
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/23-audio-playback-light.webp" alt="Okno Nagrania dźwiękowe z sześcioma głosami, właśnie gra Sopran" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Odtwarzanie sześciu głosów — właśnie gra Sopran</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/24-audio-manage-light.webp" alt="Zarządzanie nagraniami z przyciskami Zastąp i Usuń przy każdym głosie" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Zarządzanie nagraniami — Dodaj, Zastąp, Usuń</figcaption>
+          </figure>
+        </div>
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/25-audio-edit-light.webp" alt="Edycja pieśni z przyciskami Nagrania i Usuń pieśń" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Edycja pieśni — Nagrania i Usuń pieśń</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -387,9 +444,9 @@
         <div class="guide-shots">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/pl/15-anotacie-editor-light.webp" alt="Edytor adnotacji z panelem narzędzi, zaznaczonym tekstem i statusem Zapisano" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/pl/15-anotacie-editor-light.webp" alt="Adnotacje na nutach pieśni z kolorowym tekstem i wyróżnieniem" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Edytor adnotacji — narzędzia, zaznaczenie i automatyczny zapis</figcaption>
+            <figcaption class="guide-shot-caption">Adnotacje — tekst, wyróżnienie i panel narzędzi</figcaption>
           </figure>
         </div>
       </section>
@@ -448,7 +505,7 @@
             <p><strong>🔄 Aktualizacja aplikacji</strong> — kontrola nowej wersji PWA i link do Google Play.<br>
             <strong>📥 Przywracanie z kopii</strong> — import zaszyfrowanej kopii <code>.spv</code>, starszej <code>.spevnik</code>, <code>.zip</code> lub <code>.json</code>.<br>
             <strong>📚 Importuj pieśni</strong> — import z JSON, CSV/TSV, XLSX, EPUB i ChordPro.<br>
-            <strong>💾 Kopia zapasowa</strong> — eksport danych do zaszyfrowanego pliku <code>.spv</code>.</p>
+            <strong>💾 Kopia zapasowa</strong> — eksport danych do zaszyfrowanego pliku <code>.spv</code>; nagrania osobno przez <strong>Tylko nagrania</strong>.</p>
           </article>
           <article class="guide-card">
             <h3>Ustawienia</h3>
@@ -456,18 +513,24 @@
           </article>
           <article class="guide-card">
             <h3>O aplikacji</h3>
-            <p>ℹ️ O aplikacji i 📘 Jak używać — krótki przewodnik bezpośrednio w aplikacji.</p>
+            <p>ℹ️ O aplikacji, 📘 Jak używać i odnośnik do Polityki prywatności — wszystko bezpośrednio w aplikacji.</p>
           </article>
         </div>
 
         <p class="guide-note"><strong>Dwa ustawienia czytelności:</strong> rozmiar czcionki aplikacji zmienia wszystkie teksty oprócz nazw pieśni; wyróżnienie numerów zmienia wielkość dekoracyjnych numerów na liście. Opcjonalne obramowanie dodaje delikatny kolorowy obrys zgodny z akcentem.</p>
 
-        <div class="guide-shots">
+        <div class="guide-shots guide-shots--two">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/pl/08-nastavenia-light.webp" alt="Ustawienia z kartami Moje śpiewniki, Zarządzanie pieśniami i ustawieniami, Ustawienia i O aplikacji" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/pl/08-nastavenia-light.webp" alt="Ustawienia z językiem, ciemnym motywem, wyborem koloru akcentu i rozmiarem czcionki" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Nowe rozwijane Ustawienia — karty i wersja aplikacji</figcaption>
+            <figcaption class="guide-shot-caption">Ustawienia — język, ciemny motyw i wybór koloru</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/pl/26-zoznam-tmava.webp" alt="Lista pieśni w ciemnym motywie ze wskaźnikiem nagrań przy pieśni 70" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Ciemny motyw — lista pieśni</figcaption>
           </figure>
         </div>
 
@@ -553,44 +616,40 @@
 
       <section class="guide-section" id="zaloha">
         <h2>Kopia zapasowa i przenoszenie na nowe urządzenie</h2>
-        <p class="guide-lead">Pełna kopia zapasowa zapisuje pieśni, kategorie, adnotacje i ustawienia. Przywrócenie zwróci dane na tym samym lub nowym urządzeniu.</p>
+        <p class="guide-lead">Pełna kopia zapisze pieśni, kategorie, adnotacje i ustawienia. Nagrania są kopiowane osobno przez Tylko nagrania.</p>
         <ol class="guide-steps">
           <li>
             <strong>Kopia zapasowa</strong>
             <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Kopia zapasowa</strong>. Najpierw wybierz zakres: wszystkie śpiewniki, bieżący śpiewnik lub wybrane pieśni. Następnie zawartość: Wszystko, Ustawienia i kategorie albo Własne pieśni.</p>
           </li>
           <li>
-            <strong>Pobranie zaszyfrowanej kopii</strong>
-            <p>Wynikiem jest plik <code>.spv</code> — zaszyfrowany kontener, który można otworzyć tylko w aplikacji Spevník. Starsze kopie <code>.spevnik</code>, <code>.zip</code> i <code>.json</code> pozostają obsługiwane.</p>
+            <strong>Tylko nagrania</strong>
+            <p>Zaznacz <strong>Tylko nagrania</strong> i wybierz zakres: konkretna pieśń, cały śpiewnik lub wszystkie śpiewniki. Przycisk <strong>Utwórz kopię</strong> utworzy pakiet ZIP z nagraniami. Nagrania nie są częścią kopii .spv.</p>
+          </li>
+          <li>
+            <strong>Pobierz zaszyfrowaną kopię</strong>
+            <p>Wynikiem jest plik <code>.spv</code> — zaszyfrowany kontener, który można otworzyć tylko w aplikacji Spevník. Starsze kopie <code>.spevnik</code>, <code>.zip</code> i <code>.json</code> są nadal obsługiwane.</p>
           </li>
           <li>
             <strong>Przywracanie z kopii</strong>
-            <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Przywracanie z kopii</strong> → Wybierz kopię… Przy nowej kopii wybierz śpiewnik źródłowy i cel: nowy śpiewnik, scalenie z istniejącym lub oryginalny śpiewnik. Przy scalaniu pieśni mogą zostać dodane, nadpisane lub pominięte. Przy starszych pakietach możesz zachować kategorie i ustawienia, zaimportować tylko brakujące pieśni lub oznaczyć zaimportowane pieśni jako własne.</p>
+            <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Przywracanie z kopii</strong> → <strong>Wybierz kopię zapasową...</strong> Przy .spv wybierz źródłowy śpiewnik i cel. Przy pakiecie nagrań pojawi się podgląd <strong>Importuj nagrania do</strong>, liczba nowych i konfliktowych nagrań oraz wybór <strong>Zachowaj istniejące</strong> lub <strong>Zastąp istniejące</strong> → <strong>Importuj nagrania</strong>. Dopasowanie według numeru i tytułu pieśni.</p>
           </li>
         </ol>
-
-        <div class="info-box">
-          <p><strong>Przywracanie może zastąpić istniejące dane.</strong> Przed przywróceniem utwórz aktualną kopię zapasową.</p>
-        </div>
-        <div class="info-box">
-          <p><strong>Jeśli kopia zawiera śpiewniki, które już masz w aplikacji</strong>, aplikacja przed przywróceniem pokaże potwierdzenie, a po kontynuowaniu utworzy nowe kopie (np. „Mój śpiewnik (kopia)”). Po przywróceniu aplikacja uruchomi się ponownie.</p>
-        </div>
-        <div class="info-box">
-          <p><strong>Kopia zapasowa a osobny transfer.</strong> Pełna kopia zawiera wszystko. <a href="#kategorie-prenos">Eksport kategorii</a> i <a href="#anotacie-prenos">eksport adnotacji</a> przenoszą tylko wybrane dane i nie zastępują kopii zapasowej.</p>
-        </div>
-
+        <div class="info-box"><p><strong>Przywracanie może zastąpić istniejące dane.</strong> Przed przywróceniem utwórz aktualną kopię.</p></div>
+        <div class="info-box"><p><strong>Jeśli kopia zawiera śpiewniki, które już masz w aplikacji</strong>, aplikacja przed przywróceniem pokaże potwierdzenie, a po kontynuowaniu utworzy nowe kopie (np. „Mój śpiewnik (kopia)”). Po przywróceniu aplikacja się uruchomi ponownie.</p></div>
+        <div class="info-box"><p><strong>Kopia vs. osobny transfer.</strong> Pełna kopia zawiera pieśni, kategorie, adnotacje i ustawienia, ale nie nagrania. <a href="#kategorie-prenos">Eksport kategorii</a>, <a href="#anotacie-prenos">eksport adnotacji</a> i <strong>Tylko nagrania</strong> przenoszą tylko wybrane dane i nie zastępują pełnej kopii.</p></div>
         <div class="guide-shots guide-shots--two">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/pl/11-zaloha-light.webp" alt="Okno Kopia zapasowa z opcją Tylko adnotacje, Tylko kategorie, zakresem i zawartością kopii" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/pl/11-zaloha-light.webp" alt="Okno Kopia zapasowa z zaznaczoną opcją Tylko nagrania, zakresem Cały śpiewnik i śpiewnikiem Mój śpiewnik" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Kopia zapasowa — zakres, zawartość i osobne tryby transferu</figcaption>
+            <figcaption class="guide-shot-caption">Kopia zapasowa — Tylko nagrania, zakres i docelowy śpiewnik</figcaption>
           </figure>
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/pl/19-obnova-zalohy-light.webp" alt="Okno Przywracanie z kopii z wyborem pliku i opcjami przywracania" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/pl/19-obnova-zalohy-light.webp" alt="Przywracanie z kopii z podglądem importu nagrań, opcją Zachowaj istniejące i przyciskiem Importuj nagrania" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Przywracanie z kopii — wybór pliku i opcje przywracania</figcaption>
+            <figcaption class="guide-shot-caption">Przywracanie nagrań — podgląd, Zachowaj istniejące i import</figcaption>
           </figure>
         </div>
       </section>
@@ -604,7 +663,11 @@
           </article>
           <article class="guide-card">
             <h3>Jak przenieść tylko kategorie lub adnotacje?</h3>
-            <p>Użyj osobnego eksportu w oknie <strong>Kopia zapasowa</strong>: zaznacz <strong>Tylko kategorie</strong> lub <strong>Tylko adnotacje</strong>. Import wykonuje się przez <strong>Przywracanie z kopii</strong>. Ten transfer nie zawiera pieśni ani ustawień — nie zastępuje pełnej kopii zapasowej.</p>
+            <p>Użyj osobnego eksportu w oknie <strong>Kopia zapasowa</strong>: zaznacz <strong>Tylko kategorie</strong>, <strong>Tylko adnotacje</strong> lub <strong>Tylko nagrania</strong>. Import wykonuje się przez <strong>Przywracanie z kopii</strong>. Ten transfer nie zawiera pieśni ani ustawień — nie zastępuje pełnej kopii zapasowej.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Jak zrobić kopię nagrań dźwiękowych?</h3>
+            <p>Ustawienia → Zarządzanie pieśniami i ustawieniami → <strong>Kopia zapasowa</strong> → <strong>Tylko nagrania</strong> → zakres → <strong>Utwórz kopię</strong>. Powstanie pakiet ZIP, który importujesz przez <strong>Przywracanie z kopii</strong>. Nagrania nie są w kopii .spv.</p>
           </article>
           <article class="guide-card">
             <h3>Dlaczego usunięta pieśń czasem wraca?</h3>
@@ -628,7 +691,7 @@
           </article>
           <article class="guide-card">
             <h3>Czym jest plik .spv?</h3>
-            <p>Zaszyfrowany kontener aplikacji Spevník. Może zawierać pełną kopię zapasową, tylko kategorie lub tylko adnotacje. Poza aplikacją nie można go rozpakować ani odczytać.</p>
+            <p>Zaszyfrowany kontener aplikacji Spevník. Może zawierać pełną kopię zapasową, tylko kategorie lub tylko adnotacje. Nagrania są przenoszone osobno jako pakiet ZIP przez <strong>Tylko nagrania</strong>. Poza aplikacją nie można go rozpakować ani odczytać.</p>
           </article>
         </div>
       </section>

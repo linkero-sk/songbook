@@ -82,7 +82,8 @@
         <a href="#rychly-start" class="guide-toc-btn">Quick start</a>
         <a href="#spodna-lista" class="guide-toc-btn">Bottom bar</a>
         <a href="#otvorena-piesen" class="guide-toc-btn">Open song</a>
-        <a href="#swipe" class="guide-toc-btn">Swipe and delete</a>
+        <a href="#swipe" class="guide-toc-btn">Swipe and editing</a>
+        <a href="#nahravky" class="guide-toc-btn">Audio recordings</a>
         <a href="#strany" class="guide-toc-btn">Multi-page songs</a>
         <a href="#pridanie" class="guide-toc-btn">Adding a song</a>
         <a href="#import" class="guide-toc-btn">Importing songs</a>
@@ -129,7 +130,7 @@
         <div class="guide-shots">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/en/01-rychly-start-light.webp" alt="Song list with numbers, categories, active songbook abbreviation and bottom bar" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/en/01-rychly-start-light.webp" alt="Song list with number, category and the recording indicator at song 70" width="390" height="844" loading="lazy" decoding="async">
             </div>
             <figcaption class="guide-shot-caption">Song list, categories and active songbook abbreviation</figcaption>
           </figure>
@@ -178,25 +179,81 @@
       </section>
 
       <section class="guide-section" id="swipe">
-        <h2>Swiping a card</h2>
+        <h2>Swipe on a song card</h2>
         <div class="guide-swipe-legend">
           <div class="guide-swipe-item">
             <span class="guide-swipe-arrow">←</span>
-            <div>
-              <strong>Swipe left</strong>
-              <p>Then tap the bin icon — delete the song with confirmation.</p>
-            </div>
+            <div><strong>Swipe left</strong><p>Shows the music-note icon — opens <strong>Recordings</strong> for the song.</p></div>
           </div>
           <div class="guide-swipe-item">
             <span class="guide-swipe-arrow">→</span>
-            <div>
-              <strong>Swipe right</strong>
-              <p>Then tap the pencil — edit the song.</p>
-            </div>
+            <div><strong>Swipe right</strong><p>Shows the pencil — opens <strong>Edit</strong> song.</p></div>
           </div>
         </div>
-        <div class="info-box">
-          <p><strong>A built-in song is only hidden</strong> — it disappears from the current songbook but can be restored from a backup or by import. <strong>A custom song</strong> (one you added) is permanently removed after confirmation.</p>
+        <div class="info-box"><p><strong>Deleting a song is now in Edit.</strong> Swipe right → <strong>Edit</strong> → <strong>Delete song</strong> at the bottom of the form. A built-in song is only hidden; a custom song is deleted permanently together with its recordings.</p></div>
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/22-audio-swipe-light.webp" alt="Song card 70 swiped left showing the music-note icon for recordings" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Left — recordings</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="nahravky">
+        <h2>Audio recordings</h2>
+        <p class="guide-lead">Each song can have up to <strong>6 recordings</strong> in a fixed order: <strong>Soprano, Alto, Tenor, Bass, All, Backing track</strong>. They are stored locally on your device.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Opening recordings</strong>
+            <p>Swipe the song card left and tap the music-note icon (<strong>Recordings</strong>).</p>
+          </li>
+          <li>
+            <strong>Adding a recording</strong>
+            <p>In the <strong>Audio recordings</strong> window tap <strong>Manage recordings</strong> → <strong>Add</strong> and choose an MP3 or M4A file. Replace an existing voice with <strong>Replace</strong>, remove it with <strong>Remove</strong>.</p>
+          </li>
+          <li>
+            <strong>Playback</strong>
+            <p>Tap <strong>Play</strong> to start one voice; the other voices stay available. Pause playback with <strong>Pause</strong>.</p>
+          </li>
+          <li>
+            <strong>Indicator on the card</strong>
+            <p>A song with recordings has a coloured bar on the right edge of the card. Swiping left reveals the music-note icon.</p>
+          </li>
+          <li>
+            <strong>Backing up recordings</strong>
+            <p>Settings → Songs and settings → <strong>Back up</strong> → <strong>Recordings only</strong> → choose the scope (specific song, whole songbook, all songbooks) → <strong>Back up</strong>. This creates a ZIP package of recordings.</p>
+          </li>
+          <li>
+            <strong>Importing recordings</strong>
+            <p>Settings → <strong>Restore from backup</strong> → <strong>Choose backup...</strong> → select the ZIP → target songbook → <strong>Keep existing</strong> or <strong>Replace existing</strong> → <strong>Import recordings</strong>. Matching uses the song number and title; ambiguous items are skipped.</p>
+          </li>
+        </ol>
+        <div class="info-box"><p><strong>Recordings are not included in the full .spv backup.</strong> Back them up separately with <strong>Recordings only</strong>.</p></div>
+        <div class="info-box"><p><strong>Unassigned recordings:</strong> if a recording is left without a song or songbook, find it in Settings → Songs and settings → <strong>Unassigned recordings</strong>. From there you can export or delete it.</p></div>
+        <div class="info-box"><p><strong>Deleting:</strong> delete a song through <strong>Edit</strong> → <strong>Delete song</strong>. A custom song also deletes its recordings; a built-in song is only hidden. Deleting a songbook also deletes its recordings.</p></div>
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/23-audio-playback-light.webp" alt="Audio recordings window with six voices, Soprano is playing" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Playing six voices — Soprano is playing</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/24-audio-manage-light.webp" alt="Manage recordings with Replace and Remove buttons for each voice" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Manage recordings — Add, Replace, Remove</figcaption>
+          </figure>
+        </div>
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/25-audio-edit-light.webp" alt="Edit song with the Recordings and Delete song buttons" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Edit song — Recordings and Delete song</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -387,9 +444,9 @@
         <div class="guide-shots">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/en/15-anotacie-editor-light.webp" alt="Annotation editor with the toolbar, highlighted text and the Saved status" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/en/15-anotacie-editor-light.webp" alt="Annotations on the song sheet with coloured text and highlighting" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Annotation editor — tools, highlighting and automatic saving</figcaption>
+            <figcaption class="guide-shot-caption">Annotations — text, highlighting and the toolbar</figcaption>
           </figure>
         </div>
       </section>
@@ -448,7 +505,7 @@
             <p><strong>🔄 App update</strong> — check for a new PWA version and a Google Play link.<br>
             <strong>📥 Restore from backup</strong> — import an encrypted <code>.spv</code> backup, or an older <code>.spevnik</code>, <code>.zip</code> or <code>.json</code>.<br>
             <strong>📚 Import songs</strong> — import from JSON, CSV/TSV, XLSX, EPUB and ChordPro.<br>
-            <strong>💾 Back up</strong> — export data to an encrypted <code>.spv</code> file.</p>
+            <strong>💾 Back up</strong> — export data to an encrypted <code>.spv</code> file; recordings separately via <strong>Recordings only</strong>.</p>
           </article>
           <article class="guide-card">
             <h3>Settings</h3>
@@ -456,18 +513,24 @@
           </article>
           <article class="guide-card">
             <h3>About</h3>
-            <p>ℹ️ About the app and 📘 How to use — a short guide inside the app.</p>
+            <p>ℹ️ About, 📘 How to use and a link to the Privacy policy — all inside the app.</p>
           </article>
         </div>
 
         <p class="guide-note"><strong>Two readability settings:</strong> app font size changes all text except song titles; number emphasis changes the size of the decorative numbers in the list. The optional outline adds a subtle accent-coloured border.</p>
 
-        <div class="guide-shots">
+        <div class="guide-shots guide-shots--two">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/en/08-nastavenia-light.webp" alt="Settings with My songbooks, Songs and settings, Settings and About cards" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/en/08-nastavenia-light.webp" alt="Settings with language, dark mode, accent colour selection and font size" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">The new expandable Settings — cards and app version</figcaption>
+            <figcaption class="guide-shot-caption">Settings — language, dark mode and colour selection</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/en/26-zoznam-tmava.webp" alt="Song list in dark mode with the recording indicator at song 70" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Dark mode — song list</figcaption>
           </figure>
         </div>
 
@@ -553,44 +616,40 @@
 
       <section class="guide-section" id="zaloha">
         <h2>Backup and transfer to a new device</h2>
-        <p class="guide-lead">A full backup saves songs, categories, annotations and settings. Restore brings the data back to the same or a new device.</p>
+        <p class="guide-lead">A full backup saves songs, categories, annotations and settings. Recordings are backed up separately with Recordings only.</p>
         <ol class="guide-steps">
           <li>
             <strong>Back up</strong>
-            <p>Settings → Songs and settings → <strong>Back up</strong>. First choose the scope: all songbooks, the current songbook or selected songs. Then the content: Everything, Settings and categories, or Custom songs.</p>
+            <p>Settings → Songs and settings → <strong>Back up</strong>. First choose the scope: all songbooks, current songbook or selected songs. Then the content: Everything, Settings and categories, or Custom songs.</p>
+          </li>
+          <li>
+            <strong>Recordings only</strong>
+            <p>Tick <strong>Recordings only</strong> and choose the scope: specific song, whole songbook or all songbooks. <strong>Back up</strong> creates a ZIP package of recordings. Recordings are not part of the .spv backup.</p>
           </li>
           <li>
             <strong>Download the encrypted backup</strong>
-            <p>The result is a <code>.spv</code> file — an encrypted container that can only be opened in the Songbook app. Older <code>.spevnik</code>, <code>.zip</code> and <code>.json</code> backups remain supported.</p>
+            <p>The result is a <code>.spv</code> file — an encrypted container that can only be opened in the Spevník app. Older <code>.spevnik</code>, <code>.zip</code> and <code>.json</code> backups remain supported.</p>
           </li>
           <li>
             <strong>Restore from backup</strong>
-            <p>Settings → Songs and settings → <strong>Restore from backup</strong> → Choose backup… For a new backup choose the source songbook and target: a new songbook, merge into an existing one or the original songbook. When merging, songs may be added, overwritten or skipped. For older packages you can keep categories and settings, import only missing songs or mark imported songs as custom.</p>
+            <p>Settings → Songs and settings → <strong>Restore from backup</strong> → <strong>Choose backup...</strong> For .spv choose the source songbook and target. For a recording package you will see the preview <strong>Import recordings to</strong>, the number of new and conflicting recordings, and <strong>Keep existing</strong> or <strong>Replace existing</strong> → <strong>Import recordings</strong>. Matching uses the song number and title.</p>
           </li>
         </ol>
-
-        <div class="info-box">
-          <p><strong>Restore can replace existing data.</strong> Create a current backup before restoring.</p>
-        </div>
-        <div class="info-box">
-          <p><strong>If the backup contains songbooks you already have in the app</strong>, the app shows a confirmation before restoring and creates new copies after you continue (e.g. “My songbook (copy)”). The app restarts after the restore.</p>
-        </div>
-        <div class="info-box">
-          <p><strong>Backup vs. separate transfer.</strong> A full backup contains everything. <a href="#kategorie-prenos">Category export</a> and <a href="#anotacie-prenos">annotation export</a> carry only selected data and are not a replacement for a backup.</p>
-        </div>
-
+        <div class="info-box"><p><strong>Restoring can replace existing data.</strong> Create a current backup before restoring.</p></div>
+        <div class="info-box"><p><strong>If the backup contains songbooks you already have</strong>, the app shows a confirmation before restoring and creates new copies after you continue (e.g. “My songbook (copy)”). The app restarts after restoring.</p></div>
+        <div class="info-box"><p><strong>Backup vs. separate transfer.</strong> A full backup contains songs, categories, annotations and settings, but not recordings. <a href="#kategorie-prenos">Category export</a>, <a href="#anotacie-prenos">annotation export</a> and <strong>Recordings only</strong> transfer only selected data and are not a replacement for a full backup.</p></div>
         <div class="guide-shots guide-shots--two">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/en/11-zaloha-light.webp" alt="Back up dialog with Annotations only, Categories only, scope and content options" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/en/11-zaloha-light.webp" alt="Backup dialog with Recordings only selected, the Whole songbook scope and the My songbook target" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Backup — scope, content and the separate transfer modes</figcaption>
+            <figcaption class="guide-shot-caption">Backup — Recordings only, scope and target songbook</figcaption>
           </figure>
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/en/19-obnova-zalohy-light.webp" alt="Restore from backup dialog with file selection and restore options" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/en/19-obnova-zalohy-light.webp" alt="Restore from backup showing the recording import preview, Keep existing and the Import recordings button" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Restore from backup — file selection and restore options</figcaption>
+            <figcaption class="guide-shot-caption">Restoring recordings — preview, Keep existing and import</figcaption>
           </figure>
         </div>
       </section>
@@ -604,7 +663,11 @@
           </article>
           <article class="guide-card">
             <h3>How do I transfer only categories or annotations?</h3>
-            <p>Use the separate export in the <strong>Back up</strong> dialog: tick <strong>Categories only</strong> or <strong>Annotations only</strong>. Import is done through <strong>Restore from backup</strong>. This transfer contains no songs or settings — it is not a replacement for a full backup.</p>
+            <p>Use the separate export in the <strong>Back up</strong> dialog: tick <strong>Categories only</strong>, <strong>Annotations only</strong> or <strong>Recordings only</strong>. Import is done through <strong>Restore from backup</strong>. This transfer contains no songs or settings — it is not a replacement for a full backup.</p>
+          </article>
+          <article class="guide-card">
+            <h3>How do I back up audio recordings?</h3>
+            <p>Settings → Songs and settings → <strong>Back up</strong> → <strong>Recordings only</strong> → scope → <strong>Back up</strong>. This creates a ZIP package that you import through <strong>Restore from backup</strong>. Recordings are not in the .spv backup.</p>
           </article>
           <article class="guide-card">
             <h3>Why does a deleted song sometimes come back?</h3>
@@ -628,7 +691,7 @@
           </article>
           <article class="guide-card">
             <h3>What is a .spv file?</h3>
-            <p>An encrypted container of the Songbook app. It can hold a full backup, categories only or annotations only. It cannot be unpacked or read outside the app.</p>
+            <p>An encrypted container of the Songbook app. It can hold a full backup, categories only or annotations only. Recordings are transferred separately as a ZIP package through <strong>Recordings only</strong>. It cannot be unpacked or read outside the app.</p>
           </article>
         </div>
       </section>
