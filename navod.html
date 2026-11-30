@@ -72,7 +72,8 @@
         <a href="#rychly-start" class="guide-toc-btn">Rýchly štart</a>
         <a href="#spodna-lista" class="guide-toc-btn">Spodná lišta</a>
         <a href="#otvorena-piesen" class="guide-toc-btn">Otvorená pieseň</a>
-        <a href="#swipe" class="guide-toc-btn">Swipe a mazanie</a>
+        <a href="#swipe" class="guide-toc-btn">Swipe a úpravy</a>
+        <a href="#nahravky" class="guide-toc-btn">Zvukové nahrávky</a>
         <a href="#strany" class="guide-toc-btn">Viacstranové piesne</a>
         <a href="#pridanie" class="guide-toc-btn">Pridanie piesne</a>
         <a href="#import" class="guide-toc-btn">Import piesní</a>
@@ -119,7 +120,7 @@
         <div class="guide-shots">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/01-rychly-start-light.webp" alt="Zoznam piesní s číslami, kategóriami, skratkou aktívneho spevníka a spodnou lištou" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/01-rychly-start-light.webp" alt="Zoznam piesní s číslom, kategóriou a indikátorom nahrávok pri piesni 70" width="390" height="844" loading="lazy" decoding="async">
             </div>
             <figcaption class="guide-shot-caption">Zoznam piesní, kategórie a skratka aktívneho spevníka</figcaption>
           </figure>
@@ -172,21 +173,83 @@
         <div class="guide-swipe-legend">
           <div class="guide-swipe-item">
             <span class="guide-swipe-arrow">←</span>
-            <div>
-              <strong>Potiahnutie doľava</strong>
-              <p>Potom ťuknite na ikonu koša — vymazanie piesne s potvrdením.</p>
-            </div>
+            <div><strong>Potiahnutie doľava</strong><p>Zobrazí ikonu nôt — otvorí <strong>Nahrávky</strong> k piesni.</p></div>
           </div>
           <div class="guide-swipe-item">
             <span class="guide-swipe-arrow">→</span>
-            <div>
-              <strong>Potiahnutie doprava</strong>
-              <p>Potom ťuknite na ceruzku — úprava piesne.</p>
-            </div>
+            <div><strong>Potiahnutie doprava</strong><p>Zobrazí ceruzku — otvorí <strong>Upraviť</strong> pieseň.</p></div>
           </div>
         </div>
-        <div class="info-box">
-          <p><strong>Vstavaná pieseň sa iba skryje</strong> — zmizne z aktuálneho spevníka, ale dá sa vrátiť obnovou zo zálohy alebo importom. <strong>Vlastná pieseň</strong> (ktorú ste pridali vy) sa po potvrdení odstráni natrvalo.</p>
+        <div class="info-box"><p><strong>Mazanie piesne je v úprave.</strong> Potiahnite doprava → <strong>Upraviť</strong> → v spodnej časti formulára <strong>Vymazať pieseň</strong>. Vstavaná pieseň sa iba skryje; vlastná pieseň sa vymaže natrvalo a vymažú sa aj jej nahrávky.</p></div>
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/22-audio-swipe-light.webp" alt="Karta piesne 70 potiahnutá doľava so zobrazenou ikonou nôt pre nahrávky" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Doľava — nahrávky</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/27-swipe-doprava-light.webp" alt="Karta piesne 70 potiahnutá doprava so zobrazenou ceruzkou pre úpravu" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Doprava — úprava</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="guide-section" id="nahravky">
+        <h2>Zvukové nahrávky</h2>
+        <p class="guide-lead">Ku každej piesni môžete mať až <strong>6 nahrávok</strong> v pevnom poradí: <strong>Soprán, Alt, Tenor, Bas, Všetci, Podklad</strong>. Nahrávky sú uložené lokálne v zariadení.</p>
+        <ol class="guide-steps">
+          <li>
+            <strong>Otvorenie nahrávok</strong>
+            <p>Potiahnite kartu piesne doľava a ťuknite na ikonu nôt (<strong>Nahrávky</strong>).</p>
+          </li>
+          <li>
+            <strong>Pridanie nahrávky</strong>
+            <p>V okne <strong>Zvukové nahrávky</strong> ťuknite na <strong>Spravovať nahrávky</strong> → <strong>Pridať</strong> a vyberte súbor MP3 alebo M4A. Existujúci hlas nahradíte tlačidlom <strong>Nahradiť</strong>, odstránite tlačidlom <strong>Odstrániť</strong>.</p>
+          </li>
+          <li>
+            <strong>Prehrávanie</strong>
+            <p>Tlačidlom <strong>Prehrať</strong> spustíte jeden hlas; ostatné hlasy zostanú dostupné. Prehrávanie pozastavíte tlačidlom <strong>Pozastaviť</strong>.</p>
+          </li>
+          <li>
+            <strong>Indikátor na karte</strong>
+            <p>Pieseň s nahrávkami má na pravej hrane karty farebný prúžok. Po potiahnutí doľava sa zobrazí ikona nôt.</p>
+          </li>
+          <li>
+            <strong>Zálohovanie nahrávok</strong>
+            <p>Nastavenia → Správa piesní a nastavení → <strong>Zálohovať</strong> → <strong>Iba nahrávky</strong> → vyberte rozsah (konkrétna pieseň, celý spevník, všetky spevníky) → <strong>Zálohovať</strong>. Vznikne ZIP balík nahrávok.</p>
+          </li>
+          <li>
+            <strong>Import nahrávok</strong>
+            <p>Nastavenia → <strong>Obnova zo zálohy</strong> → <strong>Vybrať zálohu...</strong> → vyberte ZIP → cieľový spevník → <strong>Ponechať existujúce</strong> alebo <strong>Nahradiť existujúce</strong> → <strong>Importovať nahrávky</strong>. Párovanie je podľa čísla a názvu piesne; nejednoznačné položky sa preskočia.</p>
+          </li>
+        </ol>
+        <div class="info-box"><p><strong>Nahrávky nie sú v úplnej zálohe .spv.</strong> Zálohujte ich samostatne cez <strong>Iba nahrávky</strong>.</p></div>
+        <div class="info-box"><p><strong>Nepriradené nahrávky:</strong> ak sa nahrávka ocitne bez piesne alebo spevníka, nájdete ju v Nastavenia → Správa piesní a nastavení → <strong>Nepriradené nahrávky</strong>. Odtiaľ ju môžete exportovať alebo vymazať.</p></div>
+        <div class="info-box"><p><strong>Mazanie:</strong> pieseň vymažete cez <strong>Upraviť</strong> → <strong>Vymazať pieseň</strong>. Pri vlastnej piesni sa vymažú aj nahrávky; pri vstavanej piesni sa pieseň iba skryje. Vymazanie spevníka vymaže aj jeho nahrávky.</p></div>
+        <div class="guide-shots guide-shots--two">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/23-audio-playback-light.webp" alt="Modal Zvukové nahrávky so šiestimi hlasmi, práve hrá Soprán" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Prehrávanie šiestich hlasov — práve hrá Soprán</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/24-audio-manage-light.webp" alt="Správa nahrávok s tlačidlami Nahradiť a Odstrániť pri každom hlase" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Správa nahrávok — Pridať, Nahradiť, Odstrániť</figcaption>
+          </figure>
+        </div>
+        <div class="guide-shots">
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/25-audio-edit-light.webp" alt="Úprava piesne s tlačidlami Nahrávky a Vymazať pieseň" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Úprava piesne — Nahrávky a Vymazať pieseň</figcaption>
+          </figure>
         </div>
       </section>
 
@@ -377,9 +440,9 @@
         <div class="guide-shots">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/15-anotacie-editor-light.webp" alt="Anotačný editor s panelom nástrojov, zvýrazneným textom a stavom Uložené" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/15-anotacie-editor-light.webp" alt="Anotácie na notách piesne s farebným textom a zvýraznením" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Anotačný editor — nástroje, zvýraznenie a automatické ukladanie</figcaption>
+            <figcaption class="guide-shot-caption">Anotácie — text, zvýraznenie a panel nástrojov</figcaption>
           </figure>
         </div>
       </section>
@@ -438,7 +501,7 @@
             <p><strong>🔄 Aktualizácia aplikácie</strong> — kontrola novej verzie PWA a odkaz na Google Play.<br>
             <strong>📥 Obnova zo zálohy</strong> — import šifrovanej zálohy <code>.spv</code>, staršieho <code>.spevnik</code>, <code>.zip</code> alebo <code>.json</code>.<br>
             <strong>📚 Importovať piesne</strong> — import z JSON, CSV/TSV, XLSX, EPUB a ChordPro.<br>
-            <strong>💾 Zálohovať</strong> — export dát do šifrovaného súboru <code>.spv</code>.</p>
+            <strong>💾 Zálohovať</strong> — export dát do šifrovaného súboru <code>.spv</code>; nahrávky samostatne cez <strong>Iba nahrávky</strong>.</p>
           </article>
           <article class="guide-card">
             <h3>Nastavenia</h3>
@@ -452,12 +515,18 @@
 
         <p class="guide-note"><strong>Dve nastavenia pre čitateľnosť:</strong> veľkosť písma aplikácie mení všetky texty okrem názvov piesní; zvýraznenie čísiel mení veľkosť dekoratívnych čísiel v zozname. Voliteľné ohraničenie pridá jemný farebný obrys podľa akcentu.</p>
 
-        <div class="guide-shots">
+        <div class="guide-shots guide-shots--two">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/08-nastavenia-light.webp" alt="Nastavenia s kartami Moje spevníky, Správa piesní a nastavení, Nastavenia a O aplikácii" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/08-nastavenia-light.webp" alt="Nastavenia s jazykom, tmavým režimom, výberom akcentovej farby a veľkosťou písma" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Nové rozbaľovacie Nastavenia — karty a verzia aplikácie</figcaption>
+            <figcaption class="guide-shot-caption">Nastavenia — jazyk, tmavý režim a výber farby</figcaption>
+          </figure>
+          <figure class="guide-shot">
+            <div class="guide-shot-frame">
+              <img src="/img/navod/26-zoznam-tmava.webp" alt="Zoznam piesní v tmavom režime s indikátorom nahrávok pri piesni 70" width="390" height="844" loading="lazy" decoding="async">
+            </div>
+            <figcaption class="guide-shot-caption">Tmavý režim — zoznam piesní</figcaption>
           </figure>
         </div>
 
@@ -543,11 +612,15 @@
 
       <section class="guide-section" id="zaloha">
         <h2>Záloha a prenos na nové zariadenie</h2>
-        <p class="guide-lead">Kompletná záloha uloží piesne, kategórie, anotácie a nastavenia. Obnova vráti dáta do rovnakého alebo nového zariadenia.</p>
+        <p class="guide-lead">Kompletná záloha uloží piesne, kategórie, anotácie a nastavenia. Nahrávky sa zálohujú samostatne cez Iba nahrávky.</p>
         <ol class="guide-steps">
           <li>
             <strong>Zálohovať</strong>
             <p>Nastavenia → Správa piesní a nastavení → <strong>Zálohovať</strong>. Najprv zvoľte rozsah: všetky spevníky, aktuálny spevník alebo vybrané piesne. Potom obsah: Všetko, Nastavenia a kategórie, alebo Vlastné piesne.</p>
+          </li>
+          <li>
+            <strong>Iba nahrávky</strong>
+            <p>Zaškrtnite <strong>Iba nahrávky</strong> a vyberte rozsah: konkrétna pieseň, celý spevník alebo všetky spevníky. Tlačidlo <strong>Zálohovať</strong> vytvorí ZIP balík nahrávok. Nahrávky nie sú súčasťou .spv zálohy.</p>
           </li>
           <li>
             <strong>Stiahnuť šifrovanú zálohu</strong>
@@ -555,32 +628,24 @@
           </li>
           <li>
             <strong>Obnova zo zálohy</strong>
-            <p>Nastavenia → Správa piesní a nastavení → <strong>Obnova zo zálohy</strong> → Vybrať zálohu… Pri novej zálohe vyberte zdrojový spevník a cieľ: nový spevník, zlúčenie do existujúceho alebo pôvodný spevník. Pri zlúčení sa piesne môžu pridať, prepísať alebo preskočiť. Pri starších zábaloch môžete zachovať kategórie a nastavenia, importovať len chýbajúce piesne alebo označiť importované piesne ako vlastné.</p>
+            <p>Nastavenia → Správa piesní a nastavení → <strong>Obnova zo zálohy</strong> → <strong>Vybrať zálohu...</strong> Pri .spv vyberte zdrojový spevník a cieľ. Pri balíku nahrávok sa zobrazí náhľad <strong>Importovať nahrávky do</strong>, počet nových a konfliktných nahrávok a voľba <strong>Ponechať existujúce</strong> alebo <strong>Nahradiť existujúce</strong> → <strong>Importovať nahrávky</strong>. Párovanie je podľa čísla a názvu piesne.</p>
           </li>
         </ol>
-
-        <div class="info-box">
-          <p><strong>Obnova môže nahradiť existujúce údaje.</strong> Pred obnovou si vytvorte aktuálnu zálohu.</p>
-        </div>
-        <div class="info-box">
-          <p><strong>Ak záloha obsahuje spevníky, ktoré už v aplikácii máte</strong>, aplikácia pred obnovou zobrazí potvrdenie a po pokračovaní vytvorí nové kópie (napr. „Môj spevník (kópia)“). Po obnove sa aplikácia reštartuje.</p>
-        </div>
-        <div class="info-box">
-          <p><strong>Záloha vs. samostatný prenos.</strong> Kompletná záloha obsahuje všetko. <a href="#kategorie-prenos">Export kategórií</a> a <a href="#anotacie-prenos">export anotácií</a> prenášajú iba vybrané údaje a nie sú náhradou zálohy.</p>
-        </div>
-
+        <div class="info-box"><p><strong>Obnova môže nahradiť existujúce údaje.</strong> Pred obnovou si vytvorte aktuálnu zálohu.</p></div>
+        <div class="info-box"><p><strong>Ak záloha obsahuje spevníky, ktoré už v aplikácii máte</strong>, aplikácia pred obnovou zobrazí potvrdenie a po pokračovaní vytvorí nové kópie (napr. „Môj spevník (kópia)“). Po obnove sa aplikácia reštartuje.</p></div>
+        <div class="info-box"><p><strong>Záloha vs. samostatný prenos.</strong> Kompletná záloha obsahuje piesne, kategórie, anotácie a nastavenia, ale nie nahrávky. <a href="#kategorie-prenos">Export kategórií</a>, <a href="#anotacie-prenos">export anotácií</a> a <strong>Iba nahrávky</strong> prenášajú iba vybrané údaje a nie sú náhradou kompletnej zálohy.</p></div>
         <div class="guide-shots guide-shots--two">
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/11-zaloha-light.webp" alt="Modal Záloha s voľbou Iba anotácie, Iba kategórie, rozsahom a obsahom zálohy" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/11-zaloha-light.webp" alt="Modal Záloha s vybranou voľbou Iba nahrávky, rozsahom Celý spevník a spevníkom Môj spevník" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Záloha — rozsah, obsah a samostatné režimy prenosu</figcaption>
+            <figcaption class="guide-shot-caption">Záloha — Iba nahrávky, rozsah a cieľový spevník</figcaption>
           </figure>
           <figure class="guide-shot">
             <div class="guide-shot-frame">
-              <img src="/img/navod/19-obnova-zalohy-light.webp" alt="Modal Obnova zo zálohy s voľbou súboru a možnosťami obnovy" width="390" height="844" loading="lazy" decoding="async">
+              <img src="/img/navod/19-obnova-zalohy-light.webp" alt="Obnova zo zálohy s náhľadom importu nahrávok, voľbou Ponechať existujúce a tlačidlom Importovať nahrávky" width="390" height="844" loading="lazy" decoding="async">
             </div>
-            <figcaption class="guide-shot-caption">Obnova zo zálohy — výber súboru a možnosti obnovy</figcaption>
+            <figcaption class="guide-shot-caption">Obnova nahrávok — náhľad, Ponechať existujúce a import</figcaption>
           </figure>
         </div>
       </section>
@@ -594,7 +659,11 @@
           </article>
           <article class="guide-card">
             <h3>Ako prenesiem iba kategórie alebo anotácie?</h3>
-            <p>Použite samostatný export v okne <strong>Zálohovať</strong>: zaškrtnite <strong>Iba kategórie</strong> alebo <strong>Iba anotácie</strong>. Import sa robí cez <strong>Obnova zo zálohy</strong>. Tento prenos neobsahuje piesne ani nastavenia — nie je to náhrada kompletnej zálohy.</p>
+            <p>Použite samostatný export v okne <strong>Zálohovať</strong>: zaškrtnite <strong>Iba kategórie</strong>, <strong>Iba anotácie</strong> alebo <strong>Iba nahrávky</strong>. Import sa robí cez <strong>Obnova zo zálohy</strong>. Tento prenos neobsahuje piesne ani nastavenia — nie je to náhrada kompletnej zálohy.</p>
+          </article>
+          <article class="guide-card">
+            <h3>Ako zálohujem zvukové nahrávky?</h3>
+            <p>Nastavenia → Správa piesní a nastavení → <strong>Zálohovať</strong> → <strong>Iba nahrávky</strong> → rozsah → <strong>Zálohovať</strong>. Vznikne ZIP balík, ktorý importujete cez <strong>Obnova zo zálohy</strong>. Nahrávky nie sú v .spv zálohe.</p>
           </article>
           <article class="guide-card">
             <h3>Prečo sa vymazaná pieseň niekedy vráti?</h3>
@@ -618,7 +687,7 @@
           </article>
           <article class="guide-card">
             <h3>Čo je súbor .spv?</h3>
-            <p>Šifrovaný kontajner aplikácie Spevník. Môže obsahovať kompletnú zálohu, iba kategórie alebo iba anotácie. Mimo aplikácie ho nie je možné rozbaliť ani čítať.</p>
+            <p>Šifrovaný kontajner aplikácie Spevník. Môže obsahovať kompletnú zálohu, iba kategórie alebo iba anotácie. Nahrávky sa prenášajú samostatne ako ZIP balík cez <strong>Iba nahrávky</strong>. Mimo aplikácie ho nie je možné rozbaliť ani čítať.</p>
           </article>
         </div>
       </section>
