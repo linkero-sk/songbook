@@ -17,6 +17,10 @@ COPY --chown=application:application pl/ /app/pl/
 COPY --chown=application:application img/ /app/img/
 COPY --chown=application:application privacy/ /app/privacy/
 
+# Nginx: http-context maps for the D-SYNC feed cache headers. conf.d is
+# included from main.conf inside the http block (map is not allowed in server).
+COPY docker/nginx/00-songbook-sync-cache-map.conf /opt/docker/etc/nginx/conf.d/00-songbook-sync-cache-map.conf
+
 # Nginx: directory index order, downloads CORS/range headers, dotfile protection.
 COPY docker/nginx/20-songbook.conf /opt/docker/etc/nginx/vhost.common.d/20-songbook.conf
 

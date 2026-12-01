@@ -3,7 +3,10 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store, no-cache, must-revalidate');
 
 $downloadsDir = dirname(__DIR__) . DIRECTORY_SEPARATOR . 'downloads';
-$skipNames = ['.gitkeep', '.htaccess', 'index.html', 'index.php'];
+// D-SYNC-002W: the sync feed tree (downloads/sync/v1/…) is never part of the
+// catalog. Hidden here, an explicit ?folder= for it gets the same response as
+// a missing folder.
+$skipNames = ['.gitkeep', '.htaccess', 'index.html', 'index.php', 'sync'];
 
 if (!is_dir($downloadsDir)) {
     echo json_encode(['folders' => []], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
@@ -25,6 +28,13 @@ $folder = trim(str_replace('\\', '/', $folder), '/');
 if ($folder !== '' && !isSafeRelativeFolder($folder)) {
     http_response_code(400);
     echo json_encode(['error' => 'invalid-folder'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
+    exit;
+}
+
+// A skipped name must not be reachable even as an explicit folder.
+if (in_array('sync', explode('/', $folder), true)) {
+    http_response_code(404);
+    echo json_encode(['error' => 'not-found'], JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES);
     exit;
 }
 
