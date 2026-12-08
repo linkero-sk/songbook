@@ -124,6 +124,26 @@ if ($record === null) {
     );
 }
 
+// 1.77 – overenie tokenu bez publikovania. Staršie verzie aplikácie tento
+// kľúč neposielajú, takže ich publikačný tok zostáva bez zmeny.
+if (isset($manifest['action']) && $manifest['action'] === 'verify') {
+    $verifyName = isset($record['feedName']) &&
+        is_string($record['feedName']) &&
+        trim($record['feedName']) !== ''
+        ? (string) $record['feedName']
+        : (string) $record['feedId'];
+    choirmaster_http_respond(
+        200,
+        array(
+            'ok' => true,
+            'verified' => true,
+            'feedId' => (string) $record['feedId'],
+            'name' => $verifyName,
+        ),
+        null
+    );
+}
+
 $validation = choirmaster_validate_manifest($manifest, $record);
 $errors = $validation[0];
 $validationCode = $validation[1];
